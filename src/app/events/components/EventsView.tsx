@@ -71,9 +71,9 @@ const reels = [
   },
   {
     tag: "Sangeet",
-    title: "Blue Sapphire, set for the night",
-    img: "/events-page/845d3c50e24e5a1e1b672c66abc701e9.jpg",
-    video: "/reels/reel3.mp4",
+    title: "Festive garba nights under the open sky",
+    img: "/moor-final/3rd-reel-poster.webp",
+    video: "/moor-final/3rd-Reel.mp4",
   },
   {
     tag: "Proposals",
