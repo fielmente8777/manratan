@@ -42,7 +42,7 @@ export default async function BlogPostPage({ params }: Props) {
   };
 
   return (
-    <main className="bg-stone">
+    <main className="max_screen_width mx-auto bg-stone">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <section className="relative isolate flex min-h-[78svh] items-end overflow-hidden bg-ink text-stone">
         <Image src={post.coverImage} alt={post.alt} fill preload sizes="100vw" quality={85} className="-z-10 object-cover hero-fade hero-kenburns will-change-transform" />

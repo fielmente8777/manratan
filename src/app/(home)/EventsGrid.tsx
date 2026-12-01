@@ -18,27 +18,27 @@ const cards: Card[] = [
   {
     title: "Destination Wedding",
     img: { src: "/media/film-banquet-3.webp", alt: "Banquet hall arranged with black and gold tables at Manratan Resort" },
-    video: "/final-view/wedding-newest (1).mp4",
-    clip: "/final-view/wedding-newest (1).mp4",
+    video: "/moor-final/wedding (1).mp4",
+    clip: "/moor-final/wedding (1).mp4",
   },
   {
     title: "Curated Events",
     img: { src: "/media/film-banquet-2.webp", alt: "Banquet hall set with white chairs and a projector screen at Manratan Resort" },
-    video: "/final-view/curated event (1).mp4",
-    clip: "/final-view/curated event (1).mp4",
+    video: "/moor-final/curated event (1).mp4",
+    clip: "/moor-final/curated event (1).mp4",
   },
   {
     title: "Poolside Events",
     img: { src: video.poolDinnerPoster, alt: "A candlelit table by the Blue Diamond pool at night" },
-    video: "/final-view/pool.mp4",
-    clip: "/final-view/pool.mp4",
+    video: "/moor-final/pool (1).mp4",
+    clip: "/moor-final/pool (1).mp4",
   },
   {
     title: "Staycation",
     img: photo("suite-bed", "Executive Suite bed dressed in Manratan linen"),
     focus: "60% 50%",
-    video: "/final-view/stay cation (1).mp4",
-    clip: "/final-view/stay cation (1).mp4",
+    video: "/moor-final/stay cation (1).mp4",
+    clip: "/moor-final/stay cation (1).mp4",
   },
 ];
 
@@ -65,7 +65,7 @@ export default function EventsGrid() {
                 muted
                 playsInline
                 preload="auto"
-                className="absolute inset-0 h-full w-full object-cover transition-[filter,transform] duration-500 brightness-90 group-hover:scale-[1.02] group-hover:brightness-110"
+                className="absolute inset-0 h-full w-full object-cover transition-[filter,transform] duration-500 group-hover:scale-[1.02]"
               />
             ) : (
               <Image
@@ -74,12 +74,11 @@ export default function EventsGrid() {
                 fill
                 quality={85}
                 sizes="(max-width: 640px) 100vw, 50vw"
-                className="img-drift object-cover transition-[filter,transform] duration-500 brightness-90 group-hover:scale-[1.02] group-hover:brightness-110"
+                className="img-drift object-cover transition-[filter,transform] duration-500 group-hover:scale-[1.02]"
                 style={c.focus ? { objectPosition: c.focus } : undefined}
               />
             )}
-            <span className="absolute inset-0 bg-black/40 transition-colors duration-500 group-hover:bg-transparent" aria-hidden="true" />
-            <span className="absolute inset-0 flex items-center justify-center">
+            <span className="absolute inset-0 flex items-center justify-center pointer-events-none">
               <span className="font-ivy text-[clamp(1.5rem,2.3vw,2.1rem)] leading-none drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
                 {c.title}
               </span>

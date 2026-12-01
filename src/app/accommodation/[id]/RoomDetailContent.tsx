@@ -73,6 +73,9 @@ function SlideImage({ src, alt }: { src: string; alt: string }) {
       "/new-premium-4th.webp",
       "/new-premium-5th.webp",
       "/harsh-washroom-gallery.jpg",
+      "/moor-final/rooms-washroom-1.webp",
+      "/moor-final/rooms-washroom-2.webp",
+      "/moor-final/executive-suite-2.webp",
       "/executive-suite-5th.webp",
       "/new-deluxe-5th.webp",
       "/Deluxe Interconnected Room-washroom.webp",
@@ -294,7 +297,7 @@ function RoomBookingPanel({ room }: { room: RoomDetailData }) {
 
 export default function RoomDetailContent({ room }: { room: RoomDetailData }) {
   return (
-    <main className="accommodation-page room-detail-page" id="top">
+    <main className="accommodation-page room-detail-page max_screen_width mx-auto bg-stone" id="top">
       <header className="hero ab-hero rd-hero">
         <img
           className="hero-img"

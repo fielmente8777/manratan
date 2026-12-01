@@ -21,7 +21,7 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="max_screen_width mx-auto">
+    <main className="max_screen_width mx-auto bg-stone">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

@@ -1,5 +1,7 @@
 .accommodation-page {
-  margin: 0;
+  max-width: 1600px;
+  width: 100%;
+  margin: 0 auto;
   background: #fbf7ef;
 }
 .accommodation-page a {
@@ -899,47 +901,50 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 16px;
-  min-height: 160px;
-  padding: 24px 20px;
+  min-height: 180px;
+  padding: 24px 16px;
   text-align: center;
-  border: 1px solid rgba(216, 190, 142, 0.3);
+  border: 1px solid rgba(210, 180, 131, 0.3);
   border-radius: 14px;
-  background: rgba(246, 239, 228, 0.02);
+  background: rgba(34, 24, 17, 0.9);
   transition:
-    background 0.5s ease,
-    border-color 0.5s ease,
-    transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+    background-color 0.3s ease,
+    border-color 0.3s ease;
 }
 .accommodation-page .amen-ico {
   display: grid;
   place-items: center;
-  color: #d8be8e;
+  color: #d2b483;
 }
 .accommodation-page .amen-ico svg {
-  width: 48px;
-  height: 48px;
-  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  width: 56px;
+  height: 56px;
+  transition: transform 0.3s ease;
 }
 .accommodation-page .amen-box:hover {
-  background: rgba(201, 164, 108, 0.08);
-  border-color: rgba(216, 190, 142, 0.7);
-  transform: translateY(-4px);
+  background: rgba(210, 180, 131, 0.08);
+  border-color: rgba(210, 180, 131, 0.6);
 }
 .accommodation-page .amen-box:hover .amen-ico svg {
-  transform: scale(1.06);
+  transform: scale(1.05);
 }
 .accommodation-page .amen-name {
   margin: 0;
   overflow-wrap: anywhere;
   font:
-    400 20px/1.25 "IvyOra Display",
+    400 18px/1.4 var(--font-ivyora),
+    "IvyOra Display",
     Georgia,
     serif;
   text-transform: uppercase;
-  color: #f6efe4;
-  max-width: 11em;
+  color: #f3eee7;
+  max-width: 22ch;
+  transition: color 0.3s ease;
+}
+.accommodation-page .amen-box:hover .amen-name {
+  color: #fafaf9;
 }
 .accommodation-page .amen-sub {
   display: block;
@@ -2085,16 +2090,19 @@
 .accommodation-page .rm-cta .link {
   align-self: center;
 }
-.accommodation-page .amen-grid.amen-6 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+.accommodation-page .amen-grid.amen-6,
+.accommodation-page .amen-grid.amen-8 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  max-width: 900px;
+  max-width: 1120px;
   margin-left: auto;
   margin-right: auto;
 }
-@media (max-width: 900px) {
-  .accommodation-page .amen-grid.amen-6 {
+@media (max-width: 992px) {
+  .accommodation-page .amen-grid.amen-6,
+  .accommodation-page .amen-grid.amen-8 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 620px;
   }
   .accommodation-page .rm,
   .accommodation-page .rm.flip {

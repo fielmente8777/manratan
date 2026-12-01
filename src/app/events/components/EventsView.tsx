@@ -32,8 +32,8 @@ const gems = [
     name: "Blue Diamond",
     cap: "Poolside · 300–400 guests",
     desc: "Sundowners, poolside parties, pre-wedding mixers, candlelight dinners and proposals by the water.",
-    img: "/event-new_11zon.webp",
-    alt: "A floral mandap beside the Blue Diamond pool, with guests gathered around",
+    img: "/moor-final/festive-poolside-1.webp",
+    alt: "Festive evening celebration beside the illuminated Blue Diamond pool with draped canopy",
     color: "#A9D8EC",
   },
   {
@@ -66,8 +66,8 @@ const reels = [
   {
     tag: "Weddings",
     title: "A mandap by the Blue Diamond pool",
-    img: "/events-page/818adea292603515b98d4a0156693684.jpg",
-    video: "/reels/reel2.mp4",
+    img: "/moor-final/2-reel-poster.webp",
+    video: "/moor-final/2-reel.mp4",
   },
   {
     tag: "Sangeet",
@@ -78,8 +78,8 @@ const reels = [
   {
     tag: "Proposals",
     title: "A yes by the water",
-    img: "/events-page/0b64d8ee48683a1436cce01ef0bd9fb8.jpg",
-    video: "/reels/reel4.mp4",
+    img: "/moor-final/4-reel-poster.webp",
+    video: "/moor-final/4-reel.mp4",
   },
 ];
 
@@ -89,8 +89,8 @@ const occasions = [
     desc: "Rooms for the family, halls and lawns for every ceremony, all in one place.",
     venue: "All venues",
     dot: "#C9A46C",
-    img: "/event-new_11zon.webp",
-    alt: "A floral mandap beside the pool with wedding guests",
+    img: "/moor-final/festive-poolside-1.webp",
+    alt: "Festive evening destination wedding ceremony setup beside the illuminated resort pool",
   },
   {
     title: "Haldi, mehendi & sangeet",

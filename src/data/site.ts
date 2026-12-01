@@ -30,7 +30,7 @@ export const video = {
   heroLoop: "/media/hero-loop.mp4",
   /** 720x1280 portrait cut of the same loop for phones. */
   heroLoopMobile: "/media/hero-loop-mobile.mp4",
-  walkthrough: "/media/walkthrough-v2.mp4?v=3",
+  walkthrough: "/moor-final/Sequence 01_1mp4 (1).mp4",
   poster: "/final-view/first-light1.webp",
   /** The model walk (client footage IMG_5576.MP4): reception, a guest room, Swadika, the pool. 720x1280, graded, muted. */
   walk: "/media/walk.mp4",
@@ -74,7 +74,7 @@ export const site = {
 
 export const navLinks = [
   { label: "Home", href: "/", image: { src: "/final-view/first-light1.webp", width: 1448, height: 1086, alt: "Manratan Resort facade and architecture" } },
-  { label: "Our story", href: "/our-story", image: { src: "/final-view/first-light2.webp", width: 1448, height: 1086, alt: "Manratan Resort illuminated view" } },
+  { label: "Our story", href: "/our-story", image: { src: "/final-view/first-light3.webp", width: 1448, height: 1086, alt: "Manratan Resort illuminated view" } },
   { label: "Rooms & suites", href: "/rooms-&-suites", image: { src: "/harsh-executive.jpg", width: 1672, height: 941, alt: "Executive Suite at Manratan Resort" } },
   { label: "Weddings & Events", href: "/weddings-&-events", image: { src: "/harsh-event3.jpg", width: 1672, height: 941, alt: "Weddings and Celebrations at Manratan Resort" } },
   { label: "Gallery", href: "/gallery", image: { src: "/final-view/pool.jpeg", width: 1448, height: 1086, alt: "Blue Diamond pool at Manratan Resort" } },
@@ -122,8 +122,10 @@ export const rooms: Room[] = [
       { src: "/new-deluxe-room4.webp", width: 1920, height: 1081, alt: "Deluxe Room comfortable seating and natural lighting" },
       { src: "/new-deluxe-5th.webp", width: 2305, height: 4096, alt: "Deluxe Room amenities and details" },
       { src: "/harsh-washroom-gallery.jpg", width: 941, height: 1672, alt: "Deluxe Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-1.webp", width: 941, height: 1672, alt: "Deluxe Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-2.webp", width: 941, height: 1672, alt: "Deluxe Room spacious washroom and premium amenities" },
     ],
-    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Air conditioning", "Tea & coffee maker", "Luxury toiletries"],
+    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Air conditioning", "Tea & coffee maker", "24x7 Hot Water", "Toiletries"],
     meta: {
       title: "Deluxe Room | Manratan Resort, Narsinghgarh",
       description: "Garden-view Deluxe Room with twin or double bed at Manratan Resort, Narsinghgarh, Madhya Pradesh.",
@@ -145,8 +147,11 @@ export const rooms: Room[] = [
       { src: "/11.webp", width: 1919, height: 1080, alt: "Two bedrooms joined by a connecting door" },
       { src: "/12.webp", width: 1918, height: 1079, alt: "Interconnected room bed with window light" },
       { src: "/harsh-interconnected.jpg", width: 1672, height: 941, alt: "Deluxe Interconnected Room connected suite view" },
+      { src: "/harsh-washroom-gallery.jpg", width: 941, height: 1672, alt: "Deluxe Interconnected Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-1.webp", width: 941, height: 1672, alt: "Deluxe Interconnected Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-2.webp", width: 941, height: 1672, alt: "Deluxe Interconnected Room spacious washroom and premium amenities" },
     ],
-    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Interconnected rooms", "Air conditioning", "Tea & coffee maker"],
+    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Interconnected rooms", "Air conditioning", "Tea & coffee maker", "24x7 Hot Water", "Toiletries"],
     meta: {
       title: "Deluxe Interconnected Room | Manratan Resort",
       description: "Two connected bedrooms for families and groups at Manratan Resort, Narsinghgarh.",
@@ -168,8 +173,11 @@ export const rooms: Room[] = [
       { src: "/harsh-executive-family.jpg", width: 1672, height: 941, alt: "Executive Family Room spacious living view" },
       { src: "/harsh-executive-family2.jpg", width: 1672, height: 941, alt: "Executive Family Room comfortable interior setup" },
       { src: "/harsh-executive-family3.jpg", width: 1672, height: 941, alt: "Executive Family Room ambient lighting and styling" },
+      { src: "/harsh-washroom-gallery.jpg", width: 941, height: 1672, alt: "Executive Family Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-1.webp", width: 941, height: 1672, alt: "Executive Family Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-2.webp", width: 941, height: 1672, alt: "Executive Family Room spacious washroom and premium amenities" },
     ],
-    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Pool view", "Air conditioning", "Tea & coffee maker"],
+    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Pool view", "Air conditioning", "Tea & coffee maker", "24x7 Hot Water", "Toiletries"],
     meta: {
       title: "Executive Family Room | Manratan Resort",
       description: "Pool-view Executive Family Room with twin beds at Manratan Resort, Narsinghgarh.",
@@ -191,8 +199,11 @@ export const rooms: Room[] = [
       { src: "/harsh-premium.jpg", width: 1672, height: 941, alt: "Premium Room contemporary king bedroom view" },
       { src: "/harsh-premium2.jpg", width: 1448, height: 1086, alt: "Premium Room plush seating and bedroom view" },
       { src: "/new-premium-3rd.webp", width: 2305, height: 4096, alt: "Premium Room elegant interior view" },
+      { src: "/harsh-washroom-gallery.jpg", width: 941, height: 1672, alt: "Premium Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-1.webp", width: 941, height: 1672, alt: "Premium Room en-suite washroom with modern fittings" },
+      { src: "/moor-final/rooms-washroom-2.webp", width: 941, height: 1672, alt: "Premium Room spacious washroom and premium amenities" },
     ],
-    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Sofa-cum-bed", "Air conditioning", "Tea & coffee maker"],
+    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Sofa-cum-bed", "Air conditioning", "Tea & coffee maker", "24x7 Hot Water", "Toiletries"],
     meta: {
       title: "Premium Room | Manratan Resort",
       description: "Nature-view Premium Room with king bed and sofa-cum-bed at Manratan Resort, Narsinghgarh.",
@@ -215,9 +226,10 @@ export const rooms: Room[] = [
       { src: "/18.webp", width: 1920, height: 1081, alt: "Executive Suite spacious interior" },
       { src: "/harsh-executive2.jpg", width: 1448, height: 1086, alt: "Executive Suite grand suite seating view" },
       { src: "/executive-suite-5th.webp", width: 2305, height: 4096, alt: "Executive Suite luxury interior and details" },
-      { src: "/Suite-room5_11zon_11zon.webp", width: 1448, height: 1086, alt: "Executive Suite master bathroom" },
+      { src: "/moor-final/executive-suite-1.webp", width: 1448, height: 1086, alt: "Executive Suite en-suite marble washroom" },
+      { src: "/moor-final/executive-suite-2.webp", width: 1086, height: 1448, alt: "Executive Suite spacious washroom with premium vanity" },
     ],
-    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Private living room", "Air conditioning", "Tea & coffee maker"],
+    amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Private living room", "Air conditioning", "Tea & coffee maker", "24x7 Hot Water", "Toiletries"],
     meta: {
       title: "Executive Suite | Manratan Resort, Narsinghgarh",
       description: "Executive Suite with a private living room and panoramic views at Manratan Resort, Narsinghgarh.",
@@ -294,7 +306,12 @@ export type AmenityIcon =
   | "parking"
   | "front-desk"
   | "room-service"
-  | "garden";
+  | "garden"
+  | "laundry"
+  | "breakfast"
+  | "security"
+  | "lift"
+  | "toiletries";
 
 export const amenities: { name: string; note: string; icon: AmenityIcon; featured?: boolean; href?: string }[] = [
   { name: "Swadika restaurant", note: "Pure vegetarian, multi-cuisine dining for 80 to 100 guests.", icon: "dining", href: "/gallery?category=dining" },
@@ -305,6 +322,11 @@ export const amenities: { name: string; note: string; icon: AmenityIcon; feature
   { name: "Room service", note: "In-room dining and attentive service.", icon: "room-service" },
   { name: "Banquet & conference facilities", note: "Blue Sapphire and Golden Sapphire halls, with a projector provided.", icon: "hall", href: "/weddings-&-events" },
   { name: "Garden & outdoor event space", note: "Red Coral Lawn and Sky Lawn for open-air celebrations.", icon: "garden", href: "/weddings-&-events" },
+  { name: "Laundry service", note: "Professional laundry and garment care services.", icon: "laundry" },
+  { name: "Breakfast", note: "Freshly prepared wholesome breakfast spread.", icon: "breakfast" },
+  { name: "Security & surveillance", note: "Round-the-clock CCTV surveillance and guest safety.", icon: "security" },
+  { name: "Lift", note: "Elevator access connecting all guest room floors.", icon: "lift" },
+  { name: "Toiletries", note: "Complimentary luxury bath and personal care amenities.", icon: "toiletries" },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -366,7 +388,7 @@ export const nearby: { featured: Place[]; more: { name: string; note: string }[]
       note: "A temple on the heights above the town, with a wide view over the lakes, green hills and farmland, loveliest in autumn.",
     },
     {
-      name: "Shyamji Sanka Temple",
+      name: "Sanka Shyamji Temple",
       note: "A 16th–17th century temple in Sanka village near Kotra, where the Shyamji-ka-mela is held every year in the month of Magh.",
     },
     {
@@ -447,12 +469,17 @@ export const gallery = [
   gDirect("Rooms", "/11.webp", 1919, 1080, "Two bedrooms joined by a connecting door"),
   gDirect("Reception", "/harsh-lobby5.webp", 1672, 941, "Lobby lounge with crystal chandeliers and seating"),
   gDirect("Exterior", "/harsh-exterior2.jpg", 1448, 1086, "Exterior facade and surrounding natural landscape"),
+  gDirect("Exterior", "/gallery1.webp", 1448, 1086, "Manratan Resort illuminated facade and gardens at night"),
+  gDirect("Exterior", "/gallery3.webp", 1448, 1086, "Manratan Resort grounds and driveway at night"),
+  gDirect("Swimming Pool", "/homopage/pool_11zon.webp", 1578, 996, "Blue Diamond pool lounge and open-air resort setting"),
   gDirect("Swimming Pool", "/harsh-pool2.jpeg", 1672, 941, "Scenic poolside view and lounge at Manratan Resort"),
   gDirect("Rooms", "/12.webp", 1918, 1079, "Interconnected room bed with window light"),
   gDirect("Events", "/harsh-event6.jpg", 1672, 941, "Grand convention and celebration banquet"),
   // g("Lifestyle", "inter-3", "Guest at the desk of an interconnected room"),
   gDirect("Rooms", "/final-view/Inter-room4_11zon.webp", 2560, 1441, "Interconnected room comfortable family setup"),
   gDirect("Rooms", "/harsh-interconnected.jpg", 1672, 941, "Deluxe Interconnected Room connected suite view"),
+  gDirect("Events", "/moor-final/festive-decoration.webp", 941, 1672, "Illuminated festive entrance corridor with floral arches, chandeliers, and neon decor"),
+  gDirect("Events", "/moor-final/festive-night.webp", 940, 1674, "Open-air lawn evening event with chandelier canopy, string lights, and banquet seating"),
   gDirect("Events", "/harsh-event7.jpg", 1672, 941, "Exquisite wedding mandap and floral setup"),
   gDirect("Events", "/harsh-event8.jpg", 1672, 941, "Lavish gala dinner and celebration arrangements"),
   gDirect("Events", "/harsh-event9.jpg", 1672, 941, "Special milestone celebration and event ambiance"),
@@ -460,9 +487,7 @@ export const gallery = [
   gDirect("Dining", "/dishes-1.webp", 941, 1672, "Artisan culinary dish at Swadika restaurant"),
   gDirect("Dining", "/dishes-2.webp", 1672, 941, "Fresh gourmet vegetarian preparation"),
   gDirect("Dining", "/dishes-3.webp", 941, 1672, "Signature gourmet specialty at Swadika"),
-  gDirect("Dining", "/dishes-4.webp", 941, 1671, "Chef's curated festive dish presentation"),
   gDirect("Dining", "/dishes-5.webp", 941, 1672, "Authentic vegetarian delicacy"),
-  gDirect("Dining", "/dishes-6.webp", 941, 1672, "Traditional culinary delight at Manratan Resort"),
   gDirect("Dining", "/dishes-7.webp", 941, 1672, "Flavorful Indian gourmet specialty"),
   gDirect("Lobby", "/new-lobby -b.webp", 4096, 3072, "Elegant resort reception and lobby lounge design"),
   gDirect("Rooms", "/Premium-room4_11zon_11zon.webp", 1024, 1536, "Premium Room wide window view"),
@@ -474,14 +499,19 @@ export const gallery = [
   gDirect("Rooms", "/new-premium-5th.webp", 2305, 4096, "Premium Room luxury bathroom and amenities"),
   gDirect("Dining", "/dishes-9.webp", 1672, 941, "Sumptuous multi-cuisine dining spread"),
   gDirect("Dining", "/dishes-10.webp", 1672, 941, "Grand Swadika restaurant dining presentation"),
+  gDirect("Dining", "/moor-final/Steaming-Sizzler.webp", 1672, 941, "Steaming hot sizzler prepared fresh at Swadika restaurant"),
+  gDirect("Dining", "/moor-final/Chef-penne Bowl.webp", 941, 1672, "Chef's signature penne bowl with fresh herbs and sauce"),
+  gDirect("Dining", "/moor-final/new-food.webp", 1672, 941, "Artisanal crispy starter platter garnished with bell peppers and dip at Swadika"),
   gDirect("Rooms", "/18.webp", 1920, 1081, "Executive Suite spacious interior"),
-  gDirect("Rooms", "/Suite-room5_11zon_11zon.webp", 1448, 1086, "Executive Suite master bathroom"),
+  gDirect("Rooms", "/moor-final/executive-suite-1.webp", 1448, 1086, "Executive Suite en-suite marble washroom"),
+  gDirect("Rooms", "/moor-final/executive-suite-2.webp", 1086, 1448, "Executive Suite spacious washroom with premium vanity"),
   gDirect("Rooms", "/20.webp", 4096, 2305, "Executive Suite luxurious bedroom view"),
   gDirect("Rooms", "/harsh-executive2.jpg", 1448, 1086, "Executive Suite grand suite seating view"),
   gDirect("Rooms", "/executive-suite-5th.webp", 2305, 4096, "Executive Suite luxury interior and details"),
   gDirect("Rooms", "/harsh-washroom-gallery.jpg", 941, 1672, "Deluxe Room en-suite washroom with modern fittings"),
   gDirect("Rooms", "/Executive Family Room-washroom-6th.webp", 1914, 1077, "Executive Family Room modern washroom"),
-  gDirect("Rooms", "/Deluxe Interconnected Room-washroom.webp", 3024, 4032, "Deluxe Interconnected Room modern washroom"),
+  gDirect("Rooms", "/moor-final/rooms-washroom-1.webp", 941, 1672, "Modern en-suite washroom with contemporary fixtures"),
+  gDirect("Rooms", "/moor-final/rooms-washroom-2.webp", 941, 1672, "Spacious en-suite washroom with premium fittings"),
   gDirect("Lobby", "/new-lobby -c.webp", 4096, 2305, "Luxurious lobby interior and ambient illumination"),
   g("Narsinghgarh", "mrw-narsinghghar-a", "Scenic view of historic Narsinghgarh"),
   gDirect("Narsinghgarh", "/new-mrw-narsinghghar-b.webp", 1558, 1009, "Heritage landmarks and architecture of Narsinghgarh"),

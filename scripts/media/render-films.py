@@ -86,10 +86,10 @@ WALKTHROUGH = [
     ]),
     ("Blue Diamond pool", [
         ("../final-view/pool.jpeg", "in"),
-        ("film-ref-8", "out"),
+        ("../harsh-pool1.webp", "out"),
     ]),
     ("Sky Lawn", [
-        ("skylawn-sunset", "in"),
+        ("../harsh-exterior.webp", "in"),
     ]),
     ("Banquets", [
         ("film-banquet-1", "in"),
@@ -97,8 +97,8 @@ WALKTHROUGH = [
         ("film-banquet-3", "in"),
     ]),
     ("Narsinghgarh", [
-        ("film-ref-9", "in"),
-        ("../final-view/narsinghgarh1.webp", "out"),
+        ("../final-view/narsinghgarh1.webp", "in"),
+        ("film-ref-9", "out"),
         ("../final-view/narsinghgarh2.webp", "in"),
         ("../final-view/narsinghgarh3.webp", "out"),
         ("../final-view/narsinghgarh4.webp", "in"),

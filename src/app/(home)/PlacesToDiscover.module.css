@@ -20,6 +20,12 @@
 .tile8 { grid-column: 3; grid-row: 3; }
 .tile9 { grid-column: 4; grid-row: 3; }
 .tile9 > img { object-position: 50% 18%; }
+.tile10 { grid-column: 1 / span 2; grid-row: 4; }
+.tile10 h3 { font-size: clamp(22px, 2vw, 28px); }
+.tile10 figcaption { left: 28px; bottom: 24px; }
+.tile11 { grid-column: 3 / span 2; grid-row: 4; }
+.tile11 h3 { font-size: clamp(22px, 2vw, 28px); }
+.tile11 figcaption { left: 28px; bottom: 24px; }
 .mobileGallery { display: none; }
 @media (max-width: 900px) {
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 180px; grid-auto-flow: dense; gap: 10px; }

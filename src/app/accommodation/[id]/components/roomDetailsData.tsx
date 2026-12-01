@@ -31,6 +31,14 @@ export const roomDetailsData = [
         src: "/harsh-washroom-gallery.jpg",
         alt: "Deluxe Room en-suite washroom with modern fittings",
       },
+      {
+        src: "/moor-final/rooms-washroom-1.webp",
+        alt: "Deluxe Room en-suite washroom with modern fittings",
+      },
+      {
+        src: "/moor-final/rooms-washroom-2.webp",
+        alt: "Deluxe Room spacious washroom and premium amenities",
+      },
     ],
     amenities: [
       "HIGH SPEED WIFI",
@@ -72,6 +80,18 @@ export const roomDetailsData = [
       {
         src: "/harsh-interconnected.jpg",
         alt: "Deluxe Interconnected Room connected suite view",
+      },
+      {
+        src: "/harsh-washroom-gallery.jpg",
+        alt: "Deluxe Interconnected Room en-suite washroom with modern fittings",
+      },
+      {
+        src: "/moor-final/rooms-washroom-1.webp",
+        alt: "Deluxe Interconnected Room en-suite washroom with modern fittings",
+      },
+      {
+        src: "/moor-final/rooms-washroom-2.webp",
+        alt: "Deluxe Interconnected Room spacious washroom and premium amenities",
       },
     ],
     amenities: [
@@ -118,6 +138,18 @@ export const roomDetailsData = [
         src: "/harsh-executive-family3.jpg",
         alt: "Executive Family Room ambient lighting and styling",
       },
+      {
+        src: "/harsh-washroom-gallery.jpg",
+        alt: "Executive Family Room en-suite washroom with modern fittings",
+      },
+      {
+        src: "/moor-final/rooms-washroom-1.webp",
+        alt: "Executive Family Room en-suite washroom with modern fittings",
+      },
+      {
+        src: "/moor-final/rooms-washroom-2.webp",
+        alt: "Executive Family Room spacious washroom and premium amenities",
+      },
     ],
     amenities: [
       "HIGH SPEED WIFI",
@@ -159,6 +191,18 @@ export const roomDetailsData = [
       {
         src: "/new-premium-3rd.webp",
         alt: "Premium Room elegant interior view",
+      },
+      {
+        src: "/harsh-washroom-gallery.jpg",
+        alt: "Premium Room en-suite washroom with modern fittings",
+      },
+      {
+        src: "/moor-final/rooms-washroom-1.webp",
+        alt: "Premium Room en-suite washroom with modern fittings",
+      },
+      {
+        src: "/moor-final/rooms-washroom-2.webp",
+        alt: "Premium Room spacious washroom and premium amenities",
       },
     ],
     amenities: [
@@ -206,8 +250,12 @@ export const roomDetailsData = [
         alt: "Executive Suite luxury interior and details",
       },
       {
-        src: "/Suite-room5_11zon_11zon.webp",
-        alt: "Suite Room View 5",
+        src: "/moor-final/executive-suite-1.webp",
+        alt: "Executive Suite en-suite marble washroom",
+      },
+      {
+        src: "/moor-final/executive-suite-2.webp",
+        alt: "Executive Suite spacious washroom with premium vanity",
       },
     ],
     amenities: [

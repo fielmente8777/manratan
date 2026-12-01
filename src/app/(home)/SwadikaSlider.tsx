@@ -50,20 +50,28 @@ const slides = [
     sizes: "(max-width: 640px) 80vw, (max-width: 900px) 66vw, 560px",
   },
   {
-    src: "/dishes-6.webp",
-    alt: "Authentic culinary preparation from Swadika restaurant",
-    caption: "Authentic culinary preparations",
-    widthClass: "!w-[54vw] sm:!w-[min(33vw,260px)]",
-    aspectClass: "aspect-[941/1672]",
-    sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
-  },
-  {
     src: "/dishes-9.webp",
     alt: "Sumptuous dining spread at Swadika restaurant",
     caption: "Handcrafted gourmet flavours",
     widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
     aspectClass: "aspect-[16/9]",
     sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
+  },
+  {
+    src: "/moor-final/Steaming-Sizzler.webp",
+    alt: "Steaming hot sizzler prepared fresh at Swadika restaurant",
+    caption: "Sizzling gourmet delicacies",
+    widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
+    aspectClass: "aspect-[16/9]",
+    sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
+  },
+  {
+    src: "/moor-final/Chef-penne Bowl.webp",
+    alt: "Chef's signature penne bowl with fresh herbs and sauce",
+    caption: "Chef's signature penne bowl",
+    widthClass: "!w-[54vw] sm:!w-[min(33vw,260px)]",
+    aspectClass: "aspect-[941/1672]",
+    sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
   },
 ];
 

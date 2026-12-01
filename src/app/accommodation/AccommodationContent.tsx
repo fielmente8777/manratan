@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import BookingForm from "@/components/BookingForm";
+import AmenitiesDecor from "@/components/site/AmenitiesDecor";
 
 const tags = [
   ["suite", "couple"],
@@ -21,7 +22,7 @@ export default function AccommodationContent() {
     return `rm${visible && preceding % 2 ? " flip" : ""}${visible ? "" : " is-hidden"}`;
   };
   return (
-    <main className="accommodation-page" id="top">
+    <main className="accommodation-page max_screen_width mx-auto bg-stone" id="top">
       <header className="hero ab-hero acc-hero">
         <img
           className="hero-img"
@@ -660,8 +661,11 @@ export default function AccommodationContent() {
           </article>
         </div>
       </section>
-      <section className="sec ink" id="in-room" aria-labelledby="inroom-title">
-        <div className="wrap">
+      <section className="sec ink relative overflow-hidden" id="in-room" aria-labelledby="inroom-title">
+        {/* Background Layer: Glued to outer corners of section with plenty of gap to cards */}
+        <AmenitiesDecor />
+
+        <div className="wrap relative z-10">
           <div
             className="center rv"
             style={{
@@ -688,7 +692,7 @@ export default function AccommodationContent() {
               <span className="script">{"things"}</span>
             </h2>
           </div>
-          <ul className="amen-grid amen-6">
+          <ul className="amen-grid amen-8">
             <li className="amen rv">
               <div className="amen-box">
                 <div className="amen-ico" aria-hidden="true">
@@ -767,6 +771,27 @@ export default function AccommodationContent() {
                     viewBox="0 0 64 64"
                     aria-hidden="true"
                   >
+                    <path d="M10 20v8M10 24h18a8 8 0 0 1 8 8v5"></path>
+                    <path d="M26 37h20l-3 6H29z"></path>
+                    <path d="M31 48v4M36 48v6M41 48v4M33 57v3M38 57v3"></path>
+                    <path d="M45 16c-1.5-2-1.5-4 0-6M51 18c-1.5-2-1.5-4 0-6"></path>
+                  </svg>
+                </div>
+                <h3 className="amen-name">{"24x7 Hot Water"}</h3>
+              </div>
+            </li>
+            <li className="amen rv">
+              <div className="amen-box">
+                <div className="amen-ico" aria-hidden="true">
+                  <svg
+                    stroke="currentColor"
+                    strokeWidth="1.3"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    fill="none"
+                    viewBox="0 0 64 64"
+                    aria-hidden="true"
+                  >
                     <path d="M24 22h16v6l4 6v20a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4V34l4-6z"></path>
                     <path d="M26 22v-6h12v6M32 16V9h8"></path>
                     <path d="M20 40h24"></path>
@@ -775,6 +800,34 @@ export default function AccommodationContent() {
                   </svg>
                 </div>
                 <h3 className="amen-name">{"Premium bath amenities"}</h3>
+              </div>
+            </li>
+            <li className="amen rv">
+              <div className="amen-box">
+                <div className="amen-ico" aria-hidden="true">
+                  <svg
+                    stroke="currentColor"
+                    strokeWidth="1.3"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    fill="none"
+                    viewBox="0 0 64 64"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 17h8v4h-8z"></path>
+                    <path d="M13 25l2-4h8l2 4"></path>
+                    <path d="M13 25v22a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V25"></path>
+                    <path d="M11 49h16"></path>
+                    <path d="M16 34h6"></path>
+                    <path d="M39 15h6v12h-6z"></path>
+                    <path d="M45 18h4M45 21h4M45 24h4"></path>
+                    <path d="M42 27v7l-2 12v3a2 2 0 0 0 4 0v-3l-2-12v-7"></path>
+                    <path d="M32 20v-4M30 18h4"></path>
+                    <circle cx="51" cy="40" r="2.5"></circle>
+                    <circle cx="31" cy="42" r="1.5"></circle>
+                  </svg>
+                </div>
+                <h3 className="amen-name">{"Toiletries"}</h3>
               </div>
             </li>
             <li className="amen rv">

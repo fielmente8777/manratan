@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import HomeHero from "./(home)/HomeHero";
 import RoomsRail from "./(home)/RoomsRail";
 import PlacesToDiscover from "./(home)/PlacesToDiscover";
+import Testimonials from "./(home)/Testimonials";
 import { About, Amenities, Celebrations, EscapeCTA, EvolvesWithLight, ManratanByNight, PlacesNearby, RoyalCharm, Spaces, Swadika, Walkthrough } from "./(home)/sections";
 
 export const metadata: Metadata = {
@@ -28,6 +29,7 @@ export default function Home() {
       {/* <RoyalCharm /> */}
       <PlacesNearby />
       <PlacesToDiscover />
+      <Testimonials />
       <EscapeCTA />
     </main>
   );

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import AmenitiesDecor, { PendantLampsDecor } from "@/components/site/AmenitiesDecor";
 import AmenityIcon from "@/components/site/AmenityIcon";
 import NightGallery from "./NightGallery";
 import BookButton from "@/components/site/BookButton";
@@ -201,7 +202,7 @@ const spaces = [
   {
     label: "Reception",
     focus: "31% 55%",
-    href: "/gallery?category=lobby",
+    href: "/gallery?category=reception",
     line: "A namaste at the door, under crystal chandeliers",
     img: {
       src: "/final-view/reception.webp",
@@ -236,14 +237,14 @@ const spaces = [
   },
   {
     label: "Sky Lawn",
-    focus: "42% 60%",
+    focus: "50% 50%",
     href: "/weddings-&-events",
     line: "Open-air evenings as the sun sets over the hills",
     img: {
-      src: "/final-view/skylawn.webp",
-      width: 2400,
-      height: 1600,
-      alt: "Sky Lawn lounge seating beside the resort at sunset, hills beyond",
+      src: "/event3_11zon.webp",
+      width: 1448,
+      height: 1086,
+      alt: "Sky Lawn open-air event space and celebration views at Manratan Resort",
     },
   },
   {
@@ -285,34 +286,40 @@ export function Spaces() {
 
 export function Amenities() {
   return (
-    <SectionWithContainer
-      defaultPadding={false}
-      sectionId="amenities"
-      sectionClassName="scroll-mt-20 bg-ink pb-16 pt-10 text-stone md:pb-20"
-      sectionProps={{ "aria-labelledby": "amenities-title" }}
-    >
-        <div className="flex flex-col items-center">
-          <div className="mb-7 flex items-center gap-4 text-brass-light" aria-hidden="true">
-            <span className="h-px w-16 bg-current/70" />
-            <svg viewBox="0 0 14 20" fill="none" className="h-5 w-3.5">
-              <path d="m7 2 5 8-5 8-5-8 5-8Z" stroke="currentColor" />
-            </svg>
-            <span className="h-px w-16 bg-current/70" />
+    <div className="relative w-full overflow-hidden bg-ink scroll-mt-20">
+      {/* Background Layer: Glued to outer corners of section with plenty of gap to cards */}
+      <AmenitiesDecor />
+
+      {/* Main Section & Container Content */}
+      <Section
+        id="amenities"
+        defaultPadding={false}
+        className="relative z-10 pb-16 pt-10 text-stone md:pb-20"
+        aria-labelledby="amenities-title"
+      >
+        <Container>
+          <div className="flex flex-col items-center">
+            <div className="mb-7 flex items-center gap-4 text-brass-light" aria-hidden="true">
+              <span className="h-px w-16 bg-current/70" />
+              <svg viewBox="0 0 14 20" fill="none" className="h-5 w-3.5">
+                <path d="m7 2 5 8-5 8-5-8 5-8Z" stroke="currentColor" />
+              </svg>
+              <span className="h-px w-16 bg-current/70" />
+            </div>
+            <h2 id="amenities-title" className="text-center">
+              <span className="t-display block text-[clamp(2.5rem,4.6vw,4rem)] leading-[1.2]!">Amenities</span>
+              <span className="t-script mt-3 block text-[clamp(1.8rem,3vw,2.75rem)] leading-[1.25]! text-brass-light sm:translate-x-8">
+                at your convenience
+              </span>
+            </h2>
           </div>
-          <h2 id="amenities-title" className="text-center">
-            <span className="t-display block text-[clamp(2.5rem,4.6vw,4rem)] leading-[1.2]!">Amenities</span>
-            <span className="t-script mt-3 block text-[clamp(1.8rem,3vw,2.75rem)] leading-[1.25]! text-brass-light sm:translate-x-8">
-              at your convenience
-            </span>
-          </h2>
-        </div>
-        <ul className="mx-auto mt-12 grid max-w-[1120px] grid-cols-2 gap-3 md:mt-20 md:gap-4 lg:grid-cols-4">
-          {amenities.map((a) => {
+          <ul className="mx-auto mt-12 grid grid-cols-2 gap-3 md:mt-20 md:gap-4 lg:grid-cols-5">
+          {amenities.map((a, index) => {
             const body = (
               <>
-                <AmenityIcon name={a.icon} className="h-12 w-12 shrink-0 text-brass-light md:h-14 md:w-14" />
+                <AmenityIcon name={a.icon} className="h-10 w-10 shrink-0 text-brass-light transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12 md:h-14 md:w-14" />
                 <div className="mt-4 flex flex-col items-center justify-center">
-                  <h3 className="t-display max-w-[22ch] text-[0.95rem] leading-[1.45]! sm:text-[1.125rem] md:text-[1.25rem]">
+                  <h3 className="t-display max-w-[22ch] text-[0.875rem] leading-[1.4]! transition-colors duration-300 group-hover:text-stone-50 sm:text-[1rem] md:text-[1.125rem]">
                     {a.name}
                   </h3>
                   {a.icon === "dining" && (
@@ -324,22 +331,33 @@ export function Amenities() {
               </>
             );
             return (
-              <li key={a.name} className="overflow-hidden rounded-[14px] border border-brass-light/30 bg-white/[0.02]">
+              <li
+                key={a.name}
+                className={`group overflow-hidden rounded-[14px] border border-brass-light/30 bg-ink/90 transition-all duration-300 hover:border-brass-light/60 hover:bg-brass-light/[0.08] ${
+                  index === 10 ? "lg:col-start-2" : ""
+                } ${
+                  index === 12
+                    ? "col-span-2 justify-self-center w-full max-w-[calc(50%-6px)] lg:col-span-1 lg:max-w-none lg:w-auto lg:justify-self-auto"
+                    : ""
+                }`}
+              >
                 {a.href ? (
                   <Link
                     href={a.href}
-                    className="flex h-full min-h-[176px] flex-col items-center justify-start px-4 py-6 text-center transition-colors duration-300 hover:bg-brass-light/[0.06] focus-visible:bg-brass-light/[0.06] md:min-h-[196px] md:px-5"
+                    className="flex h-full min-h-[160px] flex-col items-center justify-start px-3 py-5 text-center focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-brass-light sm:min-h-[180px] sm:px-4 sm:py-6"
                   >
                     {body}
                   </Link>
                 ) : (
-                  <div className="flex h-full min-h-[176px] flex-col items-center justify-start px-4 py-6 text-center md:min-h-[196px] md:px-5">{body}</div>
+                  <div className="flex h-full min-h-[160px] flex-col items-center justify-start px-3 py-5 text-center sm:min-h-[180px] sm:px-4 sm:py-6">{body}</div>
                 )}
               </li>
             );
           })}
         </ul>
-    </SectionWithContainer>
+        </Container>
+      </Section>
+    </div>
   );
 }
 
@@ -349,10 +367,12 @@ export function Celebrations() {
   return (
     <SectionWithContainer
       defaultPadding={false}
-      sectionClassName="bg-ink py-24 text-stone md:py-32"
+      sectionClassName="relative overflow-hidden bg-ink py-24 text-stone md:py-32"
       sectionProps={{ "aria-labelledby": "events-title" }}
     >
-        <div id="events-title">
+        <PendantLampsDecor side="left" />
+      <PendantLampsDecor side="right" />
+        <div id="events-title" className="relative z-10">
           <Title
             main="Events"
             script="At Manratan Resort"
@@ -360,16 +380,18 @@ export function Celebrations() {
             tone="light"
           />
         </div>
-        <p className="t-body-light mx-auto mt-8 max-w-[66ch] text-center">
+        <p className="t-body-light relative z-10 mx-auto mt-8 max-w-[66ch] text-center">
           Destination weddings and pre-wedding soirées, sangeet nights in the
           Blue Sapphire hall, candlelight dinners by the pool and receptions for
           up to 4,000 guests on the Red Coral Lawn, with pure vegetarian
           catering throughout.
         </p>
 
-        <EventsGrid />
+        <div className="relative z-10">
+          <EventsGrid />
+        </div>
 
-        <div className="mt-12 text-center">
+        <div className="relative z-10 mt-12 text-center">
           <LineLink href="/weddings-&-events" tone="light">
             Explore weddings & events
           </LineLink>

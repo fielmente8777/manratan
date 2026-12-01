@@ -114,7 +114,7 @@ export default function Header() {
 
       <MenuOverlay open={open} onClose={() => setOpen(false)} onBook={() => { setOpen(false); setIsOpenPopUpForm(true); }} />
 
-      {!transparentRoute && <div className="h-[76px] bg-ink" aria-hidden="true" />}
+      {!transparentRoute && <div className="max_screen_width mx-auto h-[76px] bg-ink" aria-hidden="true" />}
     </>
   );
 }

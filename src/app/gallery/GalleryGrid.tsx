@@ -51,10 +51,11 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
   const desktopCols = useMemo(() => {
     const cols: Array<Array<{ it: (typeof items)[number]; originalIndex: number }>> = [[], [], []];
     const heights = [0, 0, 0];
+    const EPS = 0.02;
     items.forEach((it, originalIndex) => {
       let minCol = 0;
       for (let c = 1; c < 3; c++) {
-        if (heights[c] < heights[minCol]) minCol = c;
+        if (heights[c] < heights[minCol] - EPS) minCol = c;
       }
       cols[minCol].push({ it, originalIndex });
       heights[minCol] += (it.height || 1000) / (it.width || 1000);
@@ -65,9 +66,10 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
   const tabletCols = useMemo(() => {
     const cols: Array<Array<{ it: (typeof items)[number]; originalIndex: number }>> = [[], []];
     const heights = [0, 0];
+    const EPS = 0.02;
     items.forEach((it, originalIndex) => {
       let minCol = 0;
-      if (heights[1] < heights[0]) minCol = 1;
+      if (heights[1] < heights[0] - EPS) minCol = 1;
       cols[minCol].push({ it, originalIndex });
       heights[minCol] += (it.height || 1000) / (it.width || 1000);
     });

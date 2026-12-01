@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Container, GemRule, Title } from "@/components/site/ui";
+import { GemRule, Title } from "@/components/site/ui";
+import { Container, Section, SectionWithContainer } from "@/components/sectionComponants";
 import GalleryGrid from "./GalleryGrid";
 
 export const metadata: Metadata = {
@@ -11,8 +12,8 @@ export const metadata: Metadata = {
 
 export default function GalleryPage() {
   return (
-    <main className="bg-stone">
-      <section className="pt-20 pb-8 md:pt-24">
+    <main className="max_screen_width mx-auto bg-stone">
+      <Section defaultPadding={false} className="pt-20 pb-8 md:pt-24">
         <Container className="max-w-[760px] text-center">
           <Title as="h1" main="Gallery" script="A visual journey" align="center" />
           <p className="t-body mx-auto mt-8 max-w-[52ch]">
@@ -21,12 +22,10 @@ export default function GalleryPage() {
           </p>
           <GemRule className="mx-auto mt-10 max-w-[180px]" />
         </Container>
-      </section>
-      <section className="pb-28">
-        <Container>
-          <GalleryGrid />
-        </Container>
-      </section>
+      </Section>
+      <SectionWithContainer defaultPadding={false} sectionClassName="pb-28">
+        <GalleryGrid />
+      </SectionWithContainer>
     </main>
   );
 }

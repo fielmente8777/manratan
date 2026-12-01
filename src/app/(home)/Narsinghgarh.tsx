@@ -53,7 +53,7 @@ export default function Narsinghgarh() {
           }}
         >
           <video
-            src="/final-view/narsinghar (1).mp4"
+            src="/moor-final/narsinghar (1).mp4"
             poster="/media/narsinghgarh-film.jpg"
             autoPlay
             loop
@@ -87,7 +87,7 @@ export default function Narsinghgarh() {
       {filmOpen && (
         <FilmModal
           title="Narsinghgarh — The Mini Kashmir of Malwa"
-          src="/final-view/narsinghar (1).mp4"
+          src="/moor-final/narsinghar (1).mp4"
           chapters={false}
           onClose={() => setFilmOpen(false)}
         />

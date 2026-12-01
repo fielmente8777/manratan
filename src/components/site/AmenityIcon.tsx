@@ -99,6 +99,50 @@ export default function AmenityIcon({ name, className = "h-8 w-8" }: { name: Nam
         <circle cx="16" cy="24.2" r="1.2" fill="currentColor" />
       </>
     ),
+    laundry: (
+      <>
+        <rect x="6" y="4" width="20" height="24" rx="3" {...common} />
+        <path d="M6 10.5h20" {...common} />
+        <circle cx="10" cy="7.25" r="1.2" {...common} />
+        <circle cx="14" cy="7.25" r="0.8" fill="currentColor" />
+        <circle cx="16" cy="19" r="6" {...common} />
+        <path d="M13.5 19.5c1-1 3.5 1 5 0" {...common} />
+      </>
+    ),
+    breakfast: (
+      <>
+        <path d="M5 25h22" {...common} />
+        <path d="M7 14h14v6a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5v-6Z" {...common} />
+        <path d="M21 16h2a2.5 2.5 0 0 1 0 5h-2" {...common} />
+        <path d="M11 10.5c0-1.8 1-2.5 0-4M15 10.5c0-1.8 1-2.5 0-4M19 10.5c0-1.8 1-2.5 0-4" {...common} />
+      </>
+    ),
+    security: (
+      <>
+        <path d="M4 10h5v12M9 16h4" {...common} />
+        <path d="M13 11 25 7v9l-12-3.5Z" {...common} />
+        <path d="M11 9.5 27 5" {...common} />
+        <ellipse cx="25" cy="11.5" rx="1.5" ry="4.5" {...common} />
+        <circle cx="21" cy="11.5" r="1" fill="currentColor" />
+        <path d="M28 8.5a4.5 4.5 0 0 1 0 6" {...common} />
+      </>
+    ),
+    lift: (
+      <>
+        <rect x="7" y="4" width="18" height="24" rx="2" {...common} />
+        <path d="M16 11v17M7 11h18M4 28h24" {...common} />
+        <path d="M11 8.5 12.5 6 14 8.5h-3ZM18 6.5 19.5 9 21 6.5h-3Z" fill="currentColor" />
+      </>
+    ),
+    toiletries: (
+      <>
+        <rect x="6" y="13" width="9" height="14" rx="2" {...common} />
+        <path d="M10.5 13V8.5M8 8.5h5M8 8.5l-2 1.5" {...common} />
+        <rect x="17" y="15" width="9" height="12" rx="2" {...common} />
+        <rect x="19.5" y="12" width="4" height="3" rx="0.5" {...common} />
+        <path d="M8.5 20h4M19.5 21h4M4 27h24" {...common} />
+      </>
+    ),
   };
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
