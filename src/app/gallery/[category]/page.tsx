@@ -9,6 +9,8 @@ const bySlug = new Map(galleryCategories.map((c) => [c.slug, c]));
 const slugAliases: Record<string, GallerySlug> = {
   exteriors: "exterior",
   narsingha: "narsinghgarh",
+  skylawn: "sky-lawn",
+  events: "banquet",
 };
 
 export async function generateMetadata({

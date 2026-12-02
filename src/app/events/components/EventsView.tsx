@@ -65,9 +65,9 @@ const reels = [
   },
   {
     tag: "Weddings",
-    title: "A mandap by the Blue Diamond pool",
-    img: "/moor-final/2-reel-poster.webp",
-    video: "/moor-final/2-reel.mp4",
+    title: "Wedding celebrations at Manratan Resort",
+    img: "/moor-final/reel-2-poster.webp",
+    video: "/moor-final/reel-2.mp4",
   },
   {
     tag: "Sangeet",

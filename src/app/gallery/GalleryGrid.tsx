@@ -10,6 +10,8 @@ const bySlug = new Map(galleryCategories.map((c) => [c.slug, c]));
 const slugAliases: Record<string, GallerySlug> = {
   exteriors: "exterior",
   narsingha: "narsinghgarh",
+  skylawn: "sky-lawn",
+  events: "banquet",
 };
 
 /** Read category from pathname (/gallery/swimming-pool) or ?category=; unknown values fall back to All. */
@@ -46,6 +48,31 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
   const lastTrigger = useRef<HTMLElement | null>(null);
   const touch = useRef<{ x: number; y: number } | null>(null);
   const activeThumbRef = useRef<HTMLButtonElement | null>(null);
+  const tablistRef = useRef<HTMLDivElement>(null);
+  const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({});
+  const drag = useRef({ active: false, startX: 0, scrollLeft: 0, moved: false });
+
+  useEffect(() => {
+    const el = tablistRef.current;
+    if (!el) return;
+    const onWheel = (e: WheelEvent) => {
+      if (el.scrollWidth <= el.clientWidth) return;
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        el.scrollLeft += e.deltaY;
+      }
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => el.removeEventListener("wheel", onWheel);
+  }, []);
+
+  useEffect(() => {
+    const container = tablistRef.current;
+    const btn = tabRefs.current[slug];
+    if (!container || !btn) return;
+    const targetLeft = btn.offsetLeft - container.clientWidth / 2 + btn.offsetWidth / 2;
+    container.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+  }, [slug]);
 
   // Height-balanced column layout (shortest-column masonry) so all columns end evenly with no empty right spaces
   const desktopCols = useMemo(() => {
@@ -158,18 +185,55 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
 
   return (
     <>
-      <div role="tablist" aria-label="Gallery categories" className="no-scrollbar -mx-5 flex gap-7 overflow-x-auto px-5 pb-2 lg:justify-center">
+      <div
+        ref={tablistRef}
+        role="tablist"
+        aria-label="Gallery categories"
+        onMouseDown={(e) => {
+          const el = tablistRef.current;
+          if (!el) return;
+          drag.current = {
+            active: true,
+            startX: e.pageX - el.offsetLeft,
+            scrollLeft: el.scrollLeft,
+            moved: false,
+          };
+        }}
+        onMouseMove={(e) => {
+          const el = tablistRef.current;
+          if (!el || !drag.current.active) return;
+          const dx = e.pageX - el.offsetLeft - drag.current.startX;
+          if (Math.abs(dx) > 4) drag.current.moved = true;
+          el.scrollLeft = drag.current.scrollLeft - dx;
+        }}
+        onMouseUp={() => {
+          drag.current.active = false;
+        }}
+        onMouseLeave={() => {
+          drag.current.active = false;
+        }}
+        className="no-scrollbar -mx-5 flex cursor-grab items-center gap-7 overflow-x-auto px-5 pb-2 select-none active:cursor-grabbing"
+      >
         {galleryCategories.map((c) => {
           const on = slug === c.slug;
           const n = c.slug === "all" ? gallery.length : counts.get(c.label) ?? 0;
           return (
             <button
               key={c.slug}
+              ref={(el) => {
+                tabRefs.current[c.slug] = el;
+              }}
               role="tab"
               aria-selected={on}
               aria-controls="gallery-grid"
-              onClick={() => choose(c.slug)}
-              className={`t-label relative shrink-0 py-2 transition-colors ${on ? "text-ink" : "text-taupe/70 hover:text-ink"}`}
+              onClick={() => {
+                if (drag.current.moved) {
+                  drag.current.moved = false;
+                  return;
+                }
+                choose(c.slug);
+              }}
+              className={`t-label relative shrink-0 py-2 !text-[0.82rem] sm:!text-[0.85rem] transition-colors cursor-pointer ${on ? "text-ink" : "text-taupe/70 hover:text-ink"}`}
             >
               {c.label}
               <span className="ml-1.5 text-[0.65em] tabular-nums opacity-60">{n}</span>

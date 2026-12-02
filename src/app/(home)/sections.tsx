@@ -226,7 +226,7 @@ const spaces = [
   {
     label: "Banquet",
     focus: "50% 50%",
-    href: "/weddings-&-events",
+    href: "/gallery/banquet",
     line: "The Blue Sapphire and Golden Sapphire halls",
     img: {
       src: "/final-view/banquet.webp",
@@ -238,7 +238,7 @@ const spaces = [
   {
     label: "Sky Lawn",
     focus: "50% 50%",
-    href: "/weddings-&-events",
+    href: "/gallery/sky-lawn",
     line: "Open-air evenings as the sun sets over the hills",
     img: {
       src: "/event3_11zon.webp",
