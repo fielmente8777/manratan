@@ -214,7 +214,7 @@ const spaces = [
   {
     label: "Swadika",
     focus: "50% 50%",
-    href: "/gallery?category=dining",
+    href: "/gallery/swadika",
     line: "Pure vegetarian dining in a chandelier-lit hall",
     img: {
       src: "/final-view/swadika.webp",
@@ -711,7 +711,7 @@ export function EscapeCTA({
             fill
             quality={90}
             sizes="(max-width: 1024px) 100vw, 75vw"
-            className={`-z-20 object-cover ${isLeft ? "object-[center_35%]" : "object-[30%_50%]"} transition-transform duration-700 ease-out group-hover:scale-105`}
+            className={`-z-20 object-cover ${isLeft ? "object-[center_35%]" : "object-[30%_50%]"} transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105`}
           />
           {/* Overlay */}
           <div className={`absolute inset-0 -z-10 ${isLeft ? "bg-gradient-to-r from-ink/85 via-ink/45 to-transparent sm:w-[75%] lg:w-[68%]" : "bg-[#1e140d]/65"}`} />

@@ -9,6 +9,7 @@ import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import { countries } from "@/utils/constent";
 import { startOfToday, toLocalISODate } from "@/utils/dates";
+import LocationMap from "./LocationMap";
 
 const faqs = [
   {
@@ -192,14 +193,6 @@ export default function ContactView() {
                 >
                   <FaWhatsapp className="w-4 h-4 shrink-0 text-[16px]" />
                   WhatsApp us
-                </a>
-                <a
-                  className="inline-flex items-center justify-center gap-3 min-h-[52px] px-[30px] rounded-full font-sans font-semibold text-[11px] tracking-[0.2em] uppercase text-[#221811] hover:text-[#F6EFE4] bg-transparent hover:bg-[#221811] border border-[#221811]/35 transition-all duration-300 hover:-translate-y-0.5 cursor-pointer whitespace-nowrap"
-                  href="https://maps.google.com/?q=Manratan+Resort+Narsinghgarh+MP"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  View on Google Maps
                 </a>
               </div>
             </div>
@@ -453,24 +446,17 @@ export default function ContactView() {
                   </em>
                 </li>
               </ul>
-              <a
-                className="inline-flex items-center gap-3.5 hover:gap-5 min-h-[44px] font-sans font-semibold text-[11px] tracking-[0.22em] uppercase text-[#221811] hover:text-[#7A5F3A] border-b border-current self-start transition-all duration-300"
-                href="https://maps.google.com/?q=Manratan+Resort+Narsinghgarh+MP"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Get directions
-                <svg width="18" height="10" viewBox="0 0 18 10" fill="none" aria-hidden="true" className="transition-transform duration-300">
-                  <path d="M0 5h16M12 1l4 4-4 4" stroke="currentColor" strokeWidth="1.2" />
-                </svg>
-              </a>
             </div>
           </div>
+
         </div>
       </section>
 
+      {/* ============ LOCATION MAP ============ */}
+      <LocationMap />
+
       {/* ============ FAQS ============ */}
-      <section className="relative py-[clamp(88px,9vw,132px)] bg-[#FBF7EF]" id="faqs" aria-labelledby="faq-title">
+      <section className="relative py-[clamp(88px,9vw,132px)] bg-[#F2EADD]" id="faqs" aria-labelledby="faq-title">
         <div className="max-w-[1440px] mx-auto px-[clamp(20px,5.6vw,80px)] grid grid-cols-12 gap-x-[clamp(20px,2.8vw,40px)] gap-y-12 items-start">
           <div className="col-span-12 lg:col-span-4 flex flex-col gap-6">
             <p className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#7A5F3A]">

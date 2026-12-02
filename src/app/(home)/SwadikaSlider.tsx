@@ -73,6 +73,14 @@ const slides = [
     aspectClass: "aspect-[941/1672]",
     sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
   },
+  {
+    src: "/moor-final/Swadika-shadow.jpeg",
+    alt: "Artistic culinary plating with savoury rolls in rich spiced gravy at Swadika",
+    caption: "Crafted for every craving at Swadika",
+    widthClass: "!w-[60vw] sm:!w-[min(38vw,310px)]",
+    aspectClass: "aspect-[897/1067]",
+    sizes: "(max-width: 640px) 60vw, (max-width: 816px) 38vw, 310px",
+  },
 ];
 
 /* Loop mode needs more slides than are visible at once, so the set is doubled; the counter uses realIndex % length. */

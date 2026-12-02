@@ -76,7 +76,12 @@ export default function RoomsRail() {
           <p className="t-label shrink-0 text-taupe">Also at Manratan</p>
           <div className="flex flex-wrap justify-center gap-3 text-sm text-ink">
             <span className="rounded-full border border-ink/20 px-5 py-2">Pooja Room</span>
-            <span className="rounded-full border border-ink/20 px-5 py-2">Parlour Room</span>
+            <Link
+              href="/gallery/parlour-room"
+              className="rounded-full border border-ink/20 px-5 py-2 transition-colors hover:border-ink hover:bg-ink hover:text-stone"
+            >
+              Parlour Room
+            </Link>
           </div>
         </div>
     </SectionWithContainer>

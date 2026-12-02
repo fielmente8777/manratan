@@ -12,6 +12,9 @@ const slugAliases: Record<string, GallerySlug> = {
   narsingha: "narsinghgarh",
   skylawn: "sky-lawn",
   events: "banquet",
+  parlour: "parlour-room",
+  parlourroom: "parlour-room",
+  dining: "swadika",
 };
 
 /** Read category from pathname (/gallery/swimming-pool) or ?category=; unknown values fall back to All. */

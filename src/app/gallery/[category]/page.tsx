@@ -11,6 +11,9 @@ const slugAliases: Record<string, GallerySlug> = {
   narsingha: "narsinghgarh",
   skylawn: "sky-lawn",
   events: "banquet",
+  parlour: "parlour-room",
+  parlourroom: "parlour-room",
+  dining: "swadika",
 };
 
 export async function generateMetadata({

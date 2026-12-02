@@ -38,7 +38,7 @@ export default function OurStoryPage() {
       />
 
       <SectionWithContainer defaultPadding={false} sectionClassName="py-20 md:py-28 lg:py-32">
-        <div className="grid gap-10 lg:gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
+        <div className="grid gap-8 lg:gap-14 xl:gap-16 lg:grid-cols-2 lg:items-center">
           <div className="flex flex-col items-center text-center">
             {/* Ornament: hairline · rhombus · hairline */}
             <div className="flex items-center justify-center gap-5 text-brass" aria-hidden="true">
@@ -61,19 +61,19 @@ export default function OurStoryPage() {
               </div>
             </div>
 
-            <h3 className="font-ivy mt-8 text-[clamp(1.15rem,1.55vw,1.5rem)] font-normal leading-snug text-ink xl:whitespace-nowrap text-center">
+            <h3 className="font-ivy mt-8 text-[clamp(1.15rem,1.55vw,1.5rem)] font-normal leading-snug text-ink text-center">
               We believe a stay should be more than a place to spend the night.
             </h3>
 
             {/* Mobile view image: right after "spend the night" */}
             <div className="group relative mt-7 aspect-[4/3] w-full overflow-hidden lg:hidden">
               <Image
-                src="/reception1_11zon.webp"
-                alt="The Manratan lobby reception and seating lounge"
+                src="/aboutpage/banner_11zon.webp"
+                alt="Aerial daytime view of Manratan Resort and surrounding green fields"
                 fill
                 quality={90}
                 sizes="100vw"
-                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+                className="object-cover object-center transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
               />
             </div>
 
@@ -83,14 +83,14 @@ export default function OurStoryPage() {
           </div>
 
           {/* Desktop view image */}
-          <div className="hidden lg:block group relative aspect-[4/3] w-full overflow-hidden lg:-translate-x-3 xl:-translate-x-5">
+          <div className="hidden lg:block group relative aspect-[4/4.2] w-full min-h-[480px] lg:min-h-[520px] overflow-hidden">
             <Image
-              src="/reception1_11zon.webp"
-              alt="The Manratan lobby reception and seating lounge"
+              src="/aboutpage/banner_11zon.webp"
+              alt="Aerial daytime view of Manratan Resort and surrounding green fields"
               fill
               quality={90}
-              sizes="(max-width: 1024px) 100vw, 45vw"
-              className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-center transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
             />
           </div>
         </div>
@@ -105,7 +105,7 @@ export default function OurStoryPage() {
         <div className="relative z-10 grid gap-8 lg:gap-14 xl:gap-16 lg:grid-cols-2 lg:items-center">
           {/* Desktop view image */}
           <div className="hidden lg:block group relative aspect-[4/4.2] w-full min-h-[480px] lg:min-h-[520px] overflow-hidden">
-            <Image src="/aboutpage/banner_11zon.webp" alt="Manratan Resort banner" fill quality={85} sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
+            <Image src="/gallery1.webp" alt="Manratan Resort illuminated facade and gardens at night" fill quality={85} sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
           </div>
 
           <div className="flex flex-col justify-center w-full">
@@ -116,12 +116,12 @@ export default function OurStoryPage() {
             {/* Mobile view image: after heading, before description */}
             <div className="group relative mt-3 mb-3 sm:mt-4 sm:mb-4 aspect-[4/3] w-full overflow-hidden lg:hidden">
               <Image
-                src="/aboutpage/banner_11zon.webp"
-                alt="Manratan Resort banner"
+                src="/gallery1.webp"
+                alt="Manratan Resort illuminated facade and gardens at night"
                 fill
                 quality={85}
                 sizes="100vw"
-                className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                className="object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
               />
             </div>
 
@@ -199,7 +199,7 @@ export default function OurStoryPage() {
           ].map((c) => (
             <article key={c.t} className="group cursor-pointer">
               <div className="relative aspect-[4/5] overflow-hidden rounded-t-full bg-ink/10">
-                <Image src={c.img.src} alt={c.img.alt} fill quality={85} sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
+                <Image src={c.img.src} alt={c.img.alt} fill quality={85} sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
               </div>
               <p className="mt-6 text-[0.56rem] sm:text-[0.59rem] tracking-[0.22em] text-brass uppercase font-medium">{c.tag}</p>
               <h3 className="t-display mt-2 text-[1.45rem] sm:text-[1.6rem] tracking-[0.03em] text-ink">{c.t}</h3>
