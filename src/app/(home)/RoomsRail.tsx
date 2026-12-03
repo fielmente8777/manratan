@@ -78,7 +78,7 @@ export default function RoomsRail() {
             <span className="rounded-full border border-ink/20 px-5 py-2">Pooja Room</span>
             <Link
               href="/gallery/parlour-room"
-              className="rounded-full border border-ink/20 px-5 py-2 transition-colors hover:border-ink hover:bg-ink hover:text-stone"
+              className="rounded-full border border-ink/20 px-5 py-2"
             >
               Parlour Room
             </Link>

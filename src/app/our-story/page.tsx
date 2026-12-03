@@ -73,7 +73,7 @@ export default function OurStoryPage() {
                 fill
                 quality={90}
                 sizes="100vw"
-                className="object-cover object-center transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
+                className="story-zoom object-cover object-center transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
               />
             </div>
 
@@ -90,7 +90,7 @@ export default function OurStoryPage() {
               fill
               quality={90}
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover object-center transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
+              className="story-zoom object-cover object-center transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
             />
           </div>
         </div>
@@ -105,7 +105,7 @@ export default function OurStoryPage() {
         <div className="relative z-10 grid gap-8 lg:gap-14 xl:gap-16 lg:grid-cols-2 lg:items-center">
           {/* Desktop view image */}
           <div className="hidden lg:block group relative aspect-[4/4.2] w-full min-h-[480px] lg:min-h-[520px] overflow-hidden">
-            <Image src="/gallery1.webp" alt="Manratan Resort illuminated facade and gardens at night" fill quality={85} sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
+            <Image src="/gallery1.webp" alt="Manratan Resort illuminated facade and gardens at night" fill quality={85} sizes="(max-width: 1024px) 100vw, 50vw" className="story-zoom object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
           </div>
 
           <div className="flex flex-col justify-center w-full">
@@ -121,7 +121,7 @@ export default function OurStoryPage() {
                 fill
                 quality={85}
                 sizes="100vw"
-                className="object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
+                className="story-zoom object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
               />
             </div>
 
@@ -199,7 +199,7 @@ export default function OurStoryPage() {
           ].map((c) => (
             <article key={c.t} className="group cursor-pointer">
               <div className="relative aspect-[4/5] overflow-hidden rounded-t-full bg-ink/10">
-                <Image src={c.img.src} alt={c.img.alt} fill quality={85} sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
+                <Image src={c.img.src} alt={c.img.alt} fill quality={85} sizes="(max-width: 768px) 100vw, 33vw" className="story-zoom object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
               </div>
               <p className="mt-6 text-[0.56rem] sm:text-[0.59rem] tracking-[0.22em] text-brass uppercase font-medium">{c.tag}</p>
               <h3 className="t-display mt-2 text-[1.45rem] sm:text-[1.6rem] tracking-[0.03em] text-ink">{c.t}</h3>
@@ -227,6 +227,7 @@ export default function OurStoryPage() {
       <EscapeCTA
         align="left"
         bg="bg-[#EAE5DC]"
+        smoothZoom
         image={{ src: "/final-view/narsinghgarh1.webp", alt: "Narsinghgarh Fort on green hills" }}
         kicker="ESCAPE TO THE KASHMIR OF MALWA"
         main="ROYAL CHARM"

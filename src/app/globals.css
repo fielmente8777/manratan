@@ -366,12 +366,11 @@ body {
 
 /* Slow image drift on interactive cards only */
 .img-drift {
-  transition: transform 1.8s cubic-bezier(0.37, 0, 0.63, 1);
-  will-change: transform;
+  transition: transform 1.6s var(--ease-lux);
 }
 .group:hover .img-drift,
 .group:focus-visible .img-drift {
-  transform: scale(1.05);
+  transform: scale(1.06);
 }
 
 /* Hero entrance: the one orchestrated motion moment */
@@ -555,12 +554,11 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 
 /* Photos zoom within their existing frames; keep logos and icons still. */
 @media (hover: hover) {
-  .site-body main img:not([alt=""]):not([src*="/images/nav"]):not([src*="/images/footer"]):not([src*="logo"]):not([src$=".svg"]):not([data-no-hover]):not(.gallery-viewer-img):not(.img-drift):not([class*="duration-"]) {
-    transition: transform 1.8s cubic-bezier(0.37, 0, 0.63, 1), opacity 0.7s ease, filter 0.9s ease;
-    will-change: transform;
+  .site-body main img:not([alt=""]):not([src*="/images/nav"]):not([src*="/images/footer"]):not([src*="logo"]):not([src$=".svg"]):not([data-no-hover]):not(.gallery-viewer-img):not(.story-zoom) {
+    transition: transform 1.2s var(--ease-lux), opacity 0.7s ease, filter 0.9s ease;
   }
-  .site-body main :is(div, a, figure, button):hover > img:not([alt=""]):not([src*="/images/nav"]):not([src*="/images/footer"]):not([src*="logo"]):not([src$=".svg"]):not([data-no-hover]):not(.gallery-viewer-img):not(.img-drift):not([class*="duration-"]) {
-    transform: scale(1.05);
+  .site-body main :is(div, a, figure, button):hover > img:not([alt=""]):not([src*="/images/nav"]):not([src*="/images/footer"]):not([src*="logo"]):not([src$=".svg"]):not([data-no-hover]):not(.gallery-viewer-img):not(.story-zoom) {
+    transform: scale(1.06);
   }
 }
 

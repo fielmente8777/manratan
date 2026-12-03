@@ -67,18 +67,18 @@ function SlideImage({ src, alt }: { src: string; alt: string }) {
   const imgRef = useRef<HTMLImageElement>(null);
   const [isPortrait, setIsPortrait] = useState<boolean>(() => {
     const portraitImages = [
-      "/5.webp",
-      "/Premium-room4_11zon_11zon.webp",
-      "/new-premium-3rd.webp",
-      "/new-premium-4th.webp",
-      "/new-premium-5th.webp",
-      "/harsh-washroom-gallery.jpg",
-      "/moor-final/rooms-washroom-1.webp",
-      "/moor-final/rooms-washroom-2.webp",
-      "/moor-final/executive-suite-2.webp",
-      "/executive-suite-5th.webp",
-      "/new-deluxe-5th.webp",
-      "/Deluxe Interconnected Room-washroom.webp",
+      "/EGAMI/all-washroom-a.webp",
+      "/EGAMI/all-washroom-b.webp",
+      "/EGAMI/all-washroom-c.webp",
+      "/EGAMI/deluxe-e.webp",
+      "/EGAMI/deluxe-interconnected-c.webp",
+      "/EGAMI/premium-d.webp",
+      "/EGAMI/premium-e.webp",
+      "/EGAMI/suite-c.webp",
+      "/EGAMI/suite-d.webp",
+      "/EGAMI/suite-g.webp",
+      "/EGAMI/suite-o.webp",
+      "/EGAMI/suite-washroom-b.webp",
     ];
     return portraitImages.includes(src);
   });
@@ -97,7 +97,6 @@ function SlideImage({ src, alt }: { src: string; alt: string }) {
         alt={alt}
         loading="eager"
         decoding="async"
-        data-no-hover
         className={isPortrait ? "sl-img-contain" : "sl-img-cover"}
         onLoad={(e) => {
           const img = e.currentTarget;

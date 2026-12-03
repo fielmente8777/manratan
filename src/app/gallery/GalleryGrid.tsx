@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { gallery, galleryCategories, type GallerySlug } from "@/data/site";
+import CandlelightDinners from "./components/CandlelightDinners";
 
 const bySlug = new Map(galleryCategories.map((c) => [c.slug, c]));
 
@@ -15,6 +16,8 @@ const slugAliases: Record<string, GallerySlug> = {
   parlour: "parlour-room",
   parlourroom: "parlour-room",
   dining: "swadika",
+  candlelight: "candlelight-dinners-proposals",
+  "candlelight-dinners": "candlelight-dinners-proposals",
 };
 
 /** Read category from pathname (/gallery/swimming-pool) or ?category=; unknown values fall back to All. */
@@ -238,19 +241,39 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
               }}
               className={`t-label relative shrink-0 py-2 !text-[0.82rem] sm:!text-[0.85rem] transition-colors cursor-pointer ${on ? "text-ink" : "text-taupe/70 hover:text-ink"}`}
             >
-              {c.label}
-              <span className="ml-1.5 text-[0.65em] tabular-nums opacity-60">{n}</span>
+              {c.slug === "candlelight-dinners-proposals" ? (
+                <span className="inline-flex items-end gap-1.5 text-center leading-[1.3]">
+                  <span>
+                    Candlelight Dinners
+                    <br />
+                    &amp; Proposals
+                  </span>
+                  <span className="text-[0.65em] tabular-nums opacity-60">{n}</span>
+                </span>
+              ) : (
+                <>
+                  {c.label}
+                  <span className="ml-1.5 text-[0.65em] tabular-nums opacity-60">{n}</span>
+                </>
+              )}
               <span className={`absolute inset-x-0 -bottom-px h-px bg-brass transition-transform duration-500 ${on ? "scale-x-100" : "scale-x-0"}`} />
             </button>
           );
         })}
       </div>
-      <p className="mt-4 text-center text-xs tracking-[0.18em] text-taupe" aria-live="polite">
-        {slug === "all" ? `${items.length} photographs` : `${label} · ${items.length} photographs`}
-      </p>
 
       <div id="gallery-grid" role="tabpanel" className="mt-10">
-        {/* Desktop: 3 columns height-balanced masonry */}
+        {slug === "candlelight-dinners-proposals" ? (
+          <CandlelightDinners
+            items={items}
+            onOpen={(idx, trigger) => {
+              lastTrigger.current = trigger;
+              setOpen(idx);
+            }}
+          />
+        ) : (
+          <>
+            {/* Desktop: 3 columns height-balanced masonry */}
         <div className="hidden lg:grid lg:grid-cols-3 lg:gap-5 items-start">
           {desktopCols.map((col, colIdx) => (
             <div key={colIdx} className="flex flex-col gap-5">
@@ -335,6 +358,8 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
             </button>
           ))}
         </div>
+          </>
+        )}
       </div>
 
       {mounted && current && createPortal(

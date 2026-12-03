@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import BookingForm from "@/components/BookingForm";
 import AmenitiesDecor from "@/components/site/AmenitiesDecor";
+import AmenityIcon from "@/components/site/AmenityIcon";
 
 const tags = [
   ["suite", "couple"],
@@ -26,7 +28,7 @@ export default function AccommodationContent() {
       <header className="hero ab-hero acc-hero">
         <img
           className="hero-img"
-          src="/20.webp"
+          src="/EGAMI/suite-a.webp"
           alt="Executive Suite luxurious bedroom view"
           style={{ objectPosition: "50% 50%" }}
         />
@@ -163,7 +165,7 @@ export default function AccommodationContent() {
               aria-hidden="true"
             >
               <img
-                src="/20.webp"
+                src="/EGAMI/suite-a.webp"
                 alt="Executive Suite luxurious bedroom view"
                 loading="lazy"
               />
@@ -265,7 +267,7 @@ export default function AccommodationContent() {
               aria-hidden="true"
             >
               <img
-                src="/harsh-premium.jpg"
+                src="/EGAMI/perimum-a.webp"
                 alt="Premium Room contemporary king bedroom view"
                 loading="lazy"
               />
@@ -367,7 +369,7 @@ export default function AccommodationContent() {
               aria-hidden="true"
             >
               <img
-                src="/harsh-executive-family.jpg"
+                src="/EGAMI/exe-family-a.webp"
                 alt="Executive Family Room spacious living view"
                 loading="lazy"
               />
@@ -467,7 +469,7 @@ export default function AccommodationContent() {
               aria-hidden="true"
             >
               <img
-                src="/11.webp"
+                src="/EGAMI/deluxe-interconnected-a.webp"
                 alt="Deluxe Interconnected Room with two connected bedrooms"
                 loading="lazy"
               />
@@ -567,7 +569,7 @@ export default function AccommodationContent() {
               aria-hidden="true"
             >
               <img
-                src="/new-deluxe-room1.webp"
+                src="/EGAMI/deluxe-a.webp"
                 alt="Deluxe Room with double bed, warm-lit curtains and a writing desk"
                 loading="lazy"
               />
@@ -659,6 +661,139 @@ export default function AccommodationContent() {
               </div>
             </div>
           </article>
+        </div>
+      </section>
+      <section
+        className="sec sand"
+        id="dedicated-spaces"
+        aria-labelledby="dedicated-spaces-title"
+      >
+        <div className="wrap">
+          <div className="gems-head rv" style={{ alignItems: "center" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "22px" }}>
+              <p className="eyebrow">{"Also at Manratan"}</p>
+              <h2 className="title" id="dedicated-spaces-title">
+                {"Dedicated spaces"}
+                <span className="script">{"for rituals & getting ready"}</span>
+              </h2>
+            </div>
+            <p className="body">
+              {
+                "Beyond our sixty-five guest bedrooms, thoughtful common rooms support bridal styling, morning prayers and family wedding traditions."
+              }
+            </p>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+            {/* Parlour Room */}
+            <article className="rounded-[22px] border border-[#221811]/12 bg-[#FBF7EF] p-6 sm:p-8 flex flex-col justify-between gap-7">
+              <div className="flex flex-col gap-3.5">
+                <div className="flex items-center justify-between gap-4">
+                  <p className="eyebrow m-0">{"01 · Dressing & Vanity"}</p>
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#221811]/15 bg-[#F2EADD] text-[#7A5F3A]">
+                    <AmenityIcon name="parlour" className="h-5 w-5" />
+                  </span>
+                </div>
+                <h3 className="font-display font-normal text-[clamp(28px,2.5vw,38px)] leading-[1.06] uppercase text-[#221811] m-0">
+                  {"Parlour Room"}
+                </h3>
+                <p className="font-sans text-[15px] leading-[1.75] text-[#54473C] m-0">
+                  {
+                    "A private, brightly lit styling lounge created for brides, bridesmaids and celebratory mornings — featuring backlit vanity mirrors, comfortable seating and dedicated prep space."
+                  }
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-b border-[#221811]/14 py-4">
+                  <div>
+                    <span className="block font-sans font-semibold text-[9px] tracking-[0.2em] uppercase text-[#7A5F3A]">
+                      {"Setup"}
+                    </span>
+                    <span className="font-display text-[15px] text-[#221811]">
+                      {"Backlit mirrors"}
+                    </span>
+                  </div>
+                  <div className="sm:border-l sm:border-[#221811]/14 sm:pl-4">
+                    <span className="block font-sans font-semibold text-[9px] tracking-[0.2em] uppercase text-[#7A5F3A]">
+                      {"Comfort"}
+                    </span>
+                    <span className="font-display text-[15px] text-[#221811]">
+                      {"Private seating"}
+                    </span>
+                  </div>
+                  <div className="sm:border-l sm:border-[#221811]/14 sm:pl-4">
+                    <span className="block font-sans font-semibold text-[9px] tracking-[0.2em] uppercase text-[#7A5F3A]">
+                      {"Ideal for"}
+                    </span>
+                    <span className="font-display text-[15px] text-[#221811]">
+                      {"Weddings & events"}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="rm-cta">
+                  <Link className="link" href="/gallery/parlour-room">
+                    {"View photos "}
+                    <svg width="18" height="10" viewBox="0 0 18 10" fill="none" aria-hidden="true">
+                      <path d="M0 5h16M12 1l4 4-4 4" stroke="currentColor" strokeWidth="1.2" />
+                    </svg>
+                  </Link>
+                </div>
+              </div>
+            </article>
+
+            {/* Pooja Room */}
+            <article className="rounded-[22px] border border-[#221811]/12 bg-[#FBF7EF] p-6 sm:p-8 flex flex-col justify-between gap-7">
+              <div className="flex flex-col gap-3.5">
+                <div className="flex items-center justify-between gap-4">
+                  <p className="eyebrow m-0">{"02 · Prayer & Quiet"}</p>
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#221811]/15 bg-[#F2EADD] text-[#7A5F3A]">
+                    <AmenityIcon name="pooja" className="h-5 w-5" />
+                  </span>
+                </div>
+                <h3 className="font-display font-normal text-[clamp(28px,2.5vw,38px)] leading-[1.06] uppercase text-[#221811] m-0">
+                  {"Pooja Room"}
+                </h3>
+                <p className="font-sans text-[15px] leading-[1.75] text-[#54473C] m-0">
+                  {
+                    "A serene, dedicated sanctuary within the resort for morning prayers, quiet meditation and auspicious family ceremonies during weddings and festive stays."
+                  }
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-b border-[#221811]/14 py-4">
+                  <div>
+                    <span className="block font-sans font-semibold text-[9px] tracking-[0.2em] uppercase text-[#7A5F3A]">
+                      {"Setting"}
+                    </span>
+                    <span className="font-display text-[15px] text-[#221811]">
+                      {"Calm & sacred"}
+                    </span>
+                  </div>
+                  <div className="sm:border-l sm:border-[#221811]/14 sm:pl-4">
+                    <span className="block font-sans font-semibold text-[9px] tracking-[0.2em] uppercase text-[#7A5F3A]">
+                      {"Access"}
+                    </span>
+                    <span className="font-display text-[15px] text-[#221811]">
+                      {"For all guests"}
+                    </span>
+                  </div>
+                  <div className="sm:border-l sm:border-[#221811]/14 sm:pl-4">
+                    <span className="block font-sans font-semibold text-[9px] tracking-[0.2em] uppercase text-[#7A5F3A]">
+                      {"Ideal for"}
+                    </span>
+                    <span className="font-display text-[15px] text-[#221811]">
+                      {"Daily prayers & rituals"}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="rm-cta min-h-[44px]" aria-hidden="true" />
+              </div>
+            </article>
+          </div>
         </div>
       </section>
       <section className="sec ink relative overflow-hidden" id="in-room" aria-labelledby="inroom-title">

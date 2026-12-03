@@ -178,7 +178,14 @@ function MenuOverlay({ open, onClose, onBook }: { open: boolean; onClose: () => 
             </div>
             <div className="sm:col-span-2">
               <p className="t-label text-stone/50 mb-2">Find us</p>
-              <p className="max-w-sm leading-relaxed">{site.contact.address}</p>
+              <a
+                href={site.contact.mapUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="block max-w-sm leading-relaxed transition-colors hover:text-stone"
+              >
+                {site.contact.address}
+              </a>
             </div>
             <button type="button" onClick={onBook} className="sm:hidden t-label border border-stone/50 px-5 py-3 text-stone">
               Book your stay

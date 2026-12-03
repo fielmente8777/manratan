@@ -74,7 +74,7 @@ const slides = [
     sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
   },
   {
-    src: "/moor-final/Swadika-shadow.jpeg",
+    src: "/EGAMI/new-shadow-dining.webp",
     alt: "Artistic culinary plating with savoury rolls in rich spiced gravy at Swadika",
     caption: "Crafted for every craving at Swadika",
     widthClass: "!w-[60vw] sm:!w-[min(38vw,310px)]",

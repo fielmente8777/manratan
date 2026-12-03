@@ -121,8 +121,8 @@ const occasions = [
     desc: "A table for two by the Blue Diamond pool, and proposals arranged at the poolside.",
     venue: "Blue Diamond poolside",
     dot: "#A9D8EC",
-    img: "/events-page/0b64d8ee48683a1436cce01ef0bd9fb8.jpg",
-    alt: "A flower-draped pavilion by the pool set for a proposal",
+    img: "/EGAMI/candle-light.webp",
+    alt: "Candlelight dinner and proposal setting by the Blue Diamond pool",
   },
   {
     title: "Corporate events",
@@ -444,7 +444,7 @@ export default function EventsView() {
           <ul className="list-none p-0 mt-[clamp(48px,5vw,64px)] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 sm:gap-x-[clamp(20px,2.4vw,32px)] sm:gap-y-[clamp(36px,3.4vw,48px)]">
             {occasions.map((o) => (
               <li key={o.title} className="flex">
-                <Link className="group flex-1 flex flex-col text-[#221811] no-underline rounded-[20px] outline-offset-[6px]" href="/contact-us">
+                <div className="group flex-1 flex flex-col text-[#221811] rounded-[20px]">
                   <div className="relative aspect-[4/3] rounded-[18px] overflow-hidden bg-[#E3D9CB]">
                     <Image
                       src={o.img}
@@ -467,7 +467,7 @@ export default function EventsView() {
                       {o.desc}
                     </p>
                   </div>
-                </Link>
+                </div>
               </li>
             ))}
           </ul>

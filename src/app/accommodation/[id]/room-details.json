@@ -2,7 +2,7 @@
   "room-4": {
     "name": "Premium Room",
     "hero": {
-      "src": "/harsh-premium.jpg",
+      "src": "/EGAMI/perimum-a.webp",
       "alt": "Premium Room contemporary king bedroom view"
     },
     "heroScript": "with a view of the green",
@@ -29,28 +29,36 @@
     ],
     "photos": [
       {
-        "src": "/harsh-premium.jpg",
+        "src": "/EGAMI/perimum-a.webp",
         "alt": "Premium Room contemporary king bedroom view"
       },
       {
-        "src": "/harsh-premium2.jpg",
+        "src": "/EGAMI/perimum-b.webp",
         "alt": "Premium Room plush seating and bedroom view"
       },
       {
-        "src": "/new-premium-3rd.webp",
-        "alt": "Premium Room elegant interior view"
+        "src": "/EGAMI/perimum-c.webp",
+        "alt": "Premium Room wide interior with sofa-cum-bed"
       },
       {
-        "src": "/harsh-washroom-gallery.jpg",
+        "src": "/EGAMI/premium-d.webp",
+        "alt": "Premium Room elegant interior vertical perspective"
+      },
+      {
+        "src": "/EGAMI/premium-e.webp",
+        "alt": "Premium Room lighting and decor details"
+      },
+      {
+        "src": "/EGAMI/all-washroom-a.webp",
         "alt": "Premium Room en-suite washroom with modern fittings"
       },
       {
-        "src": "/moor-final/rooms-washroom-1.webp",
-        "alt": "Premium Room en-suite washroom with modern fittings"
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Premium Room en-suite washroom with glass shower enclosure"
       },
       {
-        "src": "/moor-final/rooms-washroom-2.webp",
-        "alt": "Premium Room spacious washroom and premium amenities"
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Premium Room spacious washroom and vanity counter"
       }
     ],
     "amenityTitle": "In your room",
@@ -107,7 +115,7 @@
         "name": "Executive Suite",
         "summary": "Master bedroom · Panoramic view",
         "image": {
-          "src": "/20.webp",
+          "src": "/EGAMI/suite-a.webp",
           "alt": "Executive Suite bedroom with a panoramic window"
         }
       },
@@ -116,7 +124,7 @@
         "name": "Executive Family Room",
         "summary": "Twin beds · Pool view",
         "image": {
-          "src": "/harsh-executive-family.jpg",
+          "src": "/EGAMI/exe-family-a.webp",
           "alt": "Executive Family Room with two beds"
         }
       },
@@ -125,7 +133,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/11.webp",
+          "src": "/EGAMI/deluxe-interconnected-a.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       },
@@ -134,7 +142,7 @@
         "name": "Deluxe Room",
         "summary": "Twin or double · Garden view",
         "image": {
-          "src": "/new-deluxe-room1.webp",
+          "src": "/EGAMI/deluxe-a.webp",
           "alt": "Deluxe Room with double bed and writing desk"
         }
       }
@@ -143,7 +151,7 @@
   "room-3": {
     "name": "Executive Family Room",
     "hero": {
-      "src": "/harsh-executive-family.jpg",
+      "src": "/EGAMI/exe-family-a.webp",
       "alt": "Executive Family Room spacious living view"
     },
     "heroScript": "room for everyone",
@@ -170,32 +178,36 @@
     ],
     "photos": [
       {
-        "src": "/6.webp",
-        "alt": "Executive Family Room ambient lighting and wall paneling"
-      },
-      {
-        "src": "/harsh-executive-family.jpg",
+        "src": "/EGAMI/exe-family-a.webp",
         "alt": "Executive Family Room spacious living view"
       },
       {
-        "src": "/harsh-executive-family2.jpg",
-        "alt": "Executive Family Room comfortable interior setup"
+        "src": "/EGAMI/exe-family-b.webp",
+        "alt": "Executive Family Room twin bed setup and lighting"
       },
       {
-        "src": "/harsh-executive-family3.jpg",
+        "src": "/EGAMI/exe-family-c.webp",
+        "alt": "Executive Family Room comfortable interior and seating corner"
+      },
+      {
+        "src": "/EGAMI/exe-family-d.webp",
         "alt": "Executive Family Room ambient lighting and styling"
       },
       {
-        "src": "/harsh-washroom-gallery.jpg",
+        "src": "/EGAMI/exe-family-e.webp",
+        "alt": "Executive Family Room wide interior view"
+      },
+      {
+        "src": "/EGAMI/all-washroom-a.webp",
         "alt": "Executive Family Room en-suite washroom with modern fittings"
       },
       {
-        "src": "/moor-final/rooms-washroom-1.webp",
-        "alt": "Executive Family Room en-suite washroom with modern fittings"
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Executive Family Room en-suite washroom with glass shower enclosure"
       },
       {
-        "src": "/moor-final/rooms-washroom-2.webp",
-        "alt": "Executive Family Room spacious washroom and premium amenities"
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Executive Family Room spacious washroom and vanity counter"
       }
     ],
     "amenityTitle": "In your room",
@@ -252,7 +264,7 @@
         "name": "Executive Suite",
         "summary": "Master bedroom · Panoramic view",
         "image": {
-          "src": "/20.webp",
+          "src": "/EGAMI/suite-a.webp",
           "alt": "Executive Suite bedroom with a panoramic window"
         }
       },
@@ -261,7 +273,7 @@
         "name": "Premium Room",
         "summary": "King bed · Nature view",
         "image": {
-          "src": "/harsh-premium.jpg",
+          "src": "/EGAMI/perimum-a.webp",
           "alt": "Premium Room with king bed, sofa and window view"
         }
       },
@@ -270,7 +282,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/11.webp",
+          "src": "/EGAMI/deluxe-interconnected-a.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       },
@@ -279,7 +291,7 @@
         "name": "Deluxe Room",
         "summary": "Twin or double · Garden view",
         "image": {
-          "src": "/new-deluxe-room1.webp",
+          "src": "/EGAMI/deluxe-a.webp",
           "alt": "Deluxe Room with double bed and writing desk"
         }
       }
@@ -288,7 +300,7 @@
   "room-2": {
     "name": "Deluxe Interconnected Room",
     "hero": {
-      "src": "/11.webp",
+      "src": "/EGAMI/deluxe-interconnected-a.webp",
       "alt": "Two bedrooms joined by a connecting door"
     },
     "heroScript": "together, with space",
@@ -315,28 +327,32 @@
     ],
     "photos": [
       {
-        "src": "/11.webp",
+        "src": "/EGAMI/deluxe-interconnected-a.webp",
+        "alt": "Deluxe Interconnected Room spacious dual-bedroom view"
+      },
+      {
+        "src": "/EGAMI/deluxe-interconnected-b.webp",
         "alt": "Two bedrooms joined by a connecting door"
       },
       {
-        "src": "/12.webp",
-        "alt": "Interconnected room bed with window light"
+        "src": "/EGAMI/deluxe-interconnected-c.webp",
+        "alt": "Deluxe Interconnected Room vertical interior perspective"
       },
       {
-        "src": "/harsh-interconnected.jpg",
+        "src": "/EGAMI/deluxe-interconnected-d.webp",
         "alt": "Deluxe Interconnected Room connected suite view"
       },
       {
-        "src": "/harsh-washroom-gallery.jpg",
+        "src": "/EGAMI/all-washroom-a.webp",
         "alt": "Deluxe Interconnected Room en-suite washroom with modern fittings"
       },
       {
-        "src": "/moor-final/rooms-washroom-1.webp",
-        "alt": "Deluxe Interconnected Room en-suite washroom with modern fittings"
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Deluxe Interconnected Room en-suite washroom with glass shower enclosure"
       },
       {
-        "src": "/moor-final/rooms-washroom-2.webp",
-        "alt": "Deluxe Interconnected Room spacious washroom and premium amenities"
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Deluxe Interconnected Room spacious washroom and vanity counter"
       }
     ],
     "amenityTitle": "In your room",
@@ -393,7 +409,7 @@
         "name": "Executive Suite",
         "summary": "Master bedroom · Panoramic view",
         "image": {
-          "src": "/20.webp",
+          "src": "/EGAMI/suite-a.webp",
           "alt": "Executive Suite bedroom with a panoramic window"
         }
       },
@@ -402,7 +418,7 @@
         "name": "Premium Room",
         "summary": "King bed · Nature view",
         "image": {
-          "src": "/harsh-premium.jpg",
+          "src": "/EGAMI/perimum-a.webp",
           "alt": "Premium Room with king bed, sofa and window view"
         }
       },
@@ -411,7 +427,7 @@
         "name": "Executive Family Room",
         "summary": "Twin beds · Pool view",
         "image": {
-          "src": "/harsh-executive-family.jpg",
+          "src": "/EGAMI/exe-family-a.webp",
           "alt": "Executive Family Room with two beds"
         }
       },
@@ -420,7 +436,7 @@
         "name": "Deluxe Room",
         "summary": "Twin or double · Garden view",
         "image": {
-          "src": "/new-deluxe-room1.webp",
+          "src": "/EGAMI/deluxe-a.webp",
           "alt": "Deluxe Room with double bed and writing desk"
         }
       }
@@ -429,7 +445,7 @@
   "room-1": {
     "name": "Deluxe Room",
     "hero": {
-      "src": "/new-deluxe-room1.webp",
+      "src": "/EGAMI/deluxe-a.webp",
       "alt": "Deluxe Room with double bed, writing desk and wall-mounted TV"
     },
     "heroScript": "warm, calm and easy",
@@ -456,36 +472,36 @@
     ],
     "photos": [
       {
-        "src": "/new-deluxe-room1.webp",
+        "src": "/EGAMI/deluxe-a.webp",
         "alt": "Deluxe Room with double bed, writing desk and wall-mounted TV"
       },
       {
-        "src": "/new-deluxe-room2.webp",
+        "src": "/EGAMI/deluxe-b.webp",
         "alt": "Deluxe Room with armchair and bedside table"
       },
       {
-        "src": "/new-deluxe-room3.webp",
+        "src": "/EGAMI/deluxe-c.webp",
         "alt": "Deluxe Room spacious layout"
       },
       {
-        "src": "/new-deluxe-room4.webp",
+        "src": "/EGAMI/deluxe-d.webp",
         "alt": "Deluxe Room comfortable seating and natural lighting"
       },
       {
-        "src": "/new-deluxe-5th.webp",
+        "src": "/EGAMI/deluxe-e.webp",
         "alt": "Deluxe Room amenities and details"
       },
       {
-        "src": "/harsh-washroom-gallery.jpg",
+        "src": "/EGAMI/all-washroom-a.webp",
         "alt": "Deluxe Room en-suite washroom with modern fittings"
       },
       {
-        "src": "/moor-final/rooms-washroom-1.webp",
-        "alt": "Deluxe Room en-suite washroom with modern fittings"
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Deluxe Room en-suite washroom with glass shower enclosure"
       },
       {
-        "src": "/moor-final/rooms-washroom-2.webp",
-        "alt": "Deluxe Room spacious washroom and premium amenities"
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Deluxe Room spacious washroom and vanity counter"
       }
     ],
     "amenityTitle": "In your room",
@@ -542,7 +558,7 @@
         "name": "Executive Suite",
         "summary": "Master bedroom · Panoramic view",
         "image": {
-          "src": "/20.webp",
+          "src": "/EGAMI/suite-a.webp",
           "alt": "Executive Suite bedroom with a panoramic window"
         }
       },
@@ -551,7 +567,7 @@
         "name": "Premium Room",
         "summary": "King bed · Nature view",
         "image": {
-          "src": "/harsh-premium.jpg",
+          "src": "/EGAMI/perimum-a.webp",
           "alt": "Premium Room with king bed, sofa and window view"
         }
       },
@@ -560,7 +576,7 @@
         "name": "Executive Family Room",
         "summary": "Twin beds · Pool view",
         "image": {
-          "src": "/harsh-executive-family.jpg",
+          "src": "/EGAMI/exe-family-a.webp",
           "alt": "Executive Family Room with two beds"
         }
       },
@@ -569,7 +585,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/11.webp",
+          "src": "/EGAMI/deluxe-interconnected-a.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       }
@@ -578,7 +594,7 @@
   "room-5": {
     "name": "Executive Suite",
     "hero": {
-      "src": "/20.webp",
+      "src": "/EGAMI/suite-a.webp",
       "alt": "Executive Suite luxurious bedroom view"
     },
     "heroScript": "our two finest rooms",
@@ -605,31 +621,51 @@
     ],
     "photos": [
       {
-        "src": "/20.webp",
+        "src": "/EGAMI/suite-a.webp",
         "alt": "Executive Suite luxurious bedroom view"
       },
       {
-        "src": "/18.webp",
-        "alt": "Executive Suite spacious interior"
+        "src": "/EGAMI/suite-b.webp",
+        "alt": "Executive Suite spacious living and bedroom interior"
       },
       {
-        "src": "/harsh-executive2.jpg",
+        "src": "/EGAMI/suite-c.webp",
+        "alt": "Executive Suite vertical luxury styling detail"
+      },
+      {
+        "src": "/EGAMI/suite-d.webp",
+        "alt": "Executive Suite cozy corner and warm lighting"
+      },
+      {
+        "src": "/EGAMI/suite-e.webp",
         "alt": "Executive Suite grand suite seating view"
       },
       {
-        "src": "/executive-suite-5th.webp",
-        "alt": "Executive Suite luxury interior and details"
+        "src": "/EGAMI/suite-f.webp",
+        "alt": "Executive Suite private living room lounge"
       },
       {
-        "src": "/Suite-room5_11zon_11zon.webp",
-        "alt": "Executive Suite master bathroom"
+        "src": "/EGAMI/suite-g.webp",
+        "alt": "Executive Suite wardrobe and ambient interior details"
       },
       {
-        "src": "/moor-final/executive-suite-1.webp",
+        "src": "/EGAMI/suite-m.webp",
+        "alt": "Executive Suite wide panoramic room layout"
+      },
+      {
+        "src": "/EGAMI/suite-n.webp",
+        "alt": "Executive Suite refined seating and decor"
+      },
+      {
+        "src": "/EGAMI/suite-o.webp",
+        "alt": "Executive Suite tall window and curtain styling"
+      },
+      {
+        "src": "/EGAMI/suite-washroom-a.webp",
         "alt": "Executive Suite en-suite marble washroom"
       },
       {
-        "src": "/moor-final/executive-suite-2.webp",
+        "src": "/EGAMI/suite-washroom-b.webp",
         "alt": "Executive Suite spacious washroom with premium vanity"
       }
     ],
@@ -687,7 +723,7 @@
         "name": "Premium Room",
         "summary": "King bed · Nature view",
         "image": {
-          "src": "/harsh-premium.jpg",
+          "src": "/EGAMI/perimum-a.webp",
           "alt": "Premium Room with king bed, sofa and window view"
         }
       },
@@ -696,7 +732,7 @@
         "name": "Executive Family Room",
         "summary": "Twin beds · Pool view",
         "image": {
-          "src": "/harsh-executive-family.jpg",
+          "src": "/EGAMI/exe-family-a.webp",
           "alt": "Executive Family Room with two beds"
         }
       },
@@ -705,7 +741,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/11.webp",
+          "src": "/EGAMI/deluxe-interconnected-a.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       },
@@ -714,7 +750,7 @@
         "name": "Deluxe Room",
         "summary": "Twin or double · Garden view",
         "image": {
-          "src": "/new-deluxe-room1.webp",
+          "src": "/EGAMI/deluxe-a.webp",
           "alt": "Deluxe Room with double bed and writing desk"
         }
       }
