@@ -218,7 +218,7 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
         onMouseLeave={() => {
           drag.current.active = false;
         }}
-        className="no-scrollbar -mx-5 flex cursor-grab items-center gap-7 overflow-x-auto px-5 pb-2 select-none active:cursor-grabbing"
+        className="no-scrollbar flex cursor-grab items-center gap-7 overflow-x-auto pb-2 select-none active:cursor-grabbing md:-mx-5 md:px-5"
       >
         {galleryCategories.map((c) => {
           const on = slug === c.slug;
@@ -239,7 +239,7 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
                 }
                 choose(c.slug);
               }}
-              className={`t-label relative shrink-0 py-2 !text-[0.82rem] sm:!text-[0.85rem] transition-colors cursor-pointer ${on ? "text-ink" : "text-taupe/70 hover:text-ink"}`}
+              className={`t-label relative shrink-0 py-2 !text-[0.75rem] sm:!text-[0.85rem] transition-colors cursor-pointer ${on ? "text-ink" : "text-taupe/70 hover:text-ink"}`}
             >
               {c.slug === "candlelight-dinners-proposals" ? (
                 <span className="inline-flex items-end gap-1.5 text-center leading-[1.3]">
