@@ -199,7 +199,7 @@ export const rooms: Room[] = [
     gallery: [
       { src: "/EGAMI/perimum-a.webp", width: 1672, height: 941, alt: "Premium Room contemporary king bedroom view" },
       { src: "/EGAMI/perimum-b.webp", width: 1448, height: 1086, alt: "Premium Room plush seating and bedroom view" },
-      { src: "/EGAMI/perimum-c.webp", width: 2048, height: 1152, alt: "Premium Room wide interior with sofa-cum-bed" },
+      { src: "/EGAMI/premium-3-new.webp", width: 1448, height: 1086, alt: "Premium Room wide interior with sofa-cum-bed" },
       { src: "/EGAMI/premium-d.webp", width: 1152, height: 2048, alt: "Premium Room elegant interior vertical perspective" },
       { src: "/EGAMI/premium-e.webp", width: 1152, height: 2048, alt: "Premium Room lighting and decor details" },
       { src: "/EGAMI/all-washroom-a.webp", width: 941, height: 1672, alt: "Premium Room en-suite washroom with modern fittings" },
@@ -515,7 +515,7 @@ export const gallery = [
   gDirect("Swadika", "/dishes-7.webp", 941, 1672, "Flavorful Indian gourmet specialty"),
   gDirect("Rooms", "/EGAMI/perimum-b.webp", 1448, 1086, "Premium Room plush seating and bedroom view"),
   gDirect("Swadika", "/dishes-8.webp", 941, 1671, "Signature sweet and dessert selection"),
-  gDirect("Rooms", "/EGAMI/perimum-c.webp", 2048, 1152, "Premium Room wide interior with sofa-cum-bed"),
+  gDirect("Rooms", "/EGAMI/premium-3-new.webp", 1448, 1086, "Premium Room wide interior with sofa-cum-bed"),
   gDirect("Rooms", "/EGAMI/premium-d.webp", 1152, 2048, "Premium Room elegant interior vertical perspective"),
   gDirect("Rooms", "/EGAMI/premium-e.webp", 1152, 2048, "Premium Room lighting and decor details"),
   gDirect("Rooms", "/EGAMI/suite-a.webp", 1672, 941, "Executive Suite luxurious bedroom view"),

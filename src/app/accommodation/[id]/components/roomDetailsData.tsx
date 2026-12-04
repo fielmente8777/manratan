@@ -197,7 +197,7 @@ export const roomDetailsData = [
         alt: "Premium Room plush seating and bedroom view",
       },
       {
-        src: "/EGAMI/perimum-c.webp",
+        src: "/EGAMI/premium-3-new.webp",
         alt: "Premium Room wide interior with sofa-cum-bed",
       },
       {
