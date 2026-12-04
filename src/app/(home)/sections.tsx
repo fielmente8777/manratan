@@ -706,21 +706,26 @@ export function EscapeCTA({
   return (
     <Section defaultPadding={false} className={`${bg || "bg-stone"} py-16 md:py-24 ${className}`} aria-labelledby="escape-title">
       <div className={`mx-auto w-full ${isLeft ? "max-w-[1360px]" : "max-w-[1600px]"} px-4 sm:px-8 lg:px-10`}>
-        <div className={`group relative isolate flex ${isLeft ? "min-h-[500px] sm:min-h-[540px] lg:min-h-[560px] items-center justify-start" : "min-h-[520px] sm:min-h-[620px] lg:min-h-[640px] items-center justify-center"} overflow-hidden rounded-[24px] bg-ink text-stone sm:rounded-[32px]`}>
-          <Image
-            src={img.src}
-            alt={img.alt}
-            fill
-            quality={90}
-            sizes="(max-width: 1024px) 100vw, 75vw"
-            className={`-z-20 object-cover ${isLeft ? "object-[center_35%]" : "object-[30%_50%]"} ${
-              smoothZoom
-                ? "story-zoom transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
-                : "transition-transform duration-700 ease-out group-hover:scale-105"
-            }`}
-          />
+        <div
+          data-no-reveal
+          className={`escape-cta-card group relative isolate flex ${isLeft ? "min-h-[500px] sm:min-h-[540px] lg:min-h-[560px] items-center justify-start" : "min-h-[520px] sm:min-h-[620px] lg:min-h-[640px] items-center justify-center"} overflow-hidden rounded-[24px] bg-ink text-stone sm:rounded-[32px]`}
+        >
+          <div className="pointer-events-none absolute inset-0 -z-20 overflow-hidden rounded-[inherit]">
+            <Image
+              src={img.src}
+              alt={img.alt}
+              fill
+              quality={90}
+              sizes="(max-width: 1024px) 100vw, 75vw"
+              className={`object-cover ${isLeft ? "object-[center_35%]" : "object-[30%_50%]"} ${
+                smoothZoom
+                  ? "story-zoom transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105"
+                  : "transition-transform duration-700 ease-out group-hover:scale-105"
+              }`}
+            />
+          </div>
           {/* Overlay */}
-          <div className={`absolute inset-0 -z-10 ${isLeft ? "bg-gradient-to-r from-ink/85 via-ink/45 to-transparent sm:w-[75%] lg:w-[68%]" : "bg-[#1e140d]/65"}`} />
+          <div className={`pointer-events-none absolute inset-0 -z-10 rounded-[inherit] ${isLeft ? "bg-gradient-to-r from-ink/85 via-ink/45 to-transparent sm:w-[75%] lg:w-[68%]" : "bg-[#1e140d]/65"}`} />
 
           <div className={`w-full min-w-0 max-w-full ${isLeft ? "max-w-[780px] px-8 py-12 sm:px-14 sm:py-16 lg:px-20 lg:py-20 text-left" : "max-w-[900px] px-4 py-12 text-center sm:px-12 sm:py-16 lg:py-20"}`}>
             {kicker && (
