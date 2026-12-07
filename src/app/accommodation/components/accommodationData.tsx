@@ -25,7 +25,7 @@ export const accommodationData = {
       id: "room-2",
       title: "DELUXE INTERCONNECTED ROOM",
       subtitle: "Interconnected Suites • Family Living • Dual Bedrooms",
-      image: "/EGAMI/deluxe-interconnected-a.webp",
+      image: "/EGAMI/deluxe-interconnected-d.webp",
       alt: "Manratan Resort Deluxe Interconnected Room",
     },
     {

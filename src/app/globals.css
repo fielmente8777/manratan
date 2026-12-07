@@ -628,9 +628,17 @@ dialog :is(div, a, figure, button):hover > img {
   opacity: calc(0.45 + var(--slide-emphasis, 0) * 0.55);
   transition: transform var(--swadika-transition, 1400ms) var(--swadika-ease), opacity var(--swadika-transition, 1400ms) var(--swadika-ease);
 }
-.site-body main .swadika-slider .swiper-slide img {
-  transform: scale(calc(1 + var(--slide-emphasis, 0) * 0.06));
-  transition: transform var(--swadika-transition, 1400ms) var(--swadika-ease);
+.site-body main .swadika-slider .swiper-slide.swiper-slide-active figure {
+  transform: scale(1.06);
+  opacity: 1;
+}
+.site-body main .swadika-slider .swiper-slide .swadika-slide-scrim,
+.site-body main .swadika-slider .swiper-slide .swadika-slide-caption {
+  opacity: 0;
+}
+.site-body main .swadika-slider .swiper-slide.swiper-slide-active .swadika-slide-scrim,
+.site-body main .swadika-slider .swiper-slide.swiper-slide-active .swadika-slide-caption {
+  opacity: 1;
 }
 @media (prefers-reduced-motion: reduce) {
   .site-body main .swadika-slider .swiper-slide figure { transition-duration: 0s; }

@@ -65,25 +65,21 @@ export const roomDetailsData = [
     id: "room-2",
     title: "DELUXE INTERCONNECTED ROOM • CONNECTED SUITE • POOL & GARDEN VIEW",
     specs: "DELUXE INTERCONNECTED ROOM • CONNECTED SUITE • POOL & GARDEN VIEW",
-    heroImage: "/EGAMI/deluxe-interconnected-a.webp",
+    heroImage: "/EGAMI/deluxe-interconnected-d.webp",
     introParagraph:
       "Perfect for families and groups traveling together, our Deluxe Interconnected Rooms offer seamless privacy and togetherness with interconnected bedrooms, premium furnishings, and scenic views.",
     galleryImages: [
       {
-        src: "/EGAMI/deluxe-interconnected-a.webp",
-        alt: "Two bedrooms joined by a connecting door",
-      },
-      {
-        src: "/EGAMI/deluxe-interconnected-b.webp",
-        alt: "Deluxe Interconnected Room View 2",
+        src: "/EGAMI/deluxe-interconnected-d.webp",
+        alt: "Deluxe Interconnected Room connected suite view",
       },
       {
         src: "/EGAMI/deluxe-interconnected-c.webp",
         alt: "Deluxe Interconnected Room vertical interior perspective",
       },
       {
-        src: "/EGAMI/deluxe-interconnected-d.webp",
-        alt: "Deluxe Interconnected Room connected suite view",
+        src: "/EGAMI/new-deluxe-interconnected-b.webp",
+        alt: "Deluxe Interconnected Room View 2",
       },
       {
         src: "/EGAMI/all-washroom-a.webp",

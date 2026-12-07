@@ -18,12 +18,28 @@ const slides = [
     sizes: "(max-width: 640px) 80vw, (max-width: 900px) 66vw, 560px",
   },
   {
+    src: "/dishes-3.webp",
+    alt: "Signature gourmet specialty at Swadika",
+    caption: "Signature gourmet specialty at Swadika",
+    widthClass: "!w-[54vw] sm:!w-[min(33vw,260px)]",
+    aspectClass: "aspect-[941/1672]",
+    sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
+  },
+  {
     src: "/dishes-2.webp",
     alt: "Fresh vegetarian delicacies prepared in the Swadika kitchen",
     caption: "Fresh flavours from the Swadika kitchen",
     widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
     aspectClass: "aspect-[16/9]",
     sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
+  },
+  {
+    src: "/dishes-5.webp",
+    alt: "Authentic vegetarian delicacy at Swadika",
+    caption: "Authentic vegetarian delicacies",
+    widthClass: "!w-[54vw] sm:!w-[min(33vw,260px)]",
+    aspectClass: "aspect-[941/1672]",
+    sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
   },
   {
     src: "/new-dining-new.webp",
@@ -50,17 +66,17 @@ const slides = [
     sizes: "(max-width: 640px) 80vw, (max-width: 900px) 66vw, 560px",
   },
   {
+    src: "/dishes-7.webp",
+    alt: "Flavorful Indian gourmet specialty at Swadika",
+    caption: "Flavorful Indian gourmet specialties",
+    widthClass: "!w-[54vw] sm:!w-[min(33vw,260px)]",
+    aspectClass: "aspect-[941/1672]",
+    sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
+  },
+  {
     src: "/dishes-9.webp",
     alt: "Sumptuous dining spread at Swadika restaurant",
     caption: "Handcrafted gourmet flavours",
-    widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
-    aspectClass: "aspect-[16/9]",
-    sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
-  },
-  {
-    src: "/moor-final/Steaming-Sizzler.webp",
-    alt: "Steaming hot sizzler prepared fresh at Swadika restaurant",
-    caption: "Sizzling gourmet delicacies",
     widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
     aspectClass: "aspect-[16/9]",
     sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
@@ -74,12 +90,52 @@ const slides = [
     sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
   },
   {
+    src: "/moor-final/Steaming-Sizzler.webp",
+    alt: "Steaming hot sizzler prepared fresh at Swadika restaurant",
+    caption: "Sizzling gourmet delicacies",
+    widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
+    aspectClass: "aspect-[16/9]",
+    sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
+  },
+  {
     src: "/EGAMI/new-shadow-dining.webp",
     alt: "Artistic culinary plating with savoury rolls in rich spiced gravy at Swadika",
     caption: "Crafted for every craving at Swadika",
     widthClass: "!w-[60vw] sm:!w-[min(38vw,310px)]",
     aspectClass: "aspect-[897/1067]",
     sizes: "(max-width: 640px) 60vw, (max-width: 816px) 38vw, 310px",
+  },
+  {
+    src: "/dishes-10.webp",
+    alt: "Grand Swadika restaurant dining presentation",
+    caption: "Grand Swadika dining presentation",
+    widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
+    aspectClass: "aspect-[16/9]",
+    sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
+  },
+  {
+    src: "/dishes-8.webp",
+    alt: "Signature sweet and dessert selection at Swadika",
+    caption: "Signature sweet and dessert selection",
+    widthClass: "!w-[54vw] sm:!w-[min(33vw,260px)]",
+    aspectClass: "aspect-[941/1671]",
+    sizes: "(max-width: 640px) 54vw, (max-width: 788px) 33vw, 260px",
+  },
+  {
+    src: "/moor-final/new-food.webp",
+    alt: "Artisanal crispy starter platter garnished with bell peppers and dip at Swadika",
+    caption: "Artisanal crispy starter platters",
+    widthClass: "!w-[75vw] sm:!w-[min(55vw,460px)]",
+    aspectClass: "aspect-[16/9]",
+    sizes: "(max-width: 640px) 75vw, (max-width: 800px) 55vw, 460px",
+  },
+  {
+    src: "/EGAMI/new-swadika-chef.webp",
+    alt: "Creamy penne pasta in a signature bowl with warm ambient lighting at Swadika",
+    caption: "Handcrafted pasta, served warm",
+    widthClass: "!w-[58vw] sm:!w-[min(36vw,290px)]",
+    aspectClass: "aspect-[1024/1536]",
+    sizes: "(max-width: 640px) 58vw, (max-width: 800px) 36vw, 290px",
   },
 ];
 
@@ -88,15 +144,19 @@ const looped = [...slides, ...slides];
 const pad = (n: number) => String(n).padStart(2, "0");
 
 function syncSlideZoom(instance: SwiperType) {
-  instance.slides.forEach((slide) => {
-    const progress = (slide as HTMLElement & { progress?: number }).progress ?? 0;
+  instance.slides.forEach((slide, idx) => {
+    if (slide.classList.contains("swiper-slide-active") || idx === instance.activeIndex) {
+      slide.style.setProperty("--slide-emphasis", "1");
+      return;
+    }
+    const progress = (slide as HTMLElement & { progress?: number }).progress ?? 1;
     slide.style.setProperty("--slide-emphasis", String(Math.max(0, 1 - Math.abs(progress))));
   });
 }
 
 export default function SwadikaSlider() {
   const [swiper, setSwiper] = useState<SwiperType | null>(null);
-  const [active, setActive] = useState(4);
+  const [active, setActive] = useState(6);
 
   return (
     <div className="swadika-slider mt-14 md:mt-20">
@@ -106,9 +166,15 @@ export default function SwadikaSlider() {
         watchSlidesProgress
         onInit={syncSlideZoom}
         onSetTranslate={syncSlideZoom}
+        onSlideChange={(s) => {
+          syncSlideZoom(s);
+          setActive(s.realIndex % slides.length);
+        }}
+        onSlideChangeTransitionStart={syncSlideZoom}
+        onTransitionEnd={syncSlideZoom}
         onSetTransition={(instance, duration) => instance.el.style.setProperty("--swadika-transition", `${duration}ms`)}
         onRealIndexChange={(s) => setActive(s.realIndex % slides.length)}
-        initialSlide={4}
+        initialSlide={6}
         centeredSlides
         loop
         speed={1400}
@@ -127,17 +193,17 @@ export default function SwadikaSlider() {
           <SwiperSlide key={i} className={`!h-auto ${s.widthClass}`}>
             {({ isActive }) => (
               <figure
-                className={`relative ${s.aspectClass} overflow-hidden rounded-[10px] bg-ink/10 transition-opacity duration-1000 ease-[var(--ease-lux)] ${
+                className={`relative ${s.aspectClass} overflow-hidden rounded-[10px] bg-ink/10 ${
                   isActive ? "opacity-100" : "opacity-45"
                 }`}
               >
-                <Image data-no-hover="true" src={s.src} alt={s.alt} fill quality={85} sizes={s.sizes} className="object-cover" />
+                <Image data-no-hover="true" src={s.src} alt={s.alt} fill loading="eager" quality={90} sizes="(max-width: 640px) 80vw, 640px" className="object-cover" />
                 <span
-                  className={`absolute inset-0 bg-gradient-to-t from-black/60 via-black/5 to-transparent transition-opacity duration-700 ${isActive ? "opacity-100" : "opacity-0"}`}
+                  className={`swadika-slide-scrim absolute inset-0 bg-gradient-to-t from-black/60 via-black/5 to-transparent transition-opacity duration-700 ${isActive ? "opacity-100" : "opacity-0"}`}
                   aria-hidden="true"
                 />
                 <figcaption
-                  className={`t-label absolute bottom-5 left-5 text-[0.6rem] text-stone transition-opacity duration-700 sm:bottom-6 sm:left-6 ${isActive ? "opacity-100" : "opacity-0"}`}
+                  className={`swadika-slide-caption t-label absolute bottom-5 left-5 text-[0.6rem] text-stone transition-opacity duration-700 sm:bottom-6 sm:left-6 ${isActive ? "opacity-100" : "opacity-0"}`}
                 >
                   {s.caption}
                 </figcaption>
@@ -154,7 +220,7 @@ export default function SwadikaSlider() {
           </p>
           <div className="hidden items-center gap-1.5 sm:flex" aria-hidden="true">
             {slides.map((_, i) => (
-              <span key={i} className={`h-px w-8 transition-colors duration-500 ${i === active ? "bg-ink" : "bg-ink/20"}`} />
+              <span key={i} className={`h-px w-4 md:w-5 lg:w-7 transition-colors duration-500 ${i === active ? "bg-ink" : "bg-ink/20"}`} />
             ))}
           </div>
         </div>

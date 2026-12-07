@@ -469,7 +469,7 @@ export default function AccommodationContent() {
               aria-hidden="true"
             >
               <img
-                src="/EGAMI/deluxe-interconnected-a.webp"
+                src="/EGAMI/deluxe-interconnected-d.webp"
                 alt="Deluxe Interconnected Room with two connected bedrooms"
                 loading="lazy"
               />

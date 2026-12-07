@@ -133,7 +133,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/EGAMI/deluxe-interconnected-a.webp",
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       },
@@ -282,7 +282,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/EGAMI/deluxe-interconnected-a.webp",
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       },
@@ -300,7 +300,7 @@
   "room-2": {
     "name": "Deluxe Interconnected Room",
     "hero": {
-      "src": "/EGAMI/deluxe-interconnected-a.webp",
+      "src": "/EGAMI/deluxe-interconnected-d.webp",
       "alt": "Two bedrooms joined by a connecting door"
     },
     "heroScript": "together, with space",
@@ -327,20 +327,16 @@
     ],
     "photos": [
       {
-        "src": "/EGAMI/deluxe-interconnected-a.webp",
-        "alt": "Deluxe Interconnected Room spacious dual-bedroom view"
-      },
-      {
-        "src": "/EGAMI/deluxe-interconnected-b.webp",
-        "alt": "Two bedrooms joined by a connecting door"
+        "src": "/EGAMI/deluxe-interconnected-d.webp",
+        "alt": "Deluxe Interconnected Room connected suite view"
       },
       {
         "src": "/EGAMI/deluxe-interconnected-c.webp",
         "alt": "Deluxe Interconnected Room vertical interior perspective"
       },
       {
-        "src": "/EGAMI/deluxe-interconnected-d.webp",
-        "alt": "Deluxe Interconnected Room connected suite view"
+        "src": "/EGAMI/new-deluxe-interconnected-b.webp",
+        "alt": "Two bedrooms joined by a connecting door"
       },
       {
         "src": "/EGAMI/all-washroom-a.webp",
@@ -585,7 +581,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/EGAMI/deluxe-interconnected-a.webp",
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       }
@@ -741,7 +737,7 @@
         "name": "Deluxe Interconnected",
         "summary": "Two connected rooms · Pool & garden view",
         "image": {
-          "src": "/EGAMI/deluxe-interconnected-a.webp",
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
           "alt": "Deluxe Interconnected Room with two connected bedrooms"
         }
       },

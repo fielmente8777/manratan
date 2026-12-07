@@ -18,14 +18,14 @@ const cards: Card[] = [
   {
     title: "Destination Wedding",
     img: { src: "/media/film-banquet-3.webp", alt: "Banquet hall arranged with black and gold tables at Manratan Resort" },
-    video: "/moor-final/wedding (1).mp4",
-    clip: "/moor-final/wedding (1).mp4",
+    video: "/EGAMI/new-wedding.mp4",
+    clip: "/EGAMI/new-wedding.mp4",
   },
   {
     title: "Curated Events",
     img: { src: "/media/film-banquet-2.webp", alt: "Banquet hall set with white chairs and a projector screen at Manratan Resort" },
-    video: "/moor-final/curated event (1).mp4",
-    clip: "/moor-final/curated event (1).mp4",
+    video: "/EGAMI/new-curated-event.mp4",
+    clip: "/EGAMI/new-curated-event.mp4",
   },
   {
     title: "Poolside Events",

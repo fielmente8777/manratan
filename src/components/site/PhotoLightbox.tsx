@@ -29,6 +29,10 @@ export default function PhotoLightbox({
   const strip = useRef<HTMLDivElement>(null);
   const swipe = useRef<number | null>(null);
   const photo = photos[active];
+  const ringRadius = 20.5;
+  const ringCircumference = 2 * Math.PI * ringRadius;
+  const ringProgress = photos.length > 0 ? (active + 1) / photos.length : 1;
+  const ringOffset = ringCircumference * (1 - ringProgress);
   const go = (step: number) =>
     setActive((index) => (index + step + photos.length) % photos.length);
 
@@ -106,8 +110,34 @@ export default function PhotoLightbox({
             type="button"
             onClick={onClose}
             aria-label="Close photo gallery"
-            className="flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-black/60 hover:bg-black/90 text-white transition-all shadow-lg border border-white/10 hover:border-white/30 cursor-pointer"
+            className="relative flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-black/60 hover:bg-black/90 text-white transition-all shadow-lg cursor-pointer !outline-none focus:outline-none focus-visible:!outline-none"
           >
+            <svg
+              viewBox="0 0 44 44"
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 h-full w-full -rotate-90"
+            >
+              <circle
+                cx="22"
+                cy="22"
+                r={ringRadius}
+                fill="none"
+                stroke="rgba(216, 190, 142, 0.22)"
+                strokeWidth="1.75"
+              />
+              <circle
+                cx="22"
+                cy="22"
+                r={ringRadius}
+                fill="none"
+                stroke="#D8BE8E"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeDasharray={ringCircumference}
+                strokeDashoffset={ringOffset}
+                className="transition-[stroke-dashoffset] duration-300 ease-out"
+              />
+            </svg>
             <svg
               width="14"
               height="14"
@@ -117,6 +147,7 @@ export default function PhotoLightbox({
               strokeWidth="2.5"
               strokeLinecap="round"
               aria-hidden="true"
+              className="relative z-10"
             >
               <path d="M1.5 1.5l11 11M12.5 1.5l-11 11" />
             </svg>

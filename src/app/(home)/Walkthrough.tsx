@@ -7,10 +7,10 @@ import { SectionWithContainer } from "@/components/sectionComponants";
 import styles from "./Walkthrough.module.css";
 
 const stops = [
-  { title: "Reception", poster: "/media/walk-reception.jpg", alt: "A guest walking past the lattice screen at reception", start: 0, end: 3, still: 1.6 },
-  { title: "Guest room", poster: "/media/walk-room.jpg", alt: "A guest walking through a guest room", start: 3.04, end: 5.52, still: 4.3 },
-  { title: "Swadika", poster: "/media/walk-swadika.jpg", alt: "A guest walking through the Swadika restaurant", start: 5.56, end: 8.88, still: 7 },
-  { title: "Blue Diamond pool", poster: "/media/walk-pool.jpg", alt: "A guest walking beside the Blue Diamond pool", start: 8.92, end: 11.25, still: 9.9 },
+  { title: "Reception", poster: "/media/walk-reception-clean.jpg", alt: "Lattice screen and marble reception desk at Manratan Resort", start: 0, end: 3, still: 1.6 },
+  { title: "Guest room", poster: "/media/walk-room-clean.jpg", alt: "Bright guest room interior with king bed and seating", start: 3.04, end: 5.52, still: 4.3 },
+  { title: "Swadika", poster: "/media/walk-swadika-clean.jpg", alt: "Swadika restaurant dining hall with chandeliers and set tables", start: 5.56, end: 8.88, still: 7 },
+  { title: "Blue Diamond pool", poster: "/media/walk-pool-clean.jpg", alt: "Blue Diamond swimming pool and Manratan Resort feature wall", start: 8.92, end: 11.25, still: 9.9 },
 ];
 const source = "/media/walk-reference.mp4";
 const number = (index: number) => String(index + 1).padStart(2, "0");
@@ -194,8 +194,6 @@ export default function Walkthrough() {
             <h2 id="walk-title" className={styles.title}>
               The Manratan Walk<span className={styles.script}>step inside</span>
             </h2>
-            <p className={styles.count}><b>{number(active)}</b><span>/ 04</span></p>
-            <div className={styles.desktopControls}>{controls()}{filmButton}</div>
           </div>
 
           <div
@@ -270,6 +268,11 @@ export default function Walkthrough() {
               </div>
               {controls(true)}
             </div>
+          </div>
+
+          <div className={styles.metaRow}>
+            <p className={styles.count}><b>{number(active)}</b><span>/ 04</span></p>
+            <div className={styles.desktopControls}>{controls()}{filmButton}</div>
           </div>
 
           {/* <div className={styles.mobileFooter}><p>Tap a stop to jump</p></div> */}

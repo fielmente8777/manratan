@@ -64,14 +64,15 @@ function Ornament() {
 }
 
 function SlideImage({ src, alt }: { src: string; alt: string }) {
+  const isForcedCover = src === "/EGAMI/deluxe-interconnected-c.webp";
   const imgRef = useRef<HTMLImageElement>(null);
   const [isPortrait, setIsPortrait] = useState<boolean>(() => {
+    if (isForcedCover) return false;
     const portraitImages = [
       "/EGAMI/all-washroom-a.webp",
       "/EGAMI/all-washroom-b.webp",
       "/EGAMI/all-washroom-c.webp",
       "/EGAMI/deluxe-e.webp",
-      "/EGAMI/deluxe-interconnected-c.webp",
       "/EGAMI/premium-d.webp",
       "/EGAMI/premium-e.webp",
       "/EGAMI/suite-c.webp",
@@ -84,10 +85,14 @@ function SlideImage({ src, alt }: { src: string; alt: string }) {
   });
 
   useEffect(() => {
+    if (isForcedCover) {
+      setIsPortrait(false);
+      return;
+    }
     if (imgRef.current && imgRef.current.complete && imgRef.current.naturalWidth > 0) {
       setIsPortrait(imgRef.current.naturalHeight > imgRef.current.naturalWidth);
     }
-  }, [src]);
+  }, [src, isForcedCover]);
 
   return (
     <div className={`sl-slide-box ${isPortrait ? "is-portrait" : ""}`}>
@@ -98,7 +103,9 @@ function SlideImage({ src, alt }: { src: string; alt: string }) {
         loading="eager"
         decoding="async"
         className={isPortrait ? "sl-img-contain" : "sl-img-cover"}
+        style={isForcedCover ? { objectPosition: "50% 56%" } : undefined}
         onLoad={(e) => {
+          if (isForcedCover) return;
           const img = e.currentTarget;
           if (img.naturalWidth > 0) {
             setIsPortrait(img.naturalHeight > img.naturalWidth);
