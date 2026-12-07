@@ -56,12 +56,16 @@ const gems = [
   },
 ];
 
-const reels = [
+const reels: Array<{
+  tag: string;
+  title: string;
+  img?: string;
+  video: string;
+}> = [
   {
-    tag: "Receptions",
-    title: "The Red Coral Lawn at golden hour",
-    img: "/events-page/c8bf4789cea881bd92707e31a0a2b3dd.jpg",
-    video: "/reels/reel1.mp4",
+    tag: "Celebrations",
+    title: "Celebrations at Manratan Resort",
+    video: "/EGAMI/new-reel-one.mp4",
   },
   {
     tag: "Weddings",
