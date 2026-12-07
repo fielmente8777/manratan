@@ -1,42 +1,17 @@
-import { Metadata } from "next";
-import { eventsPageData } from "./components/pagedata";
-import EventsHero from "./components/EventsHero";
-import EventsIntro from "./components/EventsIntro";
-import EventsVideoGrid from "./components/EventsVideoGrid";
-import HostYourEvents from "./components/HostYourEvents";
-import EventsCTA from "./components/EventsCTA";
-import SlidingTitle from "@/components/sliders/SlidingTitle";
+import type { Metadata } from "next";
+import EventsView from "./components/EventsView";
 
 export const metadata: Metadata = {
-  title: eventsPageData.meta.title,
-  description: eventsPageData.meta.description,
-  alternates: {
-    canonical: "https://manratanresort.com/events",
-  },
+  title: "Weddings & Events | Manratan Resort, Narsinghgarh",
+  description:
+    "Weddings, sangeet, receptions and corporate events at Manratan Resort, Narsinghgarh. Featuring the Blue Sapphire and Golden Sapphire banquet halls, Blue Diamond pool, Sky Lawn and the grand Red Coral Lawn for up to 4,000 guests.",
+  alternates: { canonical: "/weddings-&-events" },
 };
 
 export default function EventsPage() {
   return (
-    <main className="w-full bg-white">
-      <div className="max_screen_width mx-auto bg-tertiary">
-        {/* Top Hero Banner */}
-        <EventsHero {...eventsPageData.heroData} />
-
-        {/* Events & Celebrations Introduction Section */}
-        <EventsIntro {...eventsPageData.introData} />
-
-        {/* Marquee Ticker Band */}
-        <SlidingTitle titles={eventsPageData.tickerItems} />
-
-        {/* Dark 3-Card Showcase Grid */}
-        <EventsVideoGrid {...eventsPageData.videoCardsData} />
-
-        {/* Host Your Events Stacked Carousel Section */}
-        <HostYourEvents {...eventsPageData.hostEventsData} />
-
-        {/* Contact CTA Section */}
-        <EventsCTA {...eventsPageData.ctaData} />
-      </div>
+    <main className="max_screen_width mx-auto">
+      <EventsView />
     </main>
   );
 }

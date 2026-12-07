@@ -1,8 +1,8 @@
 export const homePageData = {
   heroData: {
-    image: "/homopage/banner_11zon.webp",
+    image: "/media/facade-dusk.webp",
 
-    location: "NARASINGARH, MP",
+    location: "NARSINGHGARH, MP",
 
     logo: "/images/logo.jpg",
 
@@ -20,30 +20,30 @@ export const homePageData = {
 
     topContent: {
       description:
-        "Nestled in the scenic charm of Narsinghgarh celebrated as the Kashmir of Malwa Manratan Resort is a sanctuary where contemporary luxury meets timeless hospitality. Rooted in family warmth and a legacy of love, we offer 65 elegantly appointed rooms, signature pure vegetarian dining at Swadika, a sparkling swimming pool, and magnificent open air celebration venues.",
+        "Nestled in the scenic charm of Narsinghgarh celebrated as the Mini Kashmir of Malwa Manratan Resort is a sanctuary where contemporary luxury meets timeless hospitality. Rooted in family warmth and a legacy of love, we offer 65 elegantly appointed rooms, signature pure vegetarian dining at Swadika, a sparkling swimming pool, and magnificent open air celebration venues.",
       link: {
-        label: "KNOW MORE",
+        label: "Our Story",
         href: "/about/",
       },
     },
 
     gallery: [
       {
-        image: "/homopage/about-new.webp",
+        image: "/media/aerial-greenery.webp",
         alt: "Heritage Architecture",
       },
       {
-        image: "/homopage/about-new1.webp",
+        image: "/media/aerial-approach.webp",
         alt: "Resort Aerial View",
       },
     ],
   },
   historyData: {
-    image: "/homopage/narsinghgarh_11zon.webp",
+    image: "/media/ngh-lake-temple.webp",
     title: "Royal Charm",
     subTitle: "of Narsinghgarh",
     description:
-      `<p>Surrounded by misty green hills, heritage forts, and the tranquil Chidi Kho wildlife sanctuary, Narsinghgarh has long been celebrated as the picturesque 'Kashmir of Malwa'. Steeped in rich history and royal traditions, it offers an idyllic escape from the bustling city rhythm.</p>
+      `<p>Surrounded by misty green hills, heritage forts, and the tranquil Chidi Kho wildlife sanctuary, Narsinghgarh has long been celebrated as the picturesque 'Mini Kashmir of Malwa'. Steeped in rich history and royal traditions, it offers an idyllic escape from the bustling city rhythm.</p>
       <br/>
       <p>Manratan Resort embraces this timeless legacy, offering guests a regal haven where natural serenity, refined architecture, and heartfelt service blend effortlessly. Whether you are exploring historic battlements or unwinding amidst pristine landscapes, every moment here connects you to the true spirit of Malwa.</p>`,
     note: "Live the Legacy of Narsinghgarh",
@@ -60,19 +60,19 @@ export const homePageData = {
     gallery: [
       {
         title: "Reception",
-        image: "/homopage/reception_11zon.webp",
+        image: "/media/reception-welcome.webp",
       },
       {
         title: "Room",
-        image: "/homopage/room_11zon.webp",
+        image: "/media/suite-bed.webp",
       },
       {
         title: "Restaurant",
-        image: "/homopage/dining_11zon.webp",
+        image: "/media/swadika-hall.webp",
       },
       {
         title: "Pool",
-        image: "/images/manratan-4.jpg",
+        image: "/media/pool-dusk.webp",
       },
     ],
 
@@ -88,22 +88,22 @@ export const homePageData = {
 
     gallery: [
       {
-        image: "/events/event1_11zon.webp",
+        image: "/media/golden-sapphire.webp",
         alt: "Wedding Event 1",
         video: "#",
       },
       {
-        image: "/events/event2_11zon.webp",
+        image: "/media/conference.webp",
         alt: "Wedding Event 2",
         video: "#",
       },
       {
-        image: "/events/event3_11zon.webp",
+        image: "/media/skylawn-above.webp",
         alt: "Wedding Event 3",
         video: "#",
       },
       {
-        image: "/events/event4_11zon.webp",
+        image: "/media/blue-sapphire-stage.webp",
         alt: "Wedding Event 4",
         video: "#",
       },
@@ -128,15 +128,15 @@ export const homePageData = {
 
     images: [
       {
-        image: "/homopage/dining_11zon.webp",
+        image: "/media/swadika-hall.webp",
         alt: "Dining Experience",
       },
       {
-        image: "/homopage/dining2_11zon.webp",
+        image: "/media/swadika-guests.webp",
         alt: "Restaurant",
       },
       {
-        image: "/homopage/dining3_11zon.webp",
+        image: "/media/swadika-room.webp",
         alt: "Fine Dining",
       },
     ],

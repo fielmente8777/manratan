@@ -2,17 +2,17 @@ export const navData = {
   logo: "/images/nav.png",
 
   location: {
-    label: "NARASINGARH, MP",
+    label: "NARSINGHGARH, MP",
     href: "#",
   },
 
   links: [
     { label: "Home", href: "/" },
-    { label: "Our Story", href: "/about" },
-    { label: "Accommodation", href: "/accommodation" },
+    { label: "Our Story", href: "/our-story" },
+    { label: "Rooms & Suites", href: "/rooms-&-suites" },
     { label: "Gallery", href: "/gallery" },
-    { label: "Events", href: "/events" },
-    { label: "Blogs", href: "/blogs" },
-    { label: "Contact", href: "/contactus" },
+    { label: "Weddings & Events", href: "/weddings-&-events" },
+    { label: "Journal", href: "/journal" },
+    { label: "Contact Us", href: "/contact-us" },
   ],
 };

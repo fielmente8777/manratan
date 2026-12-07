@@ -1,33 +1,36 @@
-import ImageBanner from "@/components/banners/ImageBanner";
-import { homePageData } from "./(home)/components/pagedata";
-import About from "./(home)/components/About";
-import ExperienceSection from "./(home)/components/Experience";
-import Feature from "./(home)/components/Feature";
-import Event from "./(home)/components/Event";
-import Form1 from "@/components/forms/Form1";
-import Charm from "./(home)/components/Charm";
+import type { Metadata } from "next";
+import HomeHero from "./(home)/HomeHero";
+import RoomsRail from "./(home)/RoomsRail";
+import PlacesToDiscover from "./(home)/PlacesToDiscover";
+import Testimonials from "./(home)/Testimonials";
+import { About, Amenities, Celebrations, EscapeCTA, EvolvesWithLight, ManratanByNight, PlacesNearby, RoyalCharm, Spaces, Swadika, Walkthrough } from "./(home)/sections";
+
+export const metadata: Metadata = {
+  title: { absolute: "Manratan Resort, Narsinghgarh | Where Every Heart Finds Its Gem" },
+  description:
+    "A resort in Narsinghgarh, the Mini Kashmir of Malwa: 65 rooms and suites, pure vegetarian dining at Swadika, the Blue Diamond pool, a Pooja Room and Parlour Room, and banquet halls and lawns for up to 4,000 guests.",
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
-    <main>
-      <ImageBanner {...homePageData.heroData} />
+    <main className="home-page">
+      <HomeHero />
+      <About />
 
-      {/* Form rendered inside ImageBanner on top of hero image */}
-
-
-
-
-
-
-      <About {...homePageData.aboutData} />
-
-      <Charm {...homePageData.historyData} />
-
-      <Feature {...homePageData.featureGalleryData} />
-
-      <Event {...homePageData.eventsData} />
-
-      <ExperienceSection {...homePageData.experienceSection} />
+      <Walkthrough />
+      <Spaces />
+      <Amenities />
+      <RoomsRail />
+      <Celebrations />
+      {/* <EvolvesWithLight /> */}
+      <ManratanByNight />
+      <Swadika />
+      {/* <RoyalCharm /> */}
+      <PlacesNearby />
+      <PlacesToDiscover />
+      <Testimonials />
+      <EscapeCTA />
     </main>
   );
 }

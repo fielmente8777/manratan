@@ -1,0 +1,50 @@
+.heading { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center; }
+.film { max-width: 1120px; margin: clamp(48px, 5vw, 72px) auto 0; }
+.frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #221811;
+  box-shadow: 0 16px 36px -24px rgb(34 24 17 / .28);
+  isolation: isolate;
+  transform: translateZ(0);
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+  mask-image: -webkit-radial-gradient(white, black);
+}
+.frame video {
+  border-radius: inherit;
+  overflow: hidden;
+}
+.frame > img { object-fit: cover; transition: transform 2.4s var(--ease-lux); }
+.frame:hover > img { transform: scale(1.04); }
+.scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(25 17 11 / .05) 35%, rgb(25 17 11 / .6)); pointer-events: none; }
+.play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; background: transparent; }
+.tag { position: absolute; left: 32px; bottom: 28px; color: #f6efe4; }
+.tag b { display: block; margin-top: 8px; font: 400 26px/1.1 var(--font-display); text-transform: uppercase; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; padding: 22px 4px 0; }
+.reach { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.reach li { display: flex; align-items: baseline; gap: 10px; font-size: 13px; color: #54473c; }
+.reach b { font: 400 18px/1 var(--font-display); color: #221811; }
+@media (max-width: 900px) {
+  .frame { border-radius: 18px; }
+  .tag { left: 18px; bottom: 16px; }
+  .tag b { font-size: 19px; }
+}
+@media (max-width: 767px) {
+  .heading { gap: 20px; }
+  .heading > p:first-child { max-width: 100%; line-height: 1.7; }
+  .heading > p:last-child { max-width: 36ch; }
+  .heading h2 > span:first-child { font-size: clamp(1.8rem, 8vw, 2.5rem); line-height: 1.2; }
+  .heading h2 > span:last-child { font-size: clamp(1.4rem, 6vw, 1.8rem); line-height: 1.3; }
+  .film { margin-top: 32px; }
+  .frame { aspect-ratio: 4 / 3; border-radius: 16px; box-shadow: none; }
+  .tag { left: 18px; right: 18px; bottom: 18px; }
+  .tag > span { font-size: 10px; }
+  .tag b { margin-top: 6px; font-size: 20px; line-height: 1.2; }
+  .bar { flex-direction: column; align-items: stretch; gap: 24px; padding: 24px 0 0; }
+  .bar > a { align-self: center; min-height: 44px; }
+  .reach { display: grid; gap: 16px; width: 100%; }
+  .reach li { justify-content: flex-start; gap: 16px; font-size: 12px; line-height: 1.6; }
+  .reach b { min-width: 64px; font-size: 19px; line-height: 1.3; }
+}

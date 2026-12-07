@@ -1,18 +1,14 @@
-import { accommodationData } from "./components/accommodationData";
-import AccommodationHero from "./components/AccommodationHero";
-import AccommodationIntro from "./components/AccommodationIntro";
-import AccommodationRooms from "./components/AccommodationRooms";
+import type { Metadata } from "next";
+import AccommodationContent from "./AccommodationContent";
+import "./accommodation-reference.css";
 
-const AccommodationPage = () => {
-  return (
-    <main className="w-full bg-white">
-      <div className="max_screen_width mx-auto bg-tertiary">
-        <AccommodationHero {...accommodationData.hero} />
-        <AccommodationIntro {...accommodationData.intro} />
-        <AccommodationRooms rooms={accommodationData.rooms} />
-      </div>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Rooms & Suites in Narsinghgarh",
+  description:
+    "65 rooms in five styles at Manratan Resort, Narsinghgarh: Deluxe, Deluxe Interconnected, Executive Family, Premium with sofa-cum-bed, and two Executive Suites. Garden, pool and hill views with Wi-Fi, AC and in-room dining.",
+  alternates: { canonical: "/rooms-&-suites" },
 };
 
-export default AccommodationPage;
+export default function AccommodationPage() {
+  return <AccommodationContent />;
+}

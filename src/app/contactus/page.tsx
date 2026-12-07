@@ -1,26 +1,32 @@
-"use client";
+import type { Metadata } from "next";
+import { faqData } from "./components/pageData";
+import ContactView from "./components/ContactView";
 
-import NavBar from "@/components/navbar/NavBar";
-import ContactInformation from "./components/ContactInfo";
-import FAQSection from "./components/Faq";
-import ContactUs from "./components/Intro";
-import {
-  contactInformationData,
-  contactUsData,
-  faqData,
-} from "./components/pageData";
-
-const Page = () => {
-  return (
-    <main className="w-full">
-
-      <ContactUs {...contactUsData} />
-
-      <ContactInformation {...contactInformationData} />
-
-      <FAQSection faqs={faqData} />
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Contact Us | Manratan Resort, Narsinghgarh",
+  description:
+    "Call, email or WhatsApp Manratan Resort, NH-46 Biaora Road, Narsinghgarh, Madhya Pradesh. Send an enquiry, plan celebrations, or get directions.",
+  alternates: { canonical: "/contact-us" },
 };
 
-export default Page;
+export default function ContactPage() {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqData.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
+  };
+
+  return (
+    <main className="max_screen_width mx-auto bg-stone">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <ContactView />
+    </main>
+  );
+}

@@ -1,0 +1,41 @@
+{
+  "duration": 84.8,
+  "chapters": [
+    {
+      "title": "First light",
+      "start": 0.0
+    },
+    {
+      "title": "Reception and lobby",
+      "start": 8.4
+    },
+    {
+      "title": "Rooms and suites",
+      "start": 19.6
+    },
+    {
+      "title": "Swadika",
+      "start": 33.6
+    },
+    {
+      "title": "Blue Diamond pool",
+      "start": 39.2
+    },
+    {
+      "title": "Sky Lawn",
+      "start": 44.8
+    },
+    {
+      "title": "Banquets",
+      "start": 47.6
+    },
+    {
+      "title": "Narsinghgarh",
+      "start": 56.0
+    },
+    {
+      "title": "Manratan by night",
+      "start": 70.0
+    }
+  ]
+}

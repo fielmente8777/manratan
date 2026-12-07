@@ -1,79 +1,55 @@
-import { Metadata } from "next";
-import { roomDetailsData } from "./components/roomDetailsData";
-import { notFound } from "next/navigation";
-import AccommodationDetailHero from "./components/AccommodationDetailHero";
-import AccommodationDetailIntro from "./components/AccommodationDetailIntro";
-import AmenitiesTicker from "./components/AmenitiesTicker";
-import RoomGallerySlider from "./components/RoomGallerySlider";
+import type { Metadata } from "next";
+import { notFound, permanentRedirect } from "next/navigation";
+import { getRoom, rooms, site } from "@/data/site";
 
-interface Params {
-  params: Promise<{ id: string }>;
-}
+import RoomDetailContent from "./RoomDetailContent";
+import roomDetails from "./room-details.json";
+import "../accommodation-reference.css";
+import "./room-detail.css";
 
-export async function generateStaticParams() {
-  const rooms = await roomDetailsData;
+type Params = { params: Promise<{ id: string }> };
 
-  return rooms.map((room) => ({
-    id: room.id,
-  }));
+export function generateStaticParams() {
+  return rooms.map((r) => ({ id: r.slug }));
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const path = await params;
-  const post = roomDetailsData.find((item) => item.id === path.id);
-
-  if (!post) {
-    return {
-      title: "Page not found",
-    };
-  }
-
+  const { id } = await params;
+  const room = getRoom(id);
+  if (!room) return { title: "Room not found" };
   return {
-    title: post.meta.title,
-    description: post.meta.description,
-    keywords: post.meta.keyWords,
+    title: { absolute: room.meta.title },
+    description: room.meta.description,
+    keywords: room.meta.keywords,
+    alternates: { canonical: `/accommodation/${room.slug}` },
     openGraph: {
-      title: post.meta.title,
-      description: post.meta.description,
-    },
-    robots: {
-      index: true,
-      follow: true,
-      nocache: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        nocache: true,
-      },
+      title: room.meta.title,
+      description: room.meta.description,
+      images: [{ url: room.hero.src, alt: room.hero.alt }],
     },
   };
 }
 
-export default async function RoomsPage({ params }: Params) {
-  const path = await params;
-  const pageData = roomDetailsData.find((item) => item.id === path.id);
+export default async function RoomPage({ params }: Params) {
+  const { id } = await params;
+  const room = getRoom(id);
+  if (!room) notFound();
 
-  if (!pageData) return notFound();
+  if (id !== room.slug) permanentRedirect(`/accommodation/${room.slug}`);
 
-  return (
-    <main className="w-full bg-white">
-      <div className="max_screen_width mx-auto bg-[#f6f4f0]">
-        {/* Hero Header with Navbar */}
-        <AccommodationDetailHero
-          bgImage={pageData.heroImage}
-          alt={pageData.title}
-          title={pageData.title}
-        />
-
-        {/* Intro Description */}
-        <AccommodationDetailIntro text={pageData.introParagraph} />
-
-        {/* Room Gallery Carousel Slider */}
-        <RoomGallerySlider specs={pageData.specs} images={pageData.galleryImages} />
-
-        {/* Amenities Infinite Ticker */}
-        <AmenitiesTicker items={pageData.amenities} />
-      </div>
-    </main>
-  );
+  const detail = roomDetails[room.id as keyof typeof roomDetails];
+  if (!detail) notFound();
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site.url },
+      { "@type": "ListItem", position: 2, name: "Rooms & suites", item: `${site.url}/accommodation` },
+      { "@type": "ListItem", position: 3, name: detail.name, item: `${site.url}/accommodation/${room.slug}` },
+    ],
+  };
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
+    <RoomDetailContent key={id} room={detail} />
+  </>;
 }

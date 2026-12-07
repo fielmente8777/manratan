@@ -1,0 +1,755 @@
+{
+  "room-4": {
+    "name": "Premium Room",
+    "hero": {
+      "src": "/EGAMI/perimum-a.webp",
+      "alt": "Premium Room contemporary king bedroom view"
+    },
+    "heroScript": "with a view of the green",
+    "eyebrow": "Room · 16 of this style",
+    "title": "King bed",
+    "script": "and a view",
+    "intro": "A king bed and a sofa that opens into a second bed, set by a wide window over the green beyond. Easy for couples, and for a small family too.",
+    "specs": [
+      {
+        "label": "Bed",
+        "value": "King bed",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 18v-7h18v7M3 14.5h18M5 11V7.5h6V11M13 11V7.5h6V11M3 18v2M21 18v2\"></path></svg>"
+      },
+      {
+        "label": "Extra bed",
+        "value": "Sofa-cum-bed",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12V9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3\"></path><path d=\"M3 12.5a1.5 1.5 0 0 1 3 0V15h12v-2.5a1.5 1.5 0 0 1 3 0V18H3z\"></path><path d=\"M5 18v2M19 18v2\"></path></svg>"
+      },
+      {
+        "label": "View",
+        "value": "Nature view",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"1.5\"></rect><path d=\"M3 17l5-5 4 4 3-3 6 5\"></path><circle cx=\"16\" cy=\"9\" r=\"1.6\"></circle></svg>"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/EGAMI/perimum-a.webp",
+        "alt": "Premium Room contemporary king bedroom view"
+      },
+      {
+        "src": "/EGAMI/perimum-b.webp",
+        "alt": "Premium Room plush seating and bedroom view"
+      },
+      {
+        "src": "/EGAMI/premium-3-new.webp",
+        "alt": "Premium Room wide interior with sofa-cum-bed"
+      },
+      {
+        "src": "/EGAMI/premium-d.webp",
+        "alt": "Premium Room elegant interior vertical perspective"
+      },
+      {
+        "src": "/EGAMI/premium-e.webp",
+        "alt": "Premium Room lighting and decor details"
+      },
+      {
+        "src": "/EGAMI/all-washroom-a.webp",
+        "alt": "Premium Room en-suite washroom with modern fittings"
+      },
+      {
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Premium Room en-suite washroom with glass shower enclosure"
+      },
+      {
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Premium Room spacious washroom and vanity counter"
+      }
+    ],
+    "amenityTitle": "In your room",
+    "amenities": [
+      {
+        "label": "High-speed Wi-Fi",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M8 27a34 34 0 0 1 48 0\"></path><path d=\"M15 34.5a24 24 0 0 1 34 0\"></path><path d=\"M22.5 42a13.5 13.5 0 0 1 19 0\"></path><circle cx=\"32\" cy=\"49\" r=\"2.4\" fill=\"currentColor\"></circle></svg>"
+      },
+      {
+        "label": "Daily housekeeping",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"12\" y=\"40\" width=\"40\" height=\"12\" rx=\"2\"></rect><rect x=\"16\" y=\"28\" width=\"32\" height=\"12\" rx=\"2\"></rect><rect x=\"20\" y=\"16\" width=\"24\" height=\"12\" rx=\"2\"></rect><path d=\"M12 46h40M16 34h32M20 22h24\"></path><path d=\"M52 8v8M48 12h8\"></path></svg>"
+      },
+      {
+        "label": "In-room dining",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 44a22 22 0 0 1 44 0\"></path><path d=\"M6 44h52\"></path><path d=\"M10 50h44\"></path><path d=\"M32 22v-3\"></path><circle cx=\"32\" cy=\"16.5\" r=\"2.5\"></circle><path d=\"M19 36a14 14 0 0 1 8-8\"></path></svg>"
+      },
+      {
+        "label": "Air conditioning",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M32 6v52M9.5 19l45 26M9.5 45l45-26\"></path><path d=\"M26 10l6 5 6-5M26 54l6-5 6 5M10 27l7.5-2.5L16 17M48 47l-1.5-7.5L54 37M10 37l7.5 2.5L16 47M48 17l-1.5 7.5L54 27\"></path></svg>"
+      },
+      {
+        "label": "Tea & coffee maker",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M12 28h34v10a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z\"></path><path d=\"M46 32h4a6 6 0 0 1 0 12h-5\"></path><path d=\"M8 56h42\"></path><path d=\"M22 20c0-4 4-4 4-8M30 20c0-4 4-4 4-8\"></path></svg>"
+      },
+      {
+        "label": "24x7 Hot Water",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 20v8M10 24h18a8 8 0 0 1 8 8v5\"></path><path d=\"M26 37h20l-3 6H29z\"></path><path d=\"M31 48v4M36 48v6M41 48v4M33 57v3M38 57v3\"></path><path d=\"M45 16c-1.5-2-1.5-4 0-6M51 18c-1.5-2-1.5-4 0-6\"></path></svg>"
+      },
+      {
+        "label": "Toiletries",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M15 17h8v4h-8z\"></path><path d=\"M13 25l2-4h8l2 4\"></path><path d=\"M13 25v22a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V25\"></path><path d=\"M11 49h16\"></path><path d=\"M16 34h6\"></path><path d=\"M39 15h6v12h-6z\"></path><path d=\"M45 18h4M45 21h4M45 24h4\"></path><path d=\"M42 27v7l-2 12v3a2 2 0 0 0 4 0v-3l-2-12v-7\"></path><path d=\"M32 20v-4M30 18h4\"></path><circle cx=\"51\" cy=\"40\" r=\"2.5\"></circle><circle cx=\"31\" cy=\"42\" r=\"1.5\"></circle></svg>"
+      }
+    ],
+    "bookingTitle": "Book this room",
+    "policies": [
+      {
+        "label": "Check-in",
+        "value": "from 2:00 PM"
+      },
+      {
+        "label": "Check-out",
+        "value": "by 11:00 AM"
+      }
+    ],
+    "bookingHelp": "Early arrival or a late departure can be arranged when the room is free; just ask when you book.",
+    "phone": "tel:+919171172205",
+    "phoneLabel": "Call +91 91711 72205",
+    "otherEyebrow": "Other rooms",
+    "otherTitle": "You may",
+    "otherScript": "also like",
+    "otherRooms": [
+      {
+        "href": "/accommodation/executive-suite",
+        "name": "Executive Suite",
+        "summary": "Master bedroom · Panoramic view",
+        "image": {
+          "src": "/EGAMI/suite-a.webp",
+          "alt": "Executive Suite bedroom with a panoramic window"
+        }
+      },
+      {
+        "href": "/accommodation/executive-family-room",
+        "name": "Executive Family Room",
+        "summary": "Twin beds · Pool view",
+        "image": {
+          "src": "/EGAMI/exe-family-a.webp",
+          "alt": "Executive Family Room with two beds"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-interconnected-room",
+        "name": "Deluxe Interconnected",
+        "summary": "Two connected rooms · Pool & garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
+          "alt": "Deluxe Interconnected Room with two connected bedrooms"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-room",
+        "name": "Deluxe Room",
+        "summary": "Twin or double · Garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-a.webp",
+          "alt": "Deluxe Room with double bed and writing desk"
+        }
+      }
+    ]
+  },
+  "room-3": {
+    "name": "Executive Family Room",
+    "hero": {
+      "src": "/EGAMI/exe-family-a.webp",
+      "alt": "Executive Family Room spacious living view"
+    },
+    "heroScript": "room for everyone",
+    "eyebrow": "Family room · 8 of this style",
+    "title": "Made for",
+    "script": "the whole family",
+    "intro": "A larger room for families, with two beds, a seating corner, a work desk and a dark-marble bathroom.",
+    "specs": [
+      {
+        "label": "Beds",
+        "value": "Twin beds",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 18v-7h18v7M3 14.5h18M5 11V7.5h6V11M13 11V7.5h6V11M3 18v2M21 18v2\"></path></svg>"
+      },
+      {
+        "label": "Space",
+        "value": "Seating corner & desk",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12V9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3\"></path><path d=\"M3 12.5a1.5 1.5 0 0 1 3 0V15h12v-2.5a1.5 1.5 0 0 1 3 0V18H3z\"></path><path d=\"M5 18v2M19 18v2\"></path></svg>"
+      },
+      {
+        "label": "View",
+        "value": "Pool view",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"1.5\"></rect><path d=\"M3 17l5-5 4 4 3-3 6 5\"></path><circle cx=\"16\" cy=\"9\" r=\"1.6\"></circle></svg>"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/EGAMI/exe-family-a.webp",
+        "alt": "Executive Family Room spacious living view"
+      },
+      {
+        "src": "/EGAMI/exe-family-b.webp",
+        "alt": "Executive Family Room twin bed setup and lighting"
+      },
+      {
+        "src": "/EGAMI/exe-family-c.webp",
+        "alt": "Executive Family Room comfortable interior and seating corner"
+      },
+      {
+        "src": "/EGAMI/exe-family-d.webp",
+        "alt": "Executive Family Room ambient lighting and styling"
+      },
+      {
+        "src": "/EGAMI/exe-family-e.webp",
+        "alt": "Executive Family Room wide interior view"
+      },
+      {
+        "src": "/EGAMI/all-washroom-a.webp",
+        "alt": "Executive Family Room en-suite washroom with modern fittings"
+      },
+      {
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Executive Family Room en-suite washroom with glass shower enclosure"
+      },
+      {
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Executive Family Room spacious washroom and vanity counter"
+      }
+    ],
+    "amenityTitle": "In your room",
+    "amenities": [
+      {
+        "label": "High-speed Wi-Fi",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M8 27a34 34 0 0 1 48 0\"></path><path d=\"M15 34.5a24 24 0 0 1 34 0\"></path><path d=\"M22.5 42a13.5 13.5 0 0 1 19 0\"></path><circle cx=\"32\" cy=\"49\" r=\"2.4\" fill=\"currentColor\"></circle></svg>"
+      },
+      {
+        "label": "Daily housekeeping",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"12\" y=\"40\" width=\"40\" height=\"12\" rx=\"2\"></rect><rect x=\"16\" y=\"28\" width=\"32\" height=\"12\" rx=\"2\"></rect><rect x=\"20\" y=\"16\" width=\"24\" height=\"12\" rx=\"2\"></rect><path d=\"M12 46h40M16 34h32M20 22h24\"></path><path d=\"M52 8v8M48 12h8\"></path></svg>"
+      },
+      {
+        "label": "In-room dining",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 44a22 22 0 0 1 44 0\"></path><path d=\"M6 44h52\"></path><path d=\"M10 50h44\"></path><path d=\"M32 22v-3\"></path><circle cx=\"32\" cy=\"16.5\" r=\"2.5\"></circle><path d=\"M19 36a14 14 0 0 1 8-8\"></path></svg>"
+      },
+      {
+        "label": "Air conditioning",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M32 6v52M9.5 19l45 26M9.5 45l45-26\"></path><path d=\"M26 10l6 5 6-5M26 54l6-5 6 5M10 27l7.5-2.5L16 17M48 47l-1.5-7.5L54 37M10 37l7.5 2.5L16 47M48 17l-1.5 7.5L54 27\"></path></svg>"
+      },
+      {
+        "label": "Tea & coffee maker",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M12 28h34v10a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z\"></path><path d=\"M46 32h4a6 6 0 0 1 0 12h-5\"></path><path d=\"M8 56h42\"></path><path d=\"M22 20c0-4 4-4 4-8M30 20c0-4 4-4 4-8\"></path></svg>"
+      },
+      {
+        "label": "24x7 Hot Water",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 20v8M10 24h18a8 8 0 0 1 8 8v5\"></path><path d=\"M26 37h20l-3 6H29z\"></path><path d=\"M31 48v4M36 48v6M41 48v4M33 57v3M38 57v3\"></path><path d=\"M45 16c-1.5-2-1.5-4 0-6M51 18c-1.5-2-1.5-4 0-6\"></path></svg>"
+      },
+      {
+        "label": "Toiletries",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M15 17h8v4h-8z\"></path><path d=\"M13 25l2-4h8l2 4\"></path><path d=\"M13 25v22a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V25\"></path><path d=\"M11 49h16\"></path><path d=\"M16 34h6\"></path><path d=\"M39 15h6v12h-6z\"></path><path d=\"M45 18h4M45 21h4M45 24h4\"></path><path d=\"M42 27v7l-2 12v3a2 2 0 0 0 4 0v-3l-2-12v-7\"></path><path d=\"M32 20v-4M30 18h4\"></path><circle cx=\"51\" cy=\"40\" r=\"2.5\"></circle><circle cx=\"31\" cy=\"42\" r=\"1.5\"></circle></svg>"
+      }
+    ],
+    "bookingTitle": "Book this room",
+    "policies": [
+      {
+        "label": "Check-in",
+        "value": "from 2:00 PM"
+      },
+      {
+        "label": "Check-out",
+        "value": "by 11:00 AM"
+      }
+    ],
+    "bookingHelp": "Early arrival or a late departure can be arranged when the room is free; just ask when you book.",
+    "phone": "tel:+919171172205",
+    "phoneLabel": "Call +91 91711 72205",
+    "otherEyebrow": "Other rooms",
+    "otherTitle": "You may",
+    "otherScript": "also like",
+    "otherRooms": [
+      {
+        "href": "/accommodation/executive-suite",
+        "name": "Executive Suite",
+        "summary": "Master bedroom · Panoramic view",
+        "image": {
+          "src": "/EGAMI/suite-a.webp",
+          "alt": "Executive Suite bedroom with a panoramic window"
+        }
+      },
+      {
+        "href": "/accommodation/premium-room",
+        "name": "Premium Room",
+        "summary": "King bed · Nature view",
+        "image": {
+          "src": "/EGAMI/perimum-a.webp",
+          "alt": "Premium Room with king bed, sofa and window view"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-interconnected-room",
+        "name": "Deluxe Interconnected",
+        "summary": "Two connected rooms · Pool & garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
+          "alt": "Deluxe Interconnected Room with two connected bedrooms"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-room",
+        "name": "Deluxe Room",
+        "summary": "Twin or double · Garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-a.webp",
+          "alt": "Deluxe Room with double bed and writing desk"
+        }
+      }
+    ]
+  },
+  "room-2": {
+    "name": "Deluxe Interconnected Room",
+    "hero": {
+      "src": "/EGAMI/deluxe-interconnected-d.webp",
+      "alt": "Two bedrooms joined by a connecting door"
+    },
+    "heroScript": "together, with space",
+    "eyebrow": "Family room · 12 of this style",
+    "title": "Two rooms",
+    "script": "one door",
+    "intro": "Two bedrooms joined by a connecting door, so a family or a group of friends can have their own space and still be together.",
+    "specs": [
+      {
+        "label": "Layout",
+        "value": "Two connected rooms",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2.5 21h19M4 21V4.5A1.5 1.5 0 0 1 5.5 3h4A1.5 1.5 0 0 1 11 4.5V21M13 21V4.5A1.5 1.5 0 0 1 14.5 3h4A1.5 1.5 0 0 1 20 4.5V21\"></path><circle cx=\"9\" cy=\"12\" r=\".8\" fill=\"currentColor\"></circle><circle cx=\"15\" cy=\"12\" r=\".8\" fill=\"currentColor\"></circle></svg>"
+      },
+      {
+        "label": "Ideal for",
+        "value": "Families & friends",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3\"></circle><path d=\"M3.5 20a5.5 5.5 0 0 1 11 0\"></path><circle cx=\"17\" cy=\"9\" r=\"2.4\"></circle><path d=\"M15.5 14.6A4.5 4.5 0 0 1 21 19\"></path></svg>"
+      },
+      {
+        "label": "View",
+        "value": "Pool & garden view",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"1.5\"></rect><path d=\"M3 17l5-5 4 4 3-3 6 5\"></path><circle cx=\"16\" cy=\"9\" r=\"1.6\"></circle></svg>"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/EGAMI/deluxe-interconnected-d.webp",
+        "alt": "Deluxe Interconnected Room connected suite view"
+      },
+      {
+        "src": "/EGAMI/deluxe-interconnected-c.webp",
+        "alt": "Deluxe Interconnected Room vertical interior perspective"
+      },
+      {
+        "src": "/EGAMI/new-deluxe-interconnected-b.webp",
+        "alt": "Two bedrooms joined by a connecting door"
+      },
+      {
+        "src": "/EGAMI/all-washroom-a.webp",
+        "alt": "Deluxe Interconnected Room en-suite washroom with modern fittings"
+      },
+      {
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Deluxe Interconnected Room en-suite washroom with glass shower enclosure"
+      },
+      {
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Deluxe Interconnected Room spacious washroom and vanity counter"
+      }
+    ],
+    "amenityTitle": "In your room",
+    "amenities": [
+      {
+        "label": "High-speed Wi-Fi",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M8 27a34 34 0 0 1 48 0\"></path><path d=\"M15 34.5a24 24 0 0 1 34 0\"></path><path d=\"M22.5 42a13.5 13.5 0 0 1 19 0\"></path><circle cx=\"32\" cy=\"49\" r=\"2.4\" fill=\"currentColor\"></circle></svg>"
+      },
+      {
+        "label": "Daily housekeeping",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"12\" y=\"40\" width=\"40\" height=\"12\" rx=\"2\"></rect><rect x=\"16\" y=\"28\" width=\"32\" height=\"12\" rx=\"2\"></rect><rect x=\"20\" y=\"16\" width=\"24\" height=\"12\" rx=\"2\"></rect><path d=\"M12 46h40M16 34h32M20 22h24\"></path><path d=\"M52 8v8M48 12h8\"></path></svg>"
+      },
+      {
+        "label": "In-room dining",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 44a22 22 0 0 1 44 0\"></path><path d=\"M6 44h52\"></path><path d=\"M10 50h44\"></path><path d=\"M32 22v-3\"></path><circle cx=\"32\" cy=\"16.5\" r=\"2.5\"></circle><path d=\"M19 36a14 14 0 0 1 8-8\"></path></svg>"
+      },
+      {
+        "label": "Air conditioning",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M32 6v52M9.5 19l45 26M9.5 45l45-26\"></path><path d=\"M26 10l6 5 6-5M26 54l6-5 6 5M10 27l7.5-2.5L16 17M48 47l-1.5-7.5L54 37M10 37l7.5 2.5L16 47M48 17l-1.5 7.5L54 27\"></path></svg>"
+      },
+      {
+        "label": "Tea & coffee maker",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M12 28h34v10a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z\"></path><path d=\"M46 32h4a6 6 0 0 1 0 12h-5\"></path><path d=\"M8 56h42\"></path><path d=\"M22 20c0-4 4-4 4-8M30 20c0-4 4-4 4-8\"></path></svg>"
+      },
+      {
+        "label": "24x7 Hot Water",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 20v8M10 24h18a8 8 0 0 1 8 8v5\"></path><path d=\"M26 37h20l-3 6H29z\"></path><path d=\"M31 48v4M36 48v6M41 48v4M33 57v3M38 57v3\"></path><path d=\"M45 16c-1.5-2-1.5-4 0-6M51 18c-1.5-2-1.5-4 0-6\"></path></svg>"
+      },
+      {
+        "label": "Toiletries",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M15 17h8v4h-8z\"></path><path d=\"M13 25l2-4h8l2 4\"></path><path d=\"M13 25v22a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V25\"></path><path d=\"M11 49h16\"></path><path d=\"M16 34h6\"></path><path d=\"M39 15h6v12h-6z\"></path><path d=\"M45 18h4M45 21h4M45 24h4\"></path><path d=\"M42 27v7l-2 12v3a2 2 0 0 0 4 0v-3l-2-12v-7\"></path><path d=\"M32 20v-4M30 18h4\"></path><circle cx=\"51\" cy=\"40\" r=\"2.5\"></circle><circle cx=\"31\" cy=\"42\" r=\"1.5\"></circle></svg>"
+      }
+    ],
+    "bookingTitle": "Book this room",
+    "policies": [
+      {
+        "label": "Check-in",
+        "value": "from 2:00 PM"
+      },
+      {
+        "label": "Check-out",
+        "value": "by 11:00 AM"
+      }
+    ],
+    "bookingHelp": "Early arrival or a late departure can be arranged when the room is free; just ask when you book.",
+    "phone": "tel:+919171172205",
+    "phoneLabel": "Call +91 91711 72205",
+    "otherEyebrow": "Other rooms",
+    "otherTitle": "You may",
+    "otherScript": "also like",
+    "otherRooms": [
+      {
+        "href": "/accommodation/executive-suite",
+        "name": "Executive Suite",
+        "summary": "Master bedroom · Panoramic view",
+        "image": {
+          "src": "/EGAMI/suite-a.webp",
+          "alt": "Executive Suite bedroom with a panoramic window"
+        }
+      },
+      {
+        "href": "/accommodation/premium-room",
+        "name": "Premium Room",
+        "summary": "King bed · Nature view",
+        "image": {
+          "src": "/EGAMI/perimum-a.webp",
+          "alt": "Premium Room with king bed, sofa and window view"
+        }
+      },
+      {
+        "href": "/accommodation/executive-family-room",
+        "name": "Executive Family Room",
+        "summary": "Twin beds · Pool view",
+        "image": {
+          "src": "/EGAMI/exe-family-a.webp",
+          "alt": "Executive Family Room with two beds"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-room",
+        "name": "Deluxe Room",
+        "summary": "Twin or double · Garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-a.webp",
+          "alt": "Deluxe Room with double bed and writing desk"
+        }
+      }
+    ]
+  },
+  "room-1": {
+    "name": "Deluxe Room",
+    "hero": {
+      "src": "/EGAMI/deluxe-a.webp",
+      "alt": "Deluxe Room with double bed, writing desk and wall-mounted TV"
+    },
+    "heroScript": "warm, calm and easy",
+    "eyebrow": "Room · 25 of this style",
+    "title": "Warm wood",
+    "script": "soft light",
+    "intro": "Warm wood, soft lighting and fresh linen, with a writing desk and a garden view. A comfortable base for a family visit or a wedding weekend.",
+    "specs": [
+      {
+        "label": "Beds",
+        "value": "Twin or double",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 18v-7h18v7M3 14.5h18M5 11V7.5h6V11M13 11V7.5h6V11M3 18v2M21 18v2\"></path></svg>"
+      },
+      {
+        "label": "Work",
+        "value": "Writing desk",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18M5 10v10M19 10v10M13 10v6h6\"></path><path d=\"M8 10V6h5v4\"></path></svg>"
+      },
+      {
+        "label": "View",
+        "value": "Garden view",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"1.5\"></rect><path d=\"M3 17l5-5 4 4 3-3 6 5\"></path><circle cx=\"16\" cy=\"9\" r=\"1.6\"></circle></svg>"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/EGAMI/deluxe-a.webp",
+        "alt": "Deluxe Room with double bed, writing desk and wall-mounted TV"
+      },
+      {
+        "src": "/EGAMI/deluxe-b.webp",
+        "alt": "Deluxe Room with armchair and bedside table"
+      },
+      {
+        "src": "/EGAMI/deluxe-c.webp",
+        "alt": "Deluxe Room spacious layout"
+      },
+      {
+        "src": "/EGAMI/deluxe-d.webp",
+        "alt": "Deluxe Room comfortable seating and natural lighting"
+      },
+      {
+        "src": "/EGAMI/deluxe-e.webp",
+        "alt": "Deluxe Room amenities and details"
+      },
+      {
+        "src": "/EGAMI/all-washroom-a.webp",
+        "alt": "Deluxe Room en-suite washroom with modern fittings"
+      },
+      {
+        "src": "/EGAMI/all-washroom-b.webp",
+        "alt": "Deluxe Room en-suite washroom with glass shower enclosure"
+      },
+      {
+        "src": "/EGAMI/all-washroom-c.webp",
+        "alt": "Deluxe Room spacious washroom and vanity counter"
+      }
+    ],
+    "amenityTitle": "In your room",
+    "amenities": [
+      {
+        "label": "High-speed Wi-Fi",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M8 27a34 34 0 0 1 48 0\"></path><path d=\"M15 34.5a24 24 0 0 1 34 0\"></path><path d=\"M22.5 42a13.5 13.5 0 0 1 19 0\"></path><circle cx=\"32\" cy=\"49\" r=\"2.4\" fill=\"currentColor\"></circle></svg>"
+      },
+      {
+        "label": "Daily housekeeping",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"12\" y=\"40\" width=\"40\" height=\"12\" rx=\"2\"></rect><rect x=\"16\" y=\"28\" width=\"32\" height=\"12\" rx=\"2\"></rect><rect x=\"20\" y=\"16\" width=\"24\" height=\"12\" rx=\"2\"></rect><path d=\"M12 46h40M16 34h32M20 22h24\"></path><path d=\"M52 8v8M48 12h8\"></path></svg>"
+      },
+      {
+        "label": "In-room dining",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 44a22 22 0 0 1 44 0\"></path><path d=\"M6 44h52\"></path><path d=\"M10 50h44\"></path><path d=\"M32 22v-3\"></path><circle cx=\"32\" cy=\"16.5\" r=\"2.5\"></circle><path d=\"M19 36a14 14 0 0 1 8-8\"></path></svg>"
+      },
+      {
+        "label": "Air conditioning",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M32 6v52M9.5 19l45 26M9.5 45l45-26\"></path><path d=\"M26 10l6 5 6-5M26 54l6-5 6 5M10 27l7.5-2.5L16 17M48 47l-1.5-7.5L54 37M10 37l7.5 2.5L16 47M48 17l-1.5 7.5L54 27\"></path></svg>"
+      },
+      {
+        "label": "Tea & coffee maker",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M12 28h34v10a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z\"></path><path d=\"M46 32h4a6 6 0 0 1 0 12h-5\"></path><path d=\"M8 56h42\"></path><path d=\"M22 20c0-4 4-4 4-8M30 20c0-4 4-4 4-8\"></path></svg>"
+      },
+      {
+        "label": "24x7 Hot Water",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 20v8M10 24h18a8 8 0 0 1 8 8v5\"></path><path d=\"M26 37h20l-3 6H29z\"></path><path d=\"M31 48v4M36 48v6M41 48v4M33 57v3M38 57v3\"></path><path d=\"M45 16c-1.5-2-1.5-4 0-6M51 18c-1.5-2-1.5-4 0-6\"></path></svg>"
+      },
+      {
+        "label": "Toiletries",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M15 17h8v4h-8z\"></path><path d=\"M13 25l2-4h8l2 4\"></path><path d=\"M13 25v22a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V25\"></path><path d=\"M11 49h16\"></path><path d=\"M16 34h6\"></path><path d=\"M39 15h6v12h-6z\"></path><path d=\"M45 18h4M45 21h4M45 24h4\"></path><path d=\"M42 27v7l-2 12v3a2 2 0 0 0 4 0v-3l-2-12v-7\"></path><path d=\"M32 20v-4M30 18h4\"></path><circle cx=\"51\" cy=\"40\" r=\"2.5\"></circle><circle cx=\"31\" cy=\"42\" r=\"1.5\"></circle></svg>"
+      }
+    ],
+    "bookingTitle": "Book this room",
+    "policies": [
+      {
+        "label": "Check-in",
+        "value": "from 2:00 PM"
+      },
+      {
+        "label": "Check-out",
+        "value": "by 11:00 AM"
+      }
+    ],
+    "bookingHelp": "Early arrival or a late departure can be arranged when the room is free; just ask when you book.",
+    "phone": "tel:+919171172205",
+    "phoneLabel": "Call +91 91711 72205",
+    "otherEyebrow": "Other rooms",
+    "otherTitle": "You may",
+    "otherScript": "also like",
+    "otherRooms": [
+      {
+        "href": "/accommodation/executive-suite",
+        "name": "Executive Suite",
+        "summary": "Master bedroom · Panoramic view",
+        "image": {
+          "src": "/EGAMI/suite-a.webp",
+          "alt": "Executive Suite bedroom with a panoramic window"
+        }
+      },
+      {
+        "href": "/accommodation/premium-room",
+        "name": "Premium Room",
+        "summary": "King bed · Nature view",
+        "image": {
+          "src": "/EGAMI/perimum-a.webp",
+          "alt": "Premium Room with king bed, sofa and window view"
+        }
+      },
+      {
+        "href": "/accommodation/executive-family-room",
+        "name": "Executive Family Room",
+        "summary": "Twin beds · Pool view",
+        "image": {
+          "src": "/EGAMI/exe-family-a.webp",
+          "alt": "Executive Family Room with two beds"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-interconnected-room",
+        "name": "Deluxe Interconnected",
+        "summary": "Two connected rooms · Pool & garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
+          "alt": "Deluxe Interconnected Room with two connected bedrooms"
+        }
+      }
+    ]
+  },
+  "room-5": {
+    "name": "Executive Suite",
+    "hero": {
+      "src": "/EGAMI/suite-a.webp",
+      "alt": "Executive Suite luxurious bedroom view"
+    },
+    "heroScript": "our two finest rooms",
+    "eyebrow": "Suite · 2 of this style",
+    "title": "Room to",
+    "script": "spread out",
+    "intro": "A private living room, a master bedroom dressed in Manratan linen, a white-marble bathroom and wide windows over the resort and the hills.",
+    "specs": [
+      {
+        "label": "Bedroom",
+        "value": "Master bedroom",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 18v-7h18v7M3 14.5h18M5 11V7.5h6V11M13 11V7.5h6V11M3 18v2M21 18v2\"></path></svg>"
+      },
+      {
+        "label": "Living",
+        "value": "Private living room",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12V9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3\"></path><path d=\"M3 12.5a1.5 1.5 0 0 1 3 0V15h12v-2.5a1.5 1.5 0 0 1 3 0V18H3z\"></path><path d=\"M5 18v2M19 18v2\"></path></svg>"
+      },
+      {
+        "label": "View",
+        "value": "Panoramic view",
+        "icon": "<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"1.5\"></rect><path d=\"M3 17l5-5 4 4 3-3 6 5\"></path><circle cx=\"16\" cy=\"9\" r=\"1.6\"></circle></svg>"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/EGAMI/suite-a.webp",
+        "alt": "Executive Suite luxurious bedroom view"
+      },
+      {
+        "src": "/EGAMI/suite-b.webp",
+        "alt": "Executive Suite spacious living and bedroom interior"
+      },
+      {
+        "src": "/EGAMI/suite-c.webp",
+        "alt": "Executive Suite vertical luxury styling detail"
+      },
+      {
+        "src": "/EGAMI/suite-d.webp",
+        "alt": "Executive Suite cozy corner and warm lighting"
+      },
+      {
+        "src": "/EGAMI/suite-e.webp",
+        "alt": "Executive Suite grand suite seating view"
+      },
+      {
+        "src": "/EGAMI/suite-f.webp",
+        "alt": "Executive Suite private living room lounge"
+      },
+      {
+        "src": "/EGAMI/suite-g.webp",
+        "alt": "Executive Suite wardrobe and ambient interior details"
+      },
+      {
+        "src": "/EGAMI/suite-m.webp",
+        "alt": "Executive Suite wide panoramic room layout"
+      },
+      {
+        "src": "/EGAMI/suite-n.webp",
+        "alt": "Executive Suite refined seating and decor"
+      },
+      {
+        "src": "/EGAMI/suite-o.webp",
+        "alt": "Executive Suite tall window and curtain styling"
+      },
+      {
+        "src": "/EGAMI/suite-washroom-a.webp",
+        "alt": "Executive Suite en-suite marble washroom"
+      },
+      {
+        "src": "/EGAMI/suite-washroom-b.webp",
+        "alt": "Executive Suite spacious washroom with premium vanity"
+      }
+    ],
+    "amenityTitle": "In your suite",
+    "amenities": [
+      {
+        "label": "High-speed Wi-Fi",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M8 27a34 34 0 0 1 48 0\"></path><path d=\"M15 34.5a24 24 0 0 1 34 0\"></path><path d=\"M22.5 42a13.5 13.5 0 0 1 19 0\"></path><circle cx=\"32\" cy=\"49\" r=\"2.4\" fill=\"currentColor\"></circle></svg>"
+      },
+      {
+        "label": "Daily housekeeping",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"12\" y=\"40\" width=\"40\" height=\"12\" rx=\"2\"></rect><rect x=\"16\" y=\"28\" width=\"32\" height=\"12\" rx=\"2\"></rect><rect x=\"20\" y=\"16\" width=\"24\" height=\"12\" rx=\"2\"></rect><path d=\"M12 46h40M16 34h32M20 22h24\"></path><path d=\"M52 8v8M48 12h8\"></path></svg>"
+      },
+      {
+        "label": "In-room dining",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 44a22 22 0 0 1 44 0\"></path><path d=\"M6 44h52\"></path><path d=\"M10 50h44\"></path><path d=\"M32 22v-3\"></path><circle cx=\"32\" cy=\"16.5\" r=\"2.5\"></circle><path d=\"M19 36a14 14 0 0 1 8-8\"></path></svg>"
+      },
+      {
+        "label": "Air conditioning",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M32 6v52M9.5 19l45 26M9.5 45l45-26\"></path><path d=\"M26 10l6 5 6-5M26 54l6-5 6 5M10 27l7.5-2.5L16 17M48 47l-1.5-7.5L54 37M10 37l7.5 2.5L16 47M48 17l-1.5 7.5L54 27\"></path></svg>"
+      },
+      {
+        "label": "Tea & coffee maker",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M12 28h34v10a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z\"></path><path d=\"M46 32h4a6 6 0 0 1 0 12h-5\"></path><path d=\"M8 56h42\"></path><path d=\"M22 20c0-4 4-4 4-8M30 20c0-4 4-4 4-8\"></path></svg>"
+      },
+      {
+        "label": "24x7 Hot Water",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M10 20v8M10 24h18a8 8 0 0 1 8 8v5\"></path><path d=\"M26 37h20l-3 6H29z\"></path><path d=\"M31 48v4M36 48v6M41 48v4M33 57v3M38 57v3\"></path><path d=\"M45 16c-1.5-2-1.5-4 0-6M51 18c-1.5-2-1.5-4 0-6\"></path></svg>"
+      },
+      {
+        "label": "Toiletries",
+        "icon": "<svg stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\" viewbox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M15 17h8v4h-8z\"></path><path d=\"M13 25l2-4h8l2 4\"></path><path d=\"M13 25v22a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V25\"></path><path d=\"M11 49h16\"></path><path d=\"M16 34h6\"></path><path d=\"M39 15h6v12h-6z\"></path><path d=\"M45 18h4M45 21h4M45 24h4\"></path><path d=\"M42 27v7l-2 12v3a2 2 0 0 0 4 0v-3l-2-12v-7\"></path><path d=\"M32 20v-4M30 18h4\"></path><circle cx=\"51\" cy=\"40\" r=\"2.5\"></circle><circle cx=\"31\" cy=\"42\" r=\"1.5\"></circle></svg>"
+      }
+    ],
+    "bookingTitle": "Book this suite",
+    "policies": [
+      {
+        "label": "Check-in",
+        "value": "from 2:00 PM"
+      },
+      {
+        "label": "Check-out",
+        "value": "by 11:00 AM"
+      }
+    ],
+    "bookingHelp": "Early arrival or a late departure can be arranged when the room is free; just ask when you book.",
+    "phone": "tel:+919171172205",
+    "phoneLabel": "Call +91 91711 72205",
+    "otherEyebrow": "Other rooms",
+    "otherTitle": "You may",
+    "otherScript": "also like",
+    "otherRooms": [
+      {
+        "href": "/accommodation/premium-room",
+        "name": "Premium Room",
+        "summary": "King bed · Nature view",
+        "image": {
+          "src": "/EGAMI/perimum-a.webp",
+          "alt": "Premium Room with king bed, sofa and window view"
+        }
+      },
+      {
+        "href": "/accommodation/executive-family-room",
+        "name": "Executive Family Room",
+        "summary": "Twin beds · Pool view",
+        "image": {
+          "src": "/EGAMI/exe-family-a.webp",
+          "alt": "Executive Family Room with two beds"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-interconnected-room",
+        "name": "Deluxe Interconnected",
+        "summary": "Two connected rooms · Pool & garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-interconnected-d.webp",
+          "alt": "Deluxe Interconnected Room with two connected bedrooms"
+        }
+      },
+      {
+        "href": "/accommodation/deluxe-room",
+        "name": "Deluxe Room",
+        "summary": "Twin or double · Garden view",
+        "image": {
+          "src": "/EGAMI/deluxe-a.webp",
+          "alt": "Deluxe Room with double bed and writing desk"
+        }
+      }
+    ]
+  }
+}
