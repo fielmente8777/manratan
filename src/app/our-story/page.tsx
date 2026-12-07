@@ -177,6 +177,7 @@ export default function OurStoryPage() {
               tag: "PURE VEGETARIAN · 80–100 GUESTS",
               t: "SWADIKA",
               d: "Indian and global multi-cuisine dining under a signature chandelier.",
+              href: "/gallery/swadika",
             },
             {
               img: {
@@ -186,6 +187,7 @@ export default function OurStoryPage() {
               tag: "OPEN-AIR POOL",
               t: "BLUE DIAMOND POOL",
               d: "Slow afternoons, floating breakfasts and candlelit dinners by the water.",
+              href: "/gallery/swimming-pool",
             },
             {
               img: {
@@ -195,15 +197,18 @@ export default function OurStoryPage() {
               tag: "UP TO 20 GUESTS",
               t: "SKY LAWN",
               d: "An intimate open-air terrace for sundowners and private celebrations.",
+              href: "/gallery/sky-lawn",
             },
           ].map((c) => (
-            <article key={c.t} className="group cursor-pointer">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-t-full bg-ink/10">
-                <Image src={c.img.src} alt={c.img.alt} fill quality={85} sizes="(max-width: 768px) 100vw, 33vw" className="story-zoom object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
-              </div>
-              <p className="mt-6 text-[0.56rem] sm:text-[0.59rem] tracking-[0.22em] text-brass uppercase font-medium">{c.tag}</p>
-              <h3 className="t-display mt-2 text-[1.45rem] sm:text-[1.6rem] tracking-[0.03em] text-ink">{c.t}</h3>
-              <p className="t-body mt-2.5 max-w-[44ch] text-[0.74rem] sm:text-[0.78rem] leading-[1.6] text-taupe">{c.d}</p>
+            <article key={c.t}>
+              <Link href={c.href} className="group block cursor-pointer">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-t-full bg-ink/10">
+                  <Image src={c.img.src} alt={c.img.alt} fill quality={85} sizes="(max-width: 768px) 100vw, 33vw" className="story-zoom object-cover transition-transform duration-[2000ms] ease-in-out transform-gpu will-change-transform group-hover:scale-105" />
+                </div>
+                <p className="mt-6 text-[0.56rem] sm:text-[0.59rem] tracking-[0.22em] text-brass uppercase font-medium">{c.tag}</p>
+                <h3 className="t-display mt-2 text-[1.45rem] sm:text-[1.6rem] tracking-[0.03em] text-ink">{c.t}</h3>
+                <p className="t-body mt-2.5 max-w-[44ch] text-[0.74rem] sm:text-[0.78rem] leading-[1.6] text-taupe">{c.d}</p>
+              </Link>
             </article>
           ))}
         </div>
