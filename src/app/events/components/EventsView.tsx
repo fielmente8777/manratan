@@ -56,22 +56,18 @@ const gems = [
   },
 ];
 
-const reels: Array<{
-  tag: string;
-  title: string;
-  img?: string;
-  video: string;
-}> = [
+const reels = [
   {
     tag: "Celebrations",
     title: "Celebrations at Manratan Resort",
+    img: "/EGAMI/new-reel-one-poster.webp",
     video: "/EGAMI/new-reel-one.mp4",
   },
   {
     tag: "Weddings",
     title: "Wedding celebrations at Manratan Resort",
-    img: "/moor-final/reel-2-poster.webp",
-    video: "/moor-final/reel-2.mp4",
+    img: "/EGAMI/2-new-reel-poster.webp",
+    video: "/EGAMI/2-new-reel (1).mp4",
   },
   {
     tag: "Sangeet",
