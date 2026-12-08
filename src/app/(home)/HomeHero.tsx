@@ -113,6 +113,7 @@ export default function HomeHero() {
           <Image
             src="/images/nav.png"
             alt="Manratan Resort"
+            aria-hidden="true"
             width={479}
             height={203}
             preload
@@ -120,7 +121,7 @@ export default function HomeHero() {
             unoptimized
             className="mx-auto h-auto w-[min(56vw,240px)] drop-shadow-[0_4px_30px_rgba(0,0,0,0.35)] sm:w-[min(66vw,340px)]"
           />
-          <span className="sr-only">, Narsinghgarh. {site.tagline}</span>
+          <span className="sr-only">Manratan Resort, Narsinghgarh. {site.tagline}</span>
         </h1>
         <p
           className="hero-rise delay-1 t-script mt-3 text-[clamp(1.5rem,3.2vw,2.8rem)] leading-tight text-stone drop-shadow-[0_2px_18px_rgba(0,0,0,0.45)] sm:mt-3 sm:text-[clamp(1.75rem,3.2vw,2.8rem)]"
