@@ -49,9 +49,10 @@ export const metadata: Metadata = {
   openGraph: pageOpenGraph("/"),
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
-  // Search Console "HTML tag" verification. Set the token (the content="..." value
-  // Google gives you, not the whole tag) in Vercel as GOOGLE_SITE_VERIFICATION.
-  ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } } : {}),
+  // Search Console "HTML tag" verification for https://manratanresort.com/
+  // (property added 8 Dec 2026 under internfielmente@gmail.com). Keep it in place
+  // after verifying, or the property loses verification.
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION || "M7bKDfL31UaUP4-k9_R1-Q5KlLedAmORVHfoZaHcTC8" },
 };
 
 export const viewport: Viewport = { themeColor: "#221811" };
