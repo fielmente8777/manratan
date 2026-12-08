@@ -8,6 +8,7 @@ import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import Chrome from "@/components/site/Chrome";
 import ScrollReveal from "@/components/site/ScrollReveal";
+import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import { site } from "@/data/site";
 import { pageOpenGraph } from "@/data/seo";
 
@@ -48,6 +49,9 @@ export const metadata: Metadata = {
   openGraph: pageOpenGraph("/"),
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
+  // Search Console "HTML tag" verification. Set the token (the content="..." value
+  // Google gives you, not the whole tag) in Vercel as GOOGLE_SITE_VERIFICATION.
+  ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } } : {}),
 };
 
 export const viewport: Viewport = { themeColor: "#221811" };
@@ -63,6 +67,8 @@ const hotelSchema = {
   description:
     "Resort in Narsinghgarh, Madhya Pradesh, the Mini Kashmir of Malwa, with 65 rooms and suites, a pure vegetarian restaurant, an outdoor swimming pool, a Pooja Room, a Parlour Room, banquet halls and wedding lawns.",
   telephone: site.contact.phone[0],
+  // Map pin for NH-46, Biaora Road. Confirm against the Google Business Profile pin.
+  geo: { "@type": "GeoCoordinates", latitude: 23.7304372, longitude: 77.0834227 },
   hasMap: site.contact.mapUrl,
   logo: `${site.url}/images/nav.png`,
   containedInPlace: { "@type": "City", name: "Narsinghgarh" },
@@ -127,6 +133,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </Chrome>
           <PopUpForm />
         </WebProvider>
+        <GoogleAnalytics />
       </body>
     </html>
   );

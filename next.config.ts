@@ -158,6 +158,13 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
+        // The *.vercel.app copies (e.g. manratan-olive.vercel.app and branch previews)
+        // serve the same pages as manratanresort.com. Keep them out of Google.
+        source: "/:path*",
+        has: [{ type: "host", value: "(?<vercelHost>.*)\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
         source: "/media/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
