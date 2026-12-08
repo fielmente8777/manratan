@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/data/seo";
 import Image from "next/image";
 import Link from "next/link";
 import PageHero from "@/components/site/PageHero";
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description:
     "Stories from Manratan Resort: discovering Narsinghgarh, destination weddings, slow weekends from Bhopal and Indore, and the flavours of Malwa.",
   alternates: { canonical: "/journal" },
+  openGraph: pageOpenGraph("/journal"),
 };
 
 export default function BlogsPage() {

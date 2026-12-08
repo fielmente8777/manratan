@@ -8,7 +8,6 @@ export const metadata: Metadata = {
   title: "Thank you",
   description: "Your enquiry has reached Manratan Resort.",
   robots: { index: false, follow: false },
-  alternates: { canonical: "/thank-you" },
 };
 
 const bg = photo("facade-night-full", "Manratan Resort lit up at night");

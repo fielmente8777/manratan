@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import LandingBanner from "./components/LandingBanner";
 import LandingFooter from "./components/LandingFooter";
 import { homePageData } from "../(home)/components/pagedata";
@@ -11,6 +12,12 @@ import WeddingSection from "./components/Weddind";
 import GallerySection from "./components/Gallery";
 import Testimonials from "./components/Testimonials";
 import Faq from "./components/Faq";
+
+// Paid-ads landing page: it repeats the homepage, so keep it out of Google's index.
+// Ads still serve it normally.
+export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+};
 
 export default function Home() {
   return (

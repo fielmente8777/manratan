@@ -479,7 +479,7 @@ export default function GalleryGrid({ initialSlug }: GalleryGridProps = {}) {
                     >
                       <img
                         src={it.src}
-                        alt=""
+                        alt="" loading="lazy" decoding="async"
                         className="w-full h-full object-cover"
                       />
                     </button>

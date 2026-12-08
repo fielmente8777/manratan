@@ -9,6 +9,7 @@ import Footer from "@/components/site/Footer";
 import Chrome from "@/components/site/Chrome";
 import ScrollReveal from "@/components/site/ScrollReveal";
 import { site } from "@/data/site";
+import { pageOpenGraph } from "@/data/seo";
 
 // Display faces subset to Latin and served as WOFF2 (was ~450 KB of TTF/OTF).
 const ivyOra = localFont({
@@ -44,12 +45,7 @@ export const metadata: Metadata = {
   title: { default: "Manratan Resort, Narsinghgarh", template: "%s | Manratan Resort" },
   description:
     "Manratan Resort, where every heart finds its gem. 65 rooms and suites in Narsinghgarh, the Mini Kashmir of Malwa: Swadika pure vegetarian restaurant, the Blue Diamond pool, banquet halls and wedding lawns.",
-  openGraph: {
-    type: "website",
-    siteName: "Manratan Resort",
-    locale: "en_IN",
-    images: [{ url: "/media/facade-dusk.webp", width: 1448, height: 1086, alt: "Manratan Resort at dusk" }],
-  },
+  openGraph: pageOpenGraph("/"),
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
 };
@@ -58,7 +54,8 @@ export const viewport: Viewport = { themeColor: "#221811" };
 
 const hotelSchema = {
   "@context": "https://schema.org",
-  "@type": ["Hotel", "LodgingBusiness"],
+  "@type": "Hotel",
+  "@id": `${site.url}/#hotel`,
   name: "Manratan Resort",
   slogan: site.tagline,
   url: site.url,
@@ -66,6 +63,9 @@ const hotelSchema = {
   description:
     "Resort in Narsinghgarh, Madhya Pradesh, the Mini Kashmir of Malwa, with 65 rooms and suites, a pure vegetarian restaurant, an outdoor swimming pool, a Pooja Room, a Parlour Room, banquet halls and wedding lawns.",
   telephone: site.contact.phone[0],
+  hasMap: site.contact.mapUrl,
+  logo: `${site.url}/images/nav.png`,
+  containedInPlace: { "@type": "City", name: "Narsinghgarh" },
   email: site.contact.email,
   address: {
     "@type": "PostalAddress",
@@ -87,17 +87,32 @@ const hotelSchema = {
     { "@type": "LocationFeatureSpecification", name: "Parking", value: true },
     { "@type": "LocationFeatureSpecification", name: "Banquet hall", value: true },
   ],
-  servesCuisine: ["Vegetarian", "Indian", "Multi-cuisine"],
+  // servesCuisine isn't a Hotel property, so the restaurant is described as a place inside the hotel.
+  containsPlace: {
+    "@type": "Restaurant",
+    name: "Swadika",
+    servesCuisine: ["Vegetarian", "Indian", "Multi-cuisine"],
+  },
+};
+
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${site.url}/#website`,
+  name: "Manratan Resort",
+  url: site.url,
+  inLanguage: "en-IN",
+  publisher: { "@id": `${site.url}/#hotel` },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="en-IN"
       className={`${montserrat.variable} ${dmSans.variable} ${ivyOra.variable} ${goldenHopes.variable} h-full antialiased`}
     >
       <body className="site-body min-h-full flex flex-col">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hotelSchema) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([hotelSchema, websiteSchema]) }} />
         <WebProvider>
           <a href="#content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-stone focus:px-4 focus:py-2 focus:text-ink">
             Skip to content

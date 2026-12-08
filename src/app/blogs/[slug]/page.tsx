@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container, LineLink } from "@/components/site/ui";
 import { site } from "@/data/site";
+import { isoDate, pageOpenGraph } from "@/data/seo";
 import { blogsData } from "../components/blogsData";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -19,9 +20,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: { absolute: post.meta.title },
     description: post.meta.description,
-    keywords: post.meta.keyWords,
     alternates: { canonical: `/journal/${post.slug}` },
-    openGraph: { type: "article", title: post.meta.title, description: post.meta.description, images: [{ url: post.coverImage, alt: post.alt }] },
+    openGraph: pageOpenGraph(`/journal/${post.slug}`, {
+      type: "article",
+      title: post.meta.title,
+      description: post.meta.description,
+      images: [{ url: post.coverImage, alt: post.alt }],
+      publishedTime: isoDate(post.date),
+    }),
   };
 }
 
@@ -36,14 +42,33 @@ export default async function BlogPostPage({ params }: Props) {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
-    image: `${site.url}${post.coverImage}`,
-    publisher: { "@type": "Organization", name: "Manratan Resort" },
+    image: [`${site.url}${post.coverImage}`],
+    datePublished: isoDate(post.date),
+    dateModified: isoDate(post.date),
+    inLanguage: "en-IN",
+    author: { "@type": "Organization", name: "Manratan Resort", url: site.url },
+    publisher: {
+      "@type": "Organization",
+      name: "Manratan Resort",
+      url: site.url,
+      logo: { "@type": "ImageObject", url: `${site.url}/images/nav.png` },
+    },
     mainEntityOfPage: `${site.url}/journal/${post.slug}`,
+    url: `${site.url}/journal/${post.slug}`,
+  };
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site.url },
+      { "@type": "ListItem", position: 2, name: "Journal", item: `${site.url}/journal` },
+      { "@type": "ListItem", position: 3, name: post.title, item: `${site.url}/journal/${post.slug}` },
+    ],
   };
 
   return (
     <main className="max_screen_width mx-auto bg-stone">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, breadcrumb]) }} />
       <section className="relative isolate flex min-h-[78svh] items-end overflow-hidden bg-ink text-stone">
         <Image src={post.coverImage} alt={post.alt} fill preload sizes="100vw" quality={85} className="-z-10 object-cover hero-fade hero-kenburns will-change-transform" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/40 via-black/10 to-black/70" />
@@ -61,6 +86,15 @@ export default async function BlogPostPage({ params }: Props) {
             className="mt-10 space-y-5 text-[1.02rem] leading-[1.9] text-taupe [&_h2]:font-display [&_h2]:font-normal [&_h2]:pt-8 [&_h2]:text-[1.6rem] [&_h2]:leading-tight [&_h2]:text-ink [&_h2]:uppercase [&_li]:ml-5 [&_li]:list-disc [&_strong]:text-ink"
             dangerouslySetInnerHTML={{ __html: post.data }}
           />
+          <nav aria-label="Plan your stay" className="mt-14 border-t border-ink/15 pt-8">
+            <p className="t-label text-taupe">Plan your stay</p>
+            <div className="mt-4 flex flex-wrap gap-x-8 gap-y-3">
+              <LineLink href="/rooms-&-suites">Rooms &amp; suites</LineLink>
+              <LineLink href="/weddings-&-events">Weddings &amp; events</LineLink>
+              <LineLink href="/gallery">Gallery</LineLink>
+              <LineLink href="/contact-us">Contact &amp; directions</LineLink>
+            </div>
+          </nav>
         </Container>
       </article>
 

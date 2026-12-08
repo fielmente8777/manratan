@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/data/seo";
 import HomeHero from "./(home)/HomeHero";
 import RoomsRail from "./(home)/RoomsRail";
 import PlacesToDiscover from "./(home)/PlacesToDiscover";
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   description:
     "A resort in Narsinghgarh, the Mini Kashmir of Malwa: 65 rooms and suites, pure vegetarian dining at Swadika, the Blue Diamond pool, a Pooja Room and Parlour Room, and banquet halls and lawns for up to 4,000 guests.",
   alternates: { canonical: "/" },
+  openGraph: pageOpenGraph("/"),
 };
 
 export default function Home() {
