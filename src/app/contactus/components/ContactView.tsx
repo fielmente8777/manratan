@@ -130,7 +130,7 @@ export default function ContactView() {
           <div className="flex justify-center overflow-hidden" aria-hidden="true">
             <Image
               src="/contact/59c1f39cea474b4a6be5caa4ed8a7b43.png"
-              alt=""
+              alt="Decorative Manratan ornament"
               width={720}
               height={175}
               priority

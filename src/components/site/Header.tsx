@@ -198,7 +198,7 @@ function MenuOverlay({ open, onClose, onBook }: { open: boolean; onClose: () => 
             <Image
               key={l.href}
               src={l.image.src}
-              alt=""
+              alt={l.image.alt}
               fill
               sizes="45vw"
               className={`object-cover transition-opacity duration-1000 ${active === i ? "opacity-100" : "opacity-0"}`}

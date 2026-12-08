@@ -298,7 +298,7 @@ export default function PhotoLightbox({
               >
                 <Image
                   src={item.src}
-                  alt=""
+                  alt={`${item.title} thumbnail`}
                   fill
                   unoptimized
                   sizes="96px"

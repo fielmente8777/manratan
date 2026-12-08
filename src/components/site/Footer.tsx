@@ -10,11 +10,11 @@ import { Container } from "@/components/sectionComponants";
 const explore = [
   { label: "Our Story", href: "/our-story" },
   { label: "Rooms & Suites", href: "/rooms-&-suites" },
-  { label: "Weddings & Events", href: "/weddings-&-events" },
-  { label: "Swadika", href: "/#swadika" },
-  { label: "Gallery", href: "/gallery" },
-  { label: "Journal", href: "/journal" },
-  { label: "Contact Us", href: "/contact-us" },
+  { label: "Wedding Venue", href: "/weddings-&-events" },
+  { label: "Swadika", href: "/gallery/swadika" },
+  { label: "Photo Gallery", href: "/gallery" },
+  { label: "Travel Journal", href: "/journal" },
+  { label: "Contact & Directions", href: "/contact-us" },
 ];
 const gettingHere = [
   { from: "Bhopal Airport", detail: "approx. 70 km · 1.5 hrs" },
@@ -25,7 +25,7 @@ const gettingHere = [
 function FooterGroup({ title, id, expanded, onToggle, children, className = "" }: { title: string; id: string; expanded: boolean; onToggle: () => void; children: ReactNode; className?: string }) {
   return (
     <div className={`border-b border-stone/15 pb-5 md:border-0 md:pb-0 ${className}`}>
-      <h3 className="t-label mb-6 hidden !text-base text-brass md:block">{title}</h3>
+      <p className="t-label mb-6 hidden !text-base text-brass md:block">{title}</p>
       <button type="button" aria-expanded={expanded} aria-controls={`footer-${id}`} onClick={onToggle} className="t-label flex w-full items-center justify-between !text-base text-brass md:hidden">
         {title}
         <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className={`h-4 w-4 transition-transform duration-300 ${expanded ? "rotate-180" : ""}`}><path d="m3 6 5 5 5-5" stroke="currentColor" strokeWidth="1.2" /></svg>
@@ -43,7 +43,7 @@ export default function Footer() {
     <footer className="max_screen_width bg-ink text-base text-stone">
       <Container className="pb-10 pt-12 md:pt-20">
         <div className="flex flex-col items-center gap-8 text-center md:flex-row md:justify-between md:text-left">
-          <Link href="/" aria-label="Manratan Resort home"><Image src="/images/footer.png" alt="Manratan Resort" width={220} height={68} className="h-auto w-[180px] sm:w-[190px]" /></Link>
+          <Link href="/" aria-label="Manratan Resort home"><Image src="/images/footer.png" alt="Manratan Resort, Narsinghgarh" width={220} height={68} className="h-auto w-[180px] sm:w-[190px]" /></Link>
           <p className="t-script text-[clamp(1.9rem,3.2vw,2.9rem)] text-brass">{site.tagline}</p>
         </div>
         <div className="mt-10 h-px bg-stone/15 md:mt-14" aria-hidden="true" />

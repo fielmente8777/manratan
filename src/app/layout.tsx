@@ -118,8 +118,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en-IN"
       className={`${montserrat.variable} ${dmSans.variable} ${ivyOra.variable} ${goldenHopes.variable} h-full antialiased`}
     >
-      <body className="site-body min-h-full flex flex-col">
+      <head>
+        {/* Site-wide structured data, in the head so every checker and crawler finds it. */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([hotelSchema, websiteSchema]) }} />
+      </head>
+      <body className="site-body min-h-full flex flex-col">
         <WebProvider>
           <a href="#content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-stone focus:px-4 focus:py-2 focus:text-ink">
             Skip to content

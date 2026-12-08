@@ -152,7 +152,7 @@ export const rooms: Room[] = [
     ],
     amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Interconnected rooms", "Air conditioning", "Tea & coffee maker", "24x7 Hot Water", "Toiletries"],
     meta: {
-      title: "Interconnected Family Rooms in Narsinghgarh | Manratan Resort",
+      title: "Interconnected Family Rooms | Manratan Resort",
       description: "Two connected rooms with pool and garden views, made for families and groups, at Manratan Resort, Narsinghgarh. Wi-Fi, AC and in-room dining.",
       keywords: ["Manratan Resort", "Interconnected room", "Family room Narsinghgarh"],
     },
@@ -208,7 +208,7 @@ export const rooms: Room[] = [
     amenities: ["High-speed Wi-Fi", "Daily housekeeping", "In-room dining", "Sofa-cum-bed", "Air conditioning", "Tea & coffee maker", "24x7 Hot Water", "Toiletries"],
     meta: {
       title: "Premium Room with King Bed | Manratan Resort, Narsinghgarh",
-      description: "Nature-view Premium Room with a king bed and a sofa-cum-bed, easy for couples or a small family, at Manratan Resort, Narsinghgarh. Wi-Fi, AC and in-room dining.",
+      description: "Nature-view Premium Room with a king bed and a sofa-cum-bed, easy for couples or a small family, at Manratan Resort, Narsinghgarh.",
       keywords: ["Manratan Resort", "Premium Room", "Sofa cum bed room", "Nature view room"],
     },
   },

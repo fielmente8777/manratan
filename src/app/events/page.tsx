@@ -5,7 +5,7 @@ import EventsView from "./components/EventsView";
 export const metadata: Metadata = {
   title: "Weddings & Events Venue in Narsinghgarh",
   description:
-    "Weddings, sangeet, receptions and corporate events at Manratan Resort, Narsinghgarh. Featuring the Blue Sapphire and Golden Sapphire banquet halls, Blue Diamond pool, Sky Lawn and the grand Red Coral Lawn for up to 4,000 guests.",
+    "Weddings, receptions and corporate events at Manratan Resort, Narsinghgarh: two banquet halls, the Sky Lawn and the Red Coral Lawn for 4,000 guests.",
   alternates: { canonical: "/weddings-&-events" },
   openGraph: pageOpenGraph("/weddings-&-events"),
 };

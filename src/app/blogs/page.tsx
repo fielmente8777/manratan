@@ -8,7 +8,7 @@ import { photo } from "@/data/site";
 import { blogsData } from "./components/blogsData";
 
 export const metadata: Metadata = {
-  title: "Journal: Narsinghgarh, Weddings & Malwa Food",
+  title: "Journal: Narsinghgarh & Malwa Stories",
   description:
     "Stories from Manratan Resort: discovering Narsinghgarh, destination weddings, slow weekends from Bhopal and Indore, and the flavours of Malwa.",
   alternates: { canonical: "/journal" },
