@@ -3,7 +3,10 @@
 import { useEffect, useRef, type CSSProperties } from "react";
 
 type Props = {
+  /** Full HD file for laptops and larger screens. */
   src: string;
+  /** Lighter file for phones (screens up to 767 px wide). Falls back to `src`. */
+  srcMobile?: string;
   poster?: string;
   className?: string;
   style?: CSSProperties;
@@ -21,7 +24,7 @@ export const wantsLessData = () =>
  * pauses when it scrolls away. Until then (or if autoplay is blocked, e.g. iPhone Low Power Mode) the poster shows,
  * never a black box. With Data Saver on, only the poster is shown.
  */
-export default function LazyLoop({ src, poster, className, style, rootMargin = "200px 0px" }: Props) {
+export default function LazyLoop({ src, srcMobile, poster, className, style, rootMargin = "200px 0px" }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -32,11 +35,13 @@ export default function LazyLoop({ src, poster, className, style, rootMargin = "
     v.defaultMuted = true;
     v.playsInline = true;
 
+    const file = srcMobile && window.matchMedia("(max-width: 767px)").matches ? srcMobile : src;
+
     const io = new IntersectionObserver(
       (entries) => {
         const onScreen = entries[entries.length - 1]?.isIntersecting;
         if (onScreen) {
-          if (v.getAttribute("src") !== src) v.src = src;
+          if (v.getAttribute("src") !== file) v.src = file;
           void v.play().catch(() => {});
         } else if (!v.paused) {
           v.pause();
@@ -46,7 +51,7 @@ export default function LazyLoop({ src, poster, className, style, rootMargin = "
     );
     io.observe(v);
     return () => io.disconnect();
-  }, [src, rootMargin]);
+  }, [src, srcMobile, rootMargin]);
 
   return (
     <video

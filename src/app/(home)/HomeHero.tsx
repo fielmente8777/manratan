@@ -12,7 +12,7 @@ import styles from "./HomeHero.module.css";
 
 type LoopState = "idle" | "playing" | "paused" | "blocked";
 
-/** Attach the background loop sized for this screen: 540p on phones, 720p on larger screens. */
+/** Attach the background loop for this screen size (see video.heroBg / heroBgMobile). */
 const attachLoop = (v: HTMLVideoElement) => {
   if (v.getAttribute("src")) return;
   v.src = window.matchMedia("(max-width: 767px)").matches ? video.heroBgMobile : video.heroBg;

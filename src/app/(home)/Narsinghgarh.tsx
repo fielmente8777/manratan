@@ -54,7 +54,8 @@ export default function Narsinghgarh() {
           }}
         >
           <LazyLoop
-            src="/media/web/narsinghgarh-bg.mp4"
+            src="/media/web/narsinghgarh-1080.mp4"
+            srcMobile="/media/web/narsinghgarh-720.mp4"
             poster="/media/narsinghgarh-film.jpg"
             className="absolute inset-0 h-full w-full object-cover rounded-[inherit]"
           />
@@ -83,7 +84,7 @@ export default function Narsinghgarh() {
       {filmOpen && (
         <FilmModal
           title="Narsinghgarh — The Mini Kashmir of Malwa"
-          src="/media/web/narsinghgarh.mp4"
+          src="/media/web/narsinghgarh-1080.mp4"
           chapters={false}
           onClose={() => setFilmOpen(false)}
         />

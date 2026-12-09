@@ -9,6 +9,8 @@ type Card = {
   title: string;
   img: { src: string; alt: string };
   video?: string;
+  /** Lighter background loop for phones. */
+  videoMobile?: string;
   /** Still shown until the loop plays (and instead of it with Data Saver on). */
   poster?: string;
   focus?: string;
@@ -21,31 +23,35 @@ const cards: Card[] = [
   {
     title: "Destination Wedding",
     img: { src: "/media/film-banquet-3.webp", alt: "Banquet hall arranged with black and gold tables at Manratan Resort" },
-    video: "/media/web/wedding-bg.mp4",
-    poster: "/media/web/wedding-poster.webp",
-    clip: "/media/web/wedding.mp4",
+    video: "/media/web/wedding-1080.mp4",
+    videoMobile: "/media/web/wedding-720.mp4",
+    poster: "/media/web/wedding-still.webp",
+    clip: "/media/web/wedding-1080.mp4",
   },
   {
     title: "Curated Events",
     img: { src: "/media/film-banquet-2.webp", alt: "Banquet hall set with white chairs and a projector screen at Manratan Resort" },
-    video: "/media/web/curated-event-bg.mp4",
-    poster: "/media/web/curated-event-poster.webp",
-    clip: "/media/web/curated-event.mp4",
+    video: "/media/web/curated-event-1080.mp4",
+    videoMobile: "/media/web/curated-event-720.mp4",
+    poster: "/media/web/curated-event-still.webp",
+    clip: "/media/web/curated-event-1080.mp4",
   },
   {
     title: "Poolside Events",
     img: { src: video.poolDinnerPoster, alt: "A candlelit table by the Blue Diamond pool at night" },
-    video: "/media/web/poolside-bg.mp4",
-    poster: "/media/web/poolside-poster.webp",
-    clip: "/media/web/poolside.mp4",
+    video: "/media/web/poolside-1080.mp4",
+    videoMobile: "/media/web/poolside-720.mp4",
+    poster: "/media/web/poolside-still.webp",
+    clip: "/media/web/poolside-1080.mp4",
   },
   {
     title: "Staycation",
     img: photo("suite-bed", "Executive Suite bed dressed in Manratan linen"),
     focus: "60% 50%",
-    video: "/media/web/staycation-bg.mp4",
-    poster: "/media/web/staycation-poster.webp",
-    clip: "/media/web/staycation.mp4",
+    video: "/media/web/staycation-1080.mp4",
+    videoMobile: "/media/web/staycation-720.mp4",
+    poster: "/media/web/staycation-still.webp",
+    clip: "/media/web/staycation-1080.mp4",
   },
 ];
 
@@ -67,6 +73,7 @@ export default function EventsGrid() {
             {c.video ? (
               <LazyLoop
                 src={c.video}
+                srcMobile={c.videoMobile}
                 poster={c.poster}
                 className="absolute inset-0 h-full w-full object-cover transition-[filter,transform] duration-500 group-hover:scale-[1.02]"
               />
