@@ -4,7 +4,9 @@ import { forwardRef, useEffect, useId, useRef, useState, type ButtonHTMLAttribut
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import { IoIosArrowDown } from "react-icons/io";
+import axios from "axios";
 import { useWebContext, type BookingPrefill } from "@/context-api/WebContext";
+import { contact } from "@/utils/constent";
 import { formatShort, nightsBetween, startOfToday, toLocalISODate } from "@/utils/dates";
 
 export interface BookingFormProps {
@@ -107,6 +109,7 @@ export default function BookingForm({ variant = "hero", gridView = false, classN
   const [guestOpen, setGuestOpen] = useState(false);
   const [error, setError] = useState("");
   const [narrow, setNarrow] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const guestRef = useRef<HTMLDivElement>(null);
   const ids = useId();
@@ -146,8 +149,39 @@ export default function BookingForm({ variant = "hero", gridView = false, classN
 
   const guestLabel = `${adults} ${adults === 1 ? "Adult" : "Adults"}${children ? `, ${children} ${children === 1 ? "Child" : "Children"}` : ""}`;
 
+  // Hero bar: sends the lead straight from here (name, dates, guests), then the thank-you page.
+  const sendLead = async (data: BookingPrefill) => {
+    setIsSubmitting(true);
+    try {
+      const { data: res } = await axios.post("https://nexon.eazotel.com/eazotel/addcontacts", {
+        Domain: contact.formDomain,
+        Name: name.trim(),
+        email: "",
+        Contact: "",
+        check_in: data.checkIn,
+        check_out: data.checkOut,
+        Description: [`Check-in: ${data.checkIn}`, `Check-out: ${data.checkOut}`, `Guests: ${guestLabel}`].join("\n"),
+        created_from: "webform",
+        source_url: window.location.href,
+        hId: contact.formHid,
+      });
+      if (res.Status) {
+        window.location.assign("/thank-you/");
+      } else {
+        alert(res.message || "Something went wrong. Please try again.");
+      }
+    } catch (err) {
+      console.error(err);
+      alert("Something went wrong. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
   const submit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (isSubmitting) return;
+    if (variant !== "room" && !name.trim()) return setError("Enter your name.");
     if (!checkIn) return setError("Choose a check-in date.");
     if (!checkOut) return setError("Choose a check-out date.");
     if (checkOut <= checkIn) return setError("Check-out must be after check-in.");
@@ -156,7 +190,10 @@ export default function BookingForm({ variant = "hero", gridView = false, classN
       onSearch({ checkin: data.checkIn, checkout: data.checkOut, adults, children });
       return;
     }
-    openEnquiry(data);
+    // Backup of the old behaviour (hero opened the popup form too):
+    // openEnquiry(data);
+    if (variant === "room") return openEnquiry(data);
+    sendLead(data);
   };
 
   const picker = {
@@ -301,6 +338,7 @@ export default function BookingForm({ variant = "hero", gridView = false, classN
         {/* Submit */}
         <button
           type="submit"
+          disabled={isSubmitting}
           className="t-label flex min-h-13 items-center justify-center bg-stone px-5 py-4 text-ink transition-colors duration-300 hover:bg-white lg:px-7"
         >
           Check availability

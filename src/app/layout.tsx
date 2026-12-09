@@ -222,6 +222,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <PopUpForm />
         </WebProvider>
         <GoogleAnalytics />
+        <Script id="eazbot-config" strategy="afterInteractive">
+          {`
+      window.eazbotConfig = {
+        ndid: "320cfd62-e2b9-4fbc-848d-94942b9f03b2",
+        hid: "47312176",
+      };
+    `}
+        </Script>
+        <Script
+          id="eazbot-widget"
+          src="https://cb-script.dyq28lyxrazm2.amplifyapp.com/widget/lead-chatbot.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

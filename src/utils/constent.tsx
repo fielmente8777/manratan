@@ -10,7 +10,8 @@ export const contact = {
   email: "reservation@manratanresort.com",
   mapUrl: "https://maps.google.com/?q=Manratan+Resort+Narsinghgarh+MP",
   phone: ["+91 91711 72205", "+91 91711 72206", "+91 91711 72208"],
-  address: "NH-46, Biaora Road, Narsinghgarh, Dist. Rajgarh, Madhya Pradesh - 465669",
+  address:
+    "NH-46, Biaora Road, Narsinghgarh, Dist. Rajgarh, Madhya Pradesh - 465669",
   addressLink: "https://maps.google.com/?q=Manratan+Resort+Narsinghgarh+MP",
   socialMedia: {
     facebook: "https://www.facebook.com",
@@ -18,8 +19,8 @@ export const contact = {
   },
   callCta: `tel:+919171172205`,
   WhatsappCta: `https://wa.me/919171172205?text=${enCodeText}`,
-  // formDomain: "aspa",
-  formDomain: "testmulti", //for testing
+  formDomain: "Manratan Resort",
+  // formDomain: "testmulti", //for testing
   formHid: "",
   // formHid: "",
 };

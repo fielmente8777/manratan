@@ -5,6 +5,7 @@ import Link from "next/link";
 import BookingForm from "@/components/BookingForm";
 import AmenitiesDecor from "@/components/site/AmenitiesDecor";
 import AmenityIcon from "@/components/site/AmenityIcon";
+import { useWebContext } from "@/context-api/WebContext";
 
 const tags = [
   ["suite", "couple"],
@@ -16,6 +17,12 @@ const tags = [
 
 export default function AccommodationContent() {
   const [filter, setFilter] = useState("all");
+  const { setIsOpenPopUpForm } = useWebContext();
+  // "Book this room" / "Check availability" open the enquiry popup (was: scroll to #book).
+  const openBookForm = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    setIsOpenPopUpForm(true);
+  };
   const matches = (room: string[]) => filter === "all" || room.includes(filter);
   const shown = tags.filter(matches).length;
   const roomClass = (index: number) => {
@@ -237,7 +244,7 @@ export default function AccommodationContent() {
                 </div>
               </dl>
               <div className="rm-cta">
-                <a className="btn btn-ink" href="#book">
+                <a className="btn btn-ink" href="#book" onClick={openBookForm}>
                   {"Book this room"}
                 </a>
                 <a className="link" href="/rooms-&-suites/executive-suite">
@@ -339,7 +346,7 @@ export default function AccommodationContent() {
                 </div>
               </dl>
               <div className="rm-cta">
-                <a className="btn btn-ink" href="#book">
+                <a className="btn btn-ink" href="#book" onClick={openBookForm}>
                   {"Book this room"}
                 </a>
                 <a className="link" href="/rooms-&-suites/premium-room">
@@ -439,7 +446,7 @@ export default function AccommodationContent() {
                 </div>
               </dl>
               <div className="rm-cta">
-                <a className="btn btn-ink" href="#book">
+                <a className="btn btn-ink" href="#book" onClick={openBookForm}>
                   {"Book this room"}
                 </a>
                 <a className="link" href="/rooms-&-suites/executive-family-room">
@@ -539,7 +546,7 @@ export default function AccommodationContent() {
                 </div>
               </dl>
               <div className="rm-cta">
-                <a className="btn btn-ink" href="#book">
+                <a className="btn btn-ink" href="#book" onClick={openBookForm}>
                   {"Book this room"}
                 </a>
                 <a className="link" href="/rooms-&-suites/deluxe-interconnected-room">
@@ -639,7 +646,7 @@ export default function AccommodationContent() {
                 </div>
               </dl>
               <div className="rm-cta">
-                <a className="btn btn-ink" href="#book">
+                <a className="btn btn-ink" href="#book" onClick={openBookForm}>
                   {"Book this room"}
                 </a>
                 <a className="link" href="/rooms-&-suites/deluxe-room">
@@ -1035,7 +1042,7 @@ export default function AccommodationContent() {
                 }
               </p>
               <div className="close-actions" style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-                <a className="btn btn-gold" href="#book">
+                <a className="btn btn-gold" href="#book" onClick={openBookForm}>
                   {"Check availability"}
                 </a>
                 <a className="btn btn-ghost" href="tel:+919171172205">
