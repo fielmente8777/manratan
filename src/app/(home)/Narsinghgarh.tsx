@@ -5,6 +5,7 @@ import { useState } from "react";
 import { SectionWithContainer } from "@/components/sectionComponants";
 import { LineLink, Title } from "@/components/site/ui";
 import FilmModal from "@/components/site/FilmModal";
+import LazyLoop from "@/components/site/LazyLoop";
 import styles from "./Narsinghgarh.module.css";
 import { walkthrough } from "@/data/site";
 
@@ -52,14 +53,9 @@ export default function Narsinghgarh() {
             }
           }}
         >
-          <video
-            src="/moor-final/narsinghar (1).mp4"
+          <LazyLoop
+            src="/media/web/narsinghgarh-bg.mp4"
             poster="/media/narsinghgarh-film.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="auto"
             className="absolute inset-0 h-full w-full object-cover rounded-[inherit]"
           />
           <div className={styles.scrim} aria-hidden="true" />
@@ -87,7 +83,7 @@ export default function Narsinghgarh() {
       {filmOpen && (
         <FilmModal
           title="Narsinghgarh — The Mini Kashmir of Malwa"
-          src="/moor-final/narsinghar (1).mp4"
+          src="/media/web/narsinghgarh.mp4"
           chapters={false}
           onClose={() => setFilmOpen(false)}
         />

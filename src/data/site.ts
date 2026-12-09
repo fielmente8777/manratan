@@ -30,7 +30,11 @@ export const video = {
   heroLoop: "/media/hero-loop.mp4",
   /** 720x1280 portrait cut of the same loop for phones. */
   heroLoopMobile: "/media/hero-loop-mobile.mp4",
-  walkthrough: "/moor-final/Sequence 01_1mp4 (1).mp4",
+  /** The full walkthrough film with sound, for "Watch the film" (same picture as the original, reordered to start at once). */
+  walkthrough: "/media/web/manratan-film.mp4",
+  /** The same film as the muted hero background: 1280x720 for laptops, 960x540 for phones. */
+  heroBg: "/media/web/hero-film-bg-720.mp4",
+  heroBgMobile: "/media/web/hero-film-bg-540.mp4",
   poster: "/final-view/first-light1.webp",
   /** The model walk (client footage IMG_5576.MP4): reception, a guest room, Swadika, the pool. 720x1280, graded, muted. */
   walk: "/media/walk.mp4",

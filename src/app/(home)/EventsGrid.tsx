@@ -2,12 +2,15 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import LazyLoop from "@/components/site/LazyLoop";
 import { photo, video } from "@/data/site";
 
 type Card = {
   title: string;
   img: { src: string; alt: string };
   video?: string;
+  /** Still shown until the loop plays (and instead of it with Data Saver on). */
+  poster?: string;
   focus?: string;
   /** Film to play in the popup, and where to start it (seconds). */
   clip: string;
@@ -18,27 +21,31 @@ const cards: Card[] = [
   {
     title: "Destination Wedding",
     img: { src: "/media/film-banquet-3.webp", alt: "Banquet hall arranged with black and gold tables at Manratan Resort" },
-    video: "/EGAMI/new-wedding.mp4",
-    clip: "/EGAMI/new-wedding.mp4",
+    video: "/media/web/wedding-bg.mp4",
+    poster: "/media/web/wedding-poster.webp",
+    clip: "/media/web/wedding.mp4",
   },
   {
     title: "Curated Events",
     img: { src: "/media/film-banquet-2.webp", alt: "Banquet hall set with white chairs and a projector screen at Manratan Resort" },
-    video: "/EGAMI/new-curated-event.mp4",
-    clip: "/EGAMI/new-curated-event.mp4",
+    video: "/media/web/curated-event-bg.mp4",
+    poster: "/media/web/curated-event-poster.webp",
+    clip: "/media/web/curated-event.mp4",
   },
   {
     title: "Poolside Events",
     img: { src: video.poolDinnerPoster, alt: "A candlelit table by the Blue Diamond pool at night" },
-    video: "/moor-final/pool (1).mp4",
-    clip: "/moor-final/pool (1).mp4",
+    video: "/media/web/poolside-bg.mp4",
+    poster: "/media/web/poolside-poster.webp",
+    clip: "/media/web/poolside.mp4",
   },
   {
     title: "Staycation",
     img: photo("suite-bed", "Executive Suite bed dressed in Manratan linen"),
     focus: "60% 50%",
-    video: "/moor-final/stay cation (1).mp4",
-    clip: "/moor-final/stay cation (1).mp4",
+    video: "/media/web/staycation-bg.mp4",
+    poster: "/media/web/staycation-poster.webp",
+    clip: "/media/web/staycation.mp4",
   },
 ];
 
@@ -58,13 +65,9 @@ export default function EventsGrid() {
             className="group relative block aspect-[16/10] w-full overflow-hidden bg-black text-stone sm:aspect-[27/14]"
           >
             {c.video ? (
-              <video
+              <LazyLoop
                 src={c.video}
-                autoPlay
-                loop
-                muted
-                playsInline
-                preload="auto"
+                poster={c.poster}
                 className="absolute inset-0 h-full w-full object-cover transition-[filter,transform] duration-500 group-hover:scale-[1.02]"
               />
             ) : (

@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import LazyLoop from "@/components/site/LazyLoop";
 import { FaWhatsapp } from "react-icons/fa";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { A11y, Autoplay } from "swiper/modules";
@@ -61,25 +62,29 @@ const reels = [
     tag: "Celebrations",
     title: "Celebrations at Manratan Resort",
     img: "/EGAMI/new-reel-one-poster.webp",
-    video: "/EGAMI/new-reel-one.mp4",
+    video: "/media/web/reel-celebrations-bg.mp4",
+    clip: "/media/web/reel-celebrations.mp4",
   },
   {
     tag: "Weddings",
     title: "Wedding celebrations at Manratan Resort",
     img: "/EGAMI/2-new-reel-poster.webp",
-    video: "/EGAMI/2-new-reel (1).mp4",
+    video: "/media/web/reel-weddings-bg.mp4",
+    clip: "/media/web/reel-weddings.mp4",
   },
   {
     tag: "Sangeet",
     title: "Festive garba nights under the open sky",
     img: "/moor-final/3rd-reel-poster.webp",
-    video: "/moor-final/3rd-Reel.mp4",
+    video: "/media/web/reel-sangeet-bg.mp4",
+    clip: "/media/web/reel-sangeet.mp4",
   },
   {
     tag: "Proposals",
     title: "A yes by the water",
     img: "/moor-final/4-reel-poster.webp",
-    video: "/moor-final/4-reel.mp4",
+    video: "/media/web/reel-proposals-bg.mp4",
+    clip: "/media/web/reel-proposals.mp4",
   },
 ];
 
@@ -388,14 +393,9 @@ export default function EventsView() {
                   aria-label={`Watch reel: ${r.title}`}
                 >
                   <span className="relative block aspect-[9/16] rounded-[20px] overflow-hidden bg-[#2C0C0F] after:content-[''] after:absolute after:inset-0 after:bg-[#140608]/[0.18] after:transition-colors after:duration-500 group-hover:after:bg-[#140608]/[0.05]">
-                    <video
+                    <LazyLoop
                       src={r.video}
                       poster={r.img}
-                      autoPlay
-                      loop
-                      muted
-                      playsInline
-                      preload="auto"
                       className="absolute inset-0 h-full w-full object-cover transition-transform duration-[800ms] ease-[cubic-bezier(0.2,0.7,0.2,1)] group-hover:scale-105 pointer-events-none"
                     />
                   </span>
@@ -604,7 +604,7 @@ function ReelModal({
         <div className="relative w-full aspect-[9/16] max-h-[82vh] overflow-hidden rounded-2xl bg-black shadow-2xl flex items-center justify-center border border-white/10">
           <video
             ref={vidRef}
-            src={reel.video}
+            src={reel.clip}
             controls
             autoPlay
             playsInline

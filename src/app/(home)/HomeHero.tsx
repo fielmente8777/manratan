@@ -6,10 +6,17 @@ import BookingForm from "@/components/BookingForm";
 import FilmModal from "@/components/site/FilmModal";
 import { FilmPlayIcon, PlayIcon } from "@/components/site/ui";
 import { Section } from "@/components/sectionComponants";
+import { wantsLessData } from "@/components/site/LazyLoop";
 import { site, video } from "@/data/site";
 import styles from "./HomeHero.module.css";
 
 type LoopState = "idle" | "playing" | "paused" | "blocked";
+
+/** Attach the background loop sized for this screen: 540p on phones, 720p on larger screens. */
+const attachLoop = (v: HTMLVideoElement) => {
+  if (v.getAttribute("src")) return;
+  v.src = window.matchMedia("(max-width: 767px)").matches ? video.heroBgMobile : video.heroBg;
+};
 
 export default function HomeHero() {
   const vidRef = useRef<HTMLVideoElement>(null);
@@ -22,6 +29,13 @@ export default function HomeHero() {
     v.muted = true;
     v.defaultMuted = true;
     v.playsInline = true;
+    // With Data Saver on, keep the still photo; the Play button still starts the loop.
+    if (wantsLessData()) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time read of a browser preference after mount
+      setIsPlaying(false);
+      return;
+    }
+    attachLoop(v);
     const play = () => {
       v.muted = true;
       v.play()
@@ -49,6 +63,7 @@ export default function HomeHero() {
     const v = vidRef.current;
     if (!v) return;
     if (v.paused) {
+      attachLoop(v);
       v.muted = true;
       void v
         .play()
@@ -79,7 +94,6 @@ export default function HomeHero() {
         />
         <video
           ref={vidRef}
-          src={video.walkthrough}
           poster="/final-view/first-light1.webp"
           muted
           loop
