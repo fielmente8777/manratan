@@ -15,6 +15,7 @@ export default function HomeHero() {
   const vidRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(true);
   const [filmOpen, setFilmOpen] = useState(false);
+  const [videoReady, setVideoReady] = useState(false);
 
   useEffect(() => {
     const v = vidRef.current;
@@ -86,7 +87,8 @@ export default function HomeHero() {
           playsInline
           autoPlay
           preload="auto"
-          className="absolute inset-0 z-[1] h-full w-full object-cover"
+          onPlaying={() => setVideoReady(true)}
+          className={`absolute inset-0 z-[1] h-full w-full object-cover transition-opacity duration-700 ${videoReady ? "opacity-100" : "opacity-0"}`}
           aria-hidden="true"
           tabIndex={-1}
         />
