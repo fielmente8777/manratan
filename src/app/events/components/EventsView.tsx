@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import ScrollVideo from "@/components/Video/ScrollVideo";
 import { FaWhatsapp } from "react-icons/fa";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { A11y, Autoplay } from "swiper/modules";
@@ -147,9 +148,10 @@ export default function EventsView() {
           src="/event-banner.jpg"
           alt="The Blue Sapphire banquet hall fully set for a celebration"
           fill
-          priority
+          preload
+          fetchPriority="high"
           sizes="100vw"
-          quality={92}
+          quality={90}
         />
         <div
           className="absolute inset-0 bg-gradient-to-b from-[#19110b]/55 via-[#19110b]/20 to-[#19110b]/72 pointer-events-none"
@@ -388,7 +390,7 @@ export default function EventsView() {
                   aria-label={`Watch reel: ${r.title}`}
                 >
                   <span className="relative block aspect-[9/16] rounded-[20px] overflow-hidden bg-[#2C0C0F] after:content-[''] after:absolute after:inset-0 after:bg-[#140608]/[0.18] after:transition-colors after:duration-500 group-hover:after:bg-[#140608]/[0.05]">
-                    <video
+                    <ScrollVideo
                       src={r.video}
                       poster={r.img}
                       autoPlay
@@ -605,6 +607,7 @@ function ReelModal({
           <video
             ref={vidRef}
             src={reel.video}
+            poster={reel.img}
             controls
             autoPlay
             playsInline

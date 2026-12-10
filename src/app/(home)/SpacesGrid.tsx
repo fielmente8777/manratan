@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { photo, video } from "@/data/site";
+import ScrollVideo from "@/components/Video/ScrollVideo";
 
 const spaces = [
   { label: "Reception", focus: "31% 55%", href: "/gallery/reception", img: photo("reception-welcome", "Reception team greeting guests with a namaste") },
@@ -41,10 +42,12 @@ export default function SpacesGrid() {
             style={{ objectPosition: s.focus }}
           />
           {i === activeIdx && (
-            <video
+            <ScrollVideo
               ref={videoRef}
               key={clips[i]}
               src={clips[i]}
+              poster={s.img.src}
+              posterLayer={false}
               muted
               playsInline
               onEnded={() => setActiveIdx((prev) => (prev + 1) % spaces.length)}

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { photo, video } from "@/data/site";
+import ScrollVideo from "@/components/Video/ScrollVideo";
 
 type Card = {
   title: string;
@@ -58,8 +59,9 @@ export default function EventsGrid() {
             className="group relative block aspect-[16/10] w-full overflow-hidden bg-black text-stone sm:aspect-[27/14]"
           >
             {c.video ? (
-              <video
+              <ScrollVideo
                 src={c.video}
+                poster={c.img.src}
                 autoPlay
                 loop
                 muted
@@ -128,6 +130,7 @@ function ClipModal({ card, onClose }: { card: Card; onClose: () => void }) {
           <video
             ref={vidRef}
             src={card.clip}
+            poster={card.img.src}
             controls
             playsInline
             preload="auto"

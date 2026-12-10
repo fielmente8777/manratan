@@ -14,6 +14,7 @@ export default function FilmModal({
   endAt,
   chapters = true,
   src,
+  poster,
 }: {
   onClose: () => void;
   bgVideo?: RefObject<HTMLVideoElement | null>;
@@ -23,6 +24,7 @@ export default function FilmModal({
   endAt?: number;
   chapters?: boolean;
   src?: string;
+  poster?: string;
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -62,7 +64,7 @@ export default function FilmModal({
             Close
           </button>
         </div>
-        <FilmPlayer src={src} autoPlay startAt={startAt} endAt={endAt} chapters={chapters} />
+        <FilmPlayer src={src} poster={poster} autoPlay startAt={startAt} endAt={endAt} chapters={chapters} />
       </div>
     </dialog>,
     document.body,

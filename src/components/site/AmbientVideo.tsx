@@ -139,7 +139,7 @@ export default function AmbientVideo({
         onPlaying={() => setState("playing")}
         onPause={() => setState((s) => (s === "idle" ? s : "paused"))}
         onTimeUpdate={onTime ? (e) => onTime(e.currentTarget.currentTime) : undefined}
-        className={`absolute inset-0 -z-10 h-full w-full object-cover transition-opacity duration-700 ${showing ? "opacity-100" : "opacity-0"}`}
+        className={`absolute inset-0 -z-10 h-full w-full object-cover transition-opacity duration-[1400ms] ease-in-out ${showing ? "opacity-100" : "opacity-0"}`}
         style={objectPosition ? { objectPosition } : undefined}
         aria-hidden="true"
         tabIndex={-1}

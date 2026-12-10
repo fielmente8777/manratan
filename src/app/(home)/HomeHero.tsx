@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import BookingForm from "@/components/BookingForm";
+import ScrollVideo from "@/components/Video/ScrollVideo";
 import FilmModal from "@/components/site/FilmModal";
 import { FilmPlayIcon, PlayIcon } from "@/components/site/ui";
 import { Section } from "@/components/sectionComponants";
@@ -13,52 +14,35 @@ type LoopState = "idle" | "playing" | "paused" | "blocked";
 
 export default function HomeHero() {
   const vidRef = useRef<HTMLVideoElement>(null);
+  // What the visitor wants (Pause/Play button). ScrollVideo plays only while the hero is on screen
+  // and the tab is visible, and pauses it when scrolled away; it never runs in the background.
   const [isPlaying, setIsPlaying] = useState(true);
   const [filmOpen, setFilmOpen] = useState(false);
 
   useEffect(() => {
     const v = vidRef.current;
     if (!v) return;
+    
     v.muted = true;
     v.defaultMuted = true;
     v.playsInline = true;
-    const play = () => {
-      v.muted = true;
-      v.play()
-        .then(() => setIsPlaying(true))
-        .catch(() => setIsPlaying(false));
-    };
-    play();
+    // If the browser blocked autoplay, retry on the first touch/click, but only while the hero is on screen.
     const onUserTouch = () => {
-      if (v.paused) {
+      const inView = v.getBoundingClientRect().bottom > window.innerHeight * 0.35;
+      if (v.paused && inView && v.getAttribute("src")) {
         v.muted = true;
-        v.play().then(() => setIsPlaying(true)).catch(() => {});
+        v.play().catch(() => {});
       }
     };
     window.addEventListener("touchstart", onUserTouch, { once: true, passive: true });
     window.addEventListener("click", onUserTouch, { once: true });
-    window.addEventListener("scroll", onUserTouch, { once: true, passive: true });
     return () => {
       window.removeEventListener("touchstart", onUserTouch);
       window.removeEventListener("click", onUserTouch);
-      window.removeEventListener("scroll", onUserTouch);
     };
   }, []);
 
-  const toggle = useCallback(() => {
-    const v = vidRef.current;
-    if (!v) return;
-    if (v.paused) {
-      v.muted = true;
-      void v
-        .play()
-        .then(() => setIsPlaying(true))
-        .catch(() => setIsPlaying(false));
-    } else {
-      v.pause();
-      setIsPlaying(false);
-    }
-  }, []);
+  const toggle = useCallback(() => setIsPlaying((p) => !p), []);
 
   return (
     <Section
@@ -77,15 +61,17 @@ export default function HomeHero() {
           sizes="100vw"
           className="z-0 object-cover object-[50%_40%]"
         />
-        <video
+        <ScrollVideo
           ref={vidRef}
           src={video.walkthrough}
           poster="/final-view/first-light1.webp"
+          autoPlay={isPlaying}
+          unload={false}
           muted
           loop
           playsInline
-          autoPlay
           preload="auto"
+          posterLayer={false}
           className="absolute inset-0 z-[1] h-full w-full object-cover"
           aria-hidden="true"
           tabIndex={-1}

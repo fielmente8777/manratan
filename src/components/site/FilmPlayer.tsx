@@ -7,6 +7,8 @@ import { PlayIcon } from "./ui";
 
 type Props = {
   src?: string;
+  /** Preview image shown before the film plays; defaults to the Manratan film poster. */
+  poster?: string;
   /** Start playing as soon as the player mounts (used in the hero modal). */
   autoPlay?: boolean;
   /** Show the chapter list beside (lg) or under the film. */
@@ -22,9 +24,10 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).p
  * The Manratan walkthrough: one film in chapters, from first light to night.
  * Native controls once playing; chapter buttons seek to each part.
  */
-export default function FilmPlayer({ src, autoPlay = false, chapters = true, tone = "dark", startAt = 0, endAt }: Props) {
+export default function FilmPlayer({ src, poster = video.poster, autoPlay = false, chapters = true, tone = "dark", startAt = 0, endAt }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
-  const [started, setStarted] = useState(false);
+  // In a modal the film autoplays: skip the Play cover so it never flashes for a frame.
+  const [started, setStarted] = useState(autoPlay);
   const [current, setCurrent] = useState(0);
 
   const start = (at?: number) => {
@@ -57,7 +60,8 @@ export default function FilmPlayer({ src, autoPlay = false, chapters = true, ton
         <video
           ref={ref}
           src={src || video.walkthrough}
-          preload="none"
+          poster={poster}
+          preload={autoPlay ? "auto" : "none"}
           playsInline
           controls={started}
           onTimeUpdate={onTime}
@@ -70,7 +74,7 @@ export default function FilmPlayer({ src, autoPlay = false, chapters = true, ton
             onClick={() => start(0)}
             className="group absolute inset-0 isolate flex flex-col items-center justify-center gap-5 text-stone"
           >
-            <Image src={video.poster} alt="Manratan Resort film poster" fill sizes="(max-width: 1024px) 100vw, 900px" className="-z-10 object-cover" />
+            <Image src={poster} alt="Film poster" fill sizes="(max-width: 1024px) 100vw, 900px" className="-z-10 object-cover" />
             <span className="absolute inset-0 -z-10 bg-black/30 transition-colors group-hover:bg-black/20" />
             <span className="flex h-20 w-20 items-center justify-center rounded-full border border-stone/70 backdrop-blur-sm transition-transform duration-700 group-hover:scale-105">
               <PlayIcon className="w-6 h-6 translate-x-0.5" />

@@ -384,12 +384,15 @@ body {
 }
 .hero-rise { animation: heroRise 1.4s var(--ease-lux) both; }
 .hero-fade { animation: heroFade 2s ease both; }
+/* Videos (ScrollVideo): hidden until real frames play, then a 1.4s cross-fade over the poster (as the Samvasa hero slider). */
+.video-wait { opacity: 0; }
+.video-fade-in { animation: heroFade 1.4s ease both; }
 .delay-1 { animation-delay: 0.25s; }
 .delay-2 { animation-delay: 0.6s; }
 .delay-3 { animation-delay: 1s; }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-rise, .hero-fade { animation: none; }
+  .hero-rise, .hero-fade, .video-fade-in { animation: none; }
   .img-drift { transition: none; }
   .group:hover .img-drift { transform: none; }
 }

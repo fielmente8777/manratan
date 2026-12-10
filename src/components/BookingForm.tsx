@@ -192,6 +192,7 @@ export default function BookingForm({ variant = "hero", gridView = false, classN
     }
     // Backup of the old behaviour (hero opened the popup form too):
     // openEnquiry(data);
+    // Room bar: normal inline form first, then the popup enquiry form (as before).
     if (variant === "room") return openEnquiry(data);
     sendLead(data);
   };
@@ -257,7 +258,7 @@ export default function BookingForm({ variant = "hero", gridView = false, classN
           </button>
           {guestPopup}
         </div>
-        <button type="submit" className="room-booking-submit">Check availability</button>
+        <button type="submit" disabled={isSubmitting} className="room-booking-submit">Check availability</button>
         <p aria-live="polite" className={error ? "room-booking-error" : "sr-only"}>{error}</p>
       </form>
     );
