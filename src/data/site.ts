@@ -30,7 +30,7 @@ export const video = {
   heroLoop: "/media/hero-loop.mp4",
   /** 720x1280 portrait cut of the same loop for phones. */
   heroLoopMobile: "/media/hero-loop-mobile.mp4",
-  walkthrough: "/moor-final/Sequence 01_1mp4 (1).mp4",
+  walkthrough: "/optimized/Sequence 01_1mp4 (1).mp4",
   poster: "/final-view/first-light1.webp",
   /** The model walk (client footage IMG_5576.MP4): reception, a guest room, Swadika, the pool. 720x1280, graded, muted. */
   walk: "/media/walk.mp4",
