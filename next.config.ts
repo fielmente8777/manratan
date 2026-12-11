@@ -86,77 +86,84 @@ const nextConfig: NextConfig = {
       {
         source: "/blogs",
         destination: "/journal",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/blogs/:path*",
         destination: "/journal/:path*",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/jounal",
         destination: "/journal",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/jounal/:path*",
         destination: "/journal/:path*",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/contactus",
         destination: "/contact-us",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/contactus/:path*",
         destination: "/contact-us/:path*",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/contact",
         destination: "/contact-us",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/events",
         destination: "/weddings-&-events",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/events/:path*",
         destination: "/weddings-&-events/:path*",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/wedding",
         destination: "/weddings-&-events",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/accommodation",
         destination: "/rooms-&-suites",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/accommodation/:path*",
         destination: "/rooms-&-suites/:path*",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/rooms",
         destination: "/rooms-&-suites",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/rooms/:path*",
         destination: "/rooms-&-suites/:path*",
-        permanent: false,
+        permanent: true,
       },
     ];
   },
   async headers() {
     return [
+      {
+        // The *.vercel.app copies (e.g. manratan-olive.vercel.app and branch previews)
+        // serve the same pages as manratanresort.com. Keep them out of Google.
+        source: "/:path*",
+        has: [{ type: "host", value: "(?<vercelHost>.*)\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
       {
         source: "/media/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],

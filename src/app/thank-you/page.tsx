@@ -8,7 +8,6 @@ export const metadata: Metadata = {
   title: "Thank you",
   description: "Your enquiry has reached Manratan Resort.",
   robots: { index: false, follow: false },
-  alternates: { canonical: "/thank-you" },
 };
 
 const bg = photo("facade-night-full", "Manratan Resort lit up at night");
@@ -16,7 +15,7 @@ const bg = photo("facade-night-full", "Manratan Resort lit up at night");
 export default function ThankYouPage() {
   return (
     <main className="relative isolate flex min-h-[100svh] items-center justify-center overflow-hidden bg-ink px-5 py-20 text-center text-stone">
-      <Image src={bg.src} alt="" fill sizes="100vw" className="-z-20 object-cover opacity-55" />
+      <Image src={bg.src} alt="Manratan Resort lit up at night" fill sizes="100vw" className="-z-20 object-cover opacity-55" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/60 via-black/40 to-black/75" />
       <div className="max-w-[560px]">
         <Diamond className="mx-auto h-6 w-6 text-brass-light" />

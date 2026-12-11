@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import BookingForm from "@/components/BookingForm";
+import ScrollVideo from "@/components/Video/ScrollVideo";
 import FilmModal from "@/components/site/FilmModal";
 import { FilmPlayIcon, PlayIcon } from "@/components/site/ui";
 import { Section } from "@/components/sectionComponants";
@@ -13,52 +14,35 @@ type LoopState = "idle" | "playing" | "paused" | "blocked";
 
 export default function HomeHero() {
   const vidRef = useRef<HTMLVideoElement>(null);
+  // What the visitor wants (Pause/Play button). ScrollVideo plays only while the hero is on screen
+  // and the tab is visible, and pauses it when scrolled away; it never runs in the background.
   const [isPlaying, setIsPlaying] = useState(true);
   const [filmOpen, setFilmOpen] = useState(false);
 
   useEffect(() => {
     const v = vidRef.current;
     if (!v) return;
+    
     v.muted = true;
     v.defaultMuted = true;
     v.playsInline = true;
-    const play = () => {
-      v.muted = true;
-      v.play()
-        .then(() => setIsPlaying(true))
-        .catch(() => setIsPlaying(false));
-    };
-    play();
+    // If the browser blocked autoplay, retry on the first touch/click, but only while the hero is on screen.
     const onUserTouch = () => {
-      if (v.paused) {
+      const inView = v.getBoundingClientRect().bottom > window.innerHeight * 0.35;
+      if (v.paused && inView && v.getAttribute("src")) {
         v.muted = true;
-        v.play().then(() => setIsPlaying(true)).catch(() => {});
+        v.play().catch(() => {});
       }
     };
     window.addEventListener("touchstart", onUserTouch, { once: true, passive: true });
     window.addEventListener("click", onUserTouch, { once: true });
-    window.addEventListener("scroll", onUserTouch, { once: true, passive: true });
     return () => {
       window.removeEventListener("touchstart", onUserTouch);
       window.removeEventListener("click", onUserTouch);
-      window.removeEventListener("scroll", onUserTouch);
     };
   }, []);
 
-  const toggle = useCallback(() => {
-    const v = vidRef.current;
-    if (!v) return;
-    if (v.paused) {
-      v.muted = true;
-      void v
-        .play()
-        .then(() => setIsPlaying(true))
-        .catch(() => setIsPlaying(false));
-    } else {
-      v.pause();
-      setIsPlaying(false);
-    }
-  }, []);
+  const toggle = useCallback(() => setIsPlaying((p) => !p), []);
 
   return (
     <Section
@@ -77,15 +61,17 @@ export default function HomeHero() {
           sizes="100vw"
           className="z-0 object-cover object-[50%_40%]"
         />
-        <video
+        <ScrollVideo
           ref={vidRef}
           src={video.walkthrough}
           poster="/final-view/first-light1.webp"
+          autoPlay={isPlaying}
+          unload={false}
           muted
           loop
           playsInline
-          autoPlay
           preload="auto"
+          posterLayer={false}
           className="absolute inset-0 z-[1] h-full w-full object-cover"
           aria-hidden="true"
           tabIndex={-1}
@@ -110,12 +96,10 @@ export default function HomeHero() {
 
       <div className={`${styles.heading} flex flex-1 flex-col items-center justify-center px-5 pb-6 pt-24 text-center md:pb-8 md:pt-28`}>
         <h1 className="hero-rise">
-          <span className="sr-only">
-            Manratan Resort, Narsinghgarh. {site.tagline}
-          </span>
           <Image
             src="/images/nav.png"
-            alt=""
+            alt="Manratan Resort"
+            aria-hidden="true"
             width={479}
             height={203}
             preload
@@ -123,6 +107,7 @@ export default function HomeHero() {
             unoptimized
             className="mx-auto h-auto w-[min(56vw,240px)] drop-shadow-[0_4px_30px_rgba(0,0,0,0.35)] sm:w-[min(66vw,340px)]"
           />
+          <span className="sr-only">Manratan Resort, Narsinghgarh. {site.tagline}</span>
         </h1>
         <p
           className="hero-rise delay-1 t-script mt-3 text-[clamp(1.5rem,3.2vw,2.8rem)] leading-tight text-stone drop-shadow-[0_2px_18px_rgba(0,0,0,0.45)] sm:mt-3 sm:text-[clamp(1.75rem,3.2vw,2.8rem)]"

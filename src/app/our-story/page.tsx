@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/data/seo";
 import Image from "next/image";
 import Link from "next/link";
 import PageHero from "@/components/site/PageHero";
@@ -10,10 +11,11 @@ import { photo } from "@/data/site";
 import { EscapeCTA } from "../(home)/sections";
 
 export const metadata: Metadata = {
-  title: "Our Story",
+  title: "Our Story: A Family Resort in Narsinghgarh",
   description:
     "Manratan is a family's tribute to two cherished women, and a resort in the hills of Narsinghgarh built around warmth, celebration and togetherness.",
   alternates: { canonical: "/our-story" },
+  openGraph: pageOpenGraph("/our-story"),
 };
 
 const story = [

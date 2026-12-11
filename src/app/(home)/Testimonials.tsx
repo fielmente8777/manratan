@@ -177,7 +177,7 @@ export default function Testimonials() {
       >
         <Image
           src="/moor-final/testimonials-traveler.webp"
-          alt=""
+          alt="Line drawing of a guest arriving with luggage"
           width={388}
           height={674}
           unoptimized
@@ -248,9 +248,9 @@ export default function Testimonials() {
                 {/* Footer: Reviewer details */}
                 <div className="mt-6 pt-4 border-t border-brass/15 flex items-center justify-between">
                   <div>
-                    <h3 className="font-display text-white text-base sm:text-lg font-normal tracking-wide">
+                    <p className="font-display max-md:text-center text-white text-base sm:text-lg font-normal tracking-wide">
                       {item.name}
-                    </h3>
+                    </p>
                     <p className="text-xs text-brass-light/90 mt-0.5">
                       {item.location} · {item.tripType}
                     </p>

@@ -7,7 +7,8 @@ import { IoIosArrowDown } from "react-icons/io";
 import { FaWhatsapp } from "react-icons/fa";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
-import { countries } from "@/utils/constent";
+import axios from "axios";
+import { contact, countries } from "@/utils/constent";
 import { startOfToday, toLocalISODate } from "@/utils/dates";
 import LocationMap from "./LocationMap";
 
@@ -83,16 +84,60 @@ export default function ContactView() {
     }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  // Sends the enquiry as a lead (same API and payload as useBookingForm), then the thank-you page.
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
     if (checkInDate && checkOutDate && checkOutDate <= checkInDate) {
       alert("Check-out date must be after check-in date.");
       return;
     }
+    if (!/^[0-9]{10,15}$/.test(formData.phone)) {
+      alert("Phone must be 10-15 digits.");
+      return;
+    }
     const checkInStr = checkInDate ? toLocalISODate(checkInDate) : formData.checkIn;
     const checkOutStr = checkOutDate ? toLocalISODate(checkOutDate) : formData.checkOut;
-    const text = `*New Website Enquiry*\nName: ${formData.name}\nPhone: ${formData.countryCode} ${formData.phone}\nEmail: ${formData.email || "Not specified"}\nCheck-in: ${checkInStr || "Not specified"}\nCheck-out: ${checkOutStr || "Not specified"}\nMessage: ${formData.message || "None"}`;
-    window.open(`https://wa.me/919171172205?text=${encodeURIComponent(text)}`, "_blank");
+
+    // Backup (old behaviour: opened WhatsApp, no lead was saved):
+    // const text = `*New Website Enquiry*\nName: ${formData.name}\nPhone: ${formData.countryCode} ${formData.phone}\nEmail: ${formData.email || "Not specified"}\nCheck-in: ${checkInStr || "Not specified"}\nCheck-out: ${checkOutStr || "Not specified"}\nMessage: ${formData.message || "None"}`;
+    // window.open(`https://wa.me/919171172205?text=${encodeURIComponent(text)}`, "_blank");
+
+    const description = [
+      checkInStr && `Check-in: ${checkInStr}`,
+      checkOutStr && `Check-out: ${checkOutStr}`,
+      formData.message && `Message: ${formData.message}`,
+    ]
+      .filter(Boolean)
+      .join("\n");
+
+    setIsSubmitting(true);
+    try {
+      const { data } = await axios.post("https://nexon.eazotel.com/eazotel/addcontacts", {
+        Domain: contact.formDomain,
+        Name: formData.name,
+        email: formData.email,
+        Contact: formData.countryCode + formData.phone,
+        check_in: checkInStr,
+        check_out: checkOutStr,
+        Description: description,
+        created_from: "webform",
+        source_url: window.location.href,
+        hId: contact.formHid,
+      });
+      if (data.Status) {
+        window.location.assign("/thank-you/");
+      } else {
+        alert(data.message || "Something went wrong. Please try again.");
+      }
+    } catch (err) {
+      console.error(err);
+      alert("Something went wrong. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -130,7 +175,7 @@ export default function ContactView() {
           <div className="flex justify-center overflow-hidden" aria-hidden="true">
             <Image
               src="/contact/59c1f39cea474b4a6be5caa4ed8a7b43.png"
-              alt=""
+              alt="Decorative Manratan ornament"
               width={720}
               height={175}
               priority
@@ -369,6 +414,7 @@ export default function ContactView() {
                 <button
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-3 min-h-[52px] px-[30px] rounded-full font-sans font-semibold text-[11px] tracking-[0.2em] uppercase text-[#F6EFE4] bg-[#221811] hover:bg-[#3A2A1E] transition-all duration-300 hover:-translate-y-0.5 cursor-pointer whitespace-nowrap outline-none focus:outline-none focus-visible:outline-none !outline-none focus:!outline-none focus-visible:!outline-none"
                   type="submit"
+                  disabled={isSubmitting}
                 >
                   Send enquiry
                 </button>

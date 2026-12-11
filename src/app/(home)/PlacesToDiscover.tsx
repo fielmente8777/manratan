@@ -142,7 +142,8 @@ function PlaceTile({
         {String(index + 1).padStart(2, "0")}
       </span>
       <figcaption>
-        <h3>{place.title}</h3>
+        {/* The mobile slider repeats the desktop grid, so only the grid uses headings. */}
+        {mobile ? <span className={styles.placeName}>{place.title}</span> : <h3>{place.title}</h3>}
         <p>{place.note}</p>
       </figcaption>
       <button type="button" onClick={onOpen} aria-label={`Enlarge ${place.title}`} aria-haspopup="dialog" className="absolute inset-0 z-[4] cursor-zoom-in focus-visible:outline-2 focus-visible:outline-white focus-visible:-outline-offset-4" />

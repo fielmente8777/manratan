@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/data/seo";
 import { GemRule, Title } from "@/components/site/ui";
 import { Container, Section, SectionWithContainer } from "@/components/sectionComponants";
 import GalleryGrid from "./GalleryGrid";
 
 export const metadata: Metadata = {
-  title: "Gallery",
+  title: "Photo Gallery",
   description:
-    "Photographs of Manratan Resort, Narsinghgarh: rooms and suites, the Blue Diamond pool, Swadika restaurant, banquet halls, the Sky Lawn and places nearby.",
+    "Photos of Manratan Resort, Narsinghgarh: rooms and suites, the Blue Diamond pool, Swadika restaurant, banquet halls and places nearby.",
   alternates: { canonical: "/gallery" },
+  openGraph: pageOpenGraph("/gallery"),
 };
 
 export default function GalleryPage() {

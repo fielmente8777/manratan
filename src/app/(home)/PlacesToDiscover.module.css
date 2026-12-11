@@ -6,7 +6,7 @@
 .tile:hover > img { transform: scale(1.07); }
 .tile figcaption { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 3; display: flex; flex-direction: column; gap: 6px; color: #f6efe4; }
 .number { position: absolute; left: 22px; top: 18px; z-index: 3; font-size: 10px; font-weight: 600; letter-spacing: .22em; color: #f6efe4; }
-.tile h3 { font: 400 21px/1.1 var(--font-display); text-transform: uppercase; }
+.tile h3, .tile .placeName { display: block; font: 400 21px/1.1 var(--font-display); text-transform: uppercase; }
 .tile p { font-size: 10px; font-weight: 600; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; color: #e3c78f; }
 .tile1 { grid-column: 1 / span 2; grid-row: 1 / span 2; }
 .tile1 h3 { font-size: clamp(28px, 2.6vw, 38px); }
@@ -33,14 +33,14 @@
   .bento > .tile { grid-column: auto; grid-row: auto; }
   .bento > .tile1 { grid-column: 1 / -1; grid-row: span 2; }
   .bento > .tile10 { grid-column: 1 / -1; }
-  .tile h3 { font-size: 18px; }
+  .tile h3, .tile .placeName { font-size: 18px; }
 }
 @media (max-width: 767px) {
   .bento { display: none; }
   .mobileGallery { display: block; position: relative; margin-top: 24px; }
   .mobileTile { height: auto; aspect-ratio: 4 / 5; min-height: 320px; max-height: 480px; }
   .mobileTile figcaption { left: 24px; right: 24px; bottom: 24px; gap: 10px; text-align: center; }
-  .mobileTile h3 { line-height: 1.3; }
+  .mobileTile h3, .mobileTile .placeName { line-height: 1.3; }
   .mobileTile p { line-height: 1.65; letter-spacing: .14em; }
   .arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 5; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgb(246 239 228 / .6); background: rgb(34 24 17 / .75); color: #f6efe4; }
   .previous { left: 10px; }

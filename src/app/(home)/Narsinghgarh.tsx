@@ -5,6 +5,7 @@ import { useState } from "react";
 import { SectionWithContainer } from "@/components/sectionComponants";
 import { LineLink, Title } from "@/components/site/ui";
 import FilmModal from "@/components/site/FilmModal";
+import ScrollVideo from "@/components/Video/ScrollVideo";
 import styles from "./Narsinghgarh.module.css";
 import { walkthrough } from "@/data/site";
 
@@ -52,7 +53,7 @@ export default function Narsinghgarh() {
             }
           }}
         >
-          <video
+          <ScrollVideo
             src="/moor-final/narsinghar (1).mp4"
             poster="/media/narsinghgarh-film.jpg"
             autoPlay
@@ -88,6 +89,7 @@ export default function Narsinghgarh() {
         <FilmModal
           title="Narsinghgarh — The Mini Kashmir of Malwa"
           src="/moor-final/narsinghar (1).mp4"
+          poster="/media/narsinghgarh-film.jpg"
           chapters={false}
           onClose={() => setFilmOpen(false)}
         />

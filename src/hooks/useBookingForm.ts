@@ -2,6 +2,7 @@
 import axios from "axios";
 import { useCallback, useEffect, useState } from "react";
 import { useDebounce } from "./useDebounce";
+import { contact } from "@/utils/constent";
 
 export interface BookingFormData {
   name: string;
@@ -182,7 +183,8 @@ export const useBookingForm = ({
       const { data } = await axios.post(
         "https://nexon.eazotel.com/eazotel/addcontacts",
         {
-          Domain: formDomain,
+          // Backup: Domain: formDomain, (default "manratanresort.com" made the API fail)
+          Domain: contact.formDomain || formDomain,
           Name: formData.name,
           email: formData.email,
           Contact: formData.countryCode + formData.phone,
@@ -191,7 +193,8 @@ export const useBookingForm = ({
           Description: description,
           created_from: "webform",
           source_url: typeof window !== "undefined" ? window.location.href : "",
-          hId: formHid,
+          // Backup: hId: formHid,
+          hId: contact.formHid ? contact.formHid : formHid,
         }
       );
 

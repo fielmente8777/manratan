@@ -70,7 +70,7 @@ export default function RoomsRail() {
           <ArrowButton label="Next rooms" onClick={() => swiper.current?.slideNext()} className={styles.next} />
         </div>
 
-        <div className="mt-6 text-center md:hidden"><LineLink href="/rooms-&-suites">All rooms</LineLink></div>
+        <div className="mt-6 text-center md:hidden"><LineLink href="/rooms-&-suites">View all rooms</LineLink></div>
 
         <div className="mt-6 flex flex-col items-center gap-3 border-t border-ink/15 pt-5 md:mt-10 md:flex-row md:gap-8 md:pt-7">
           <p className="t-label shrink-0 text-taupe">Also at Manratan</p>

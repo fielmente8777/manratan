@@ -9,7 +9,7 @@ export function HotelBuildingDecor() {
     >
       <Image
         src="/moor-final/amenities-building.webp"
-        alt=""
+        alt="Line drawing of the Manratan Resort building"
         width={626}
         height={426}
         unoptimized
@@ -32,7 +32,7 @@ export function PendantLampsDecor({ side = "right" }: { side?: "left" | "right" 
     >
       <Image
         src="/moor-final/testimonials-pendant.webp"
-        alt=""
+        alt="Line drawing of hanging pendant lamps"
         width={168}
         height={457}
         unoptimized
@@ -61,7 +61,7 @@ export default function AmenitiesDecor() {
       <div className="absolute left-6 top-0 hidden w-[175px] lg:block xl:left-8 xl:w-[215px] 2xl:left-10 2xl:w-[260px]">
         <Image
           src="/moor-final/amenities-chandelier.webp"
-          alt=""
+          alt="Line drawing of a crystal chandelier"
           width={740}
           height={733}
           unoptimized

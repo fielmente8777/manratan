@@ -1,3 +1,4 @@
 import LazyLoadedVideo from './LazyLoadedVideo';
 import SEOVideo from './SEOVideo';
-export { LazyLoadedVideo, SEOVideo }
+import ScrollVideo from './ScrollVideo';
+export { LazyLoadedVideo, SEOVideo, ScrollVideo }

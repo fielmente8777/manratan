@@ -4,12 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { photo, video } from "@/data/site";
+import ScrollVideo from "@/components/Video/ScrollVideo";
 
 const spaces = [
-  { label: "Reception", focus: "31% 55%", href: "/gallery?category=reception", img: photo("reception-welcome", "Reception team greeting guests with a namaste") },
+  { label: "Reception", focus: "31% 55%", href: "/gallery/reception", img: photo("reception-welcome", "Reception team greeting guests with a namaste") },
   { label: "Rooms", focus: "60% 50%", href: "/rooms-&-suites", img: photo("suite-bed", "Executive Suite bed dressed in Manratan linen with towel art") },
   { label: "Banquet", focus: "50% 50%", href: "/events", img: photo("blue-sapphire-full", "Blue Sapphire banquet hall fully set for a celebration") },
-  { label: "Pool", focus: "50% 50%", href: "/gallery?category=swimming-pool", img: photo("pool-splash", "Guest splashing water at the Blue Diamond pool") },
+  { label: "Pool", focus: "50% 50%", href: "/gallery/swimming-pool", img: photo("pool-splash", "Guest splashing water at the Blue Diamond pool") },
 ];
 
 const clips = [video.walk, video.walkthrough, video.poolDinner, video.walk];
@@ -41,10 +42,12 @@ export default function SpacesGrid() {
             style={{ objectPosition: s.focus }}
           />
           {i === activeIdx && (
-            <video
+            <ScrollVideo
               ref={videoRef}
               key={clips[i]}
               src={clips[i]}
+              poster={s.img.src}
+              posterLayer={false}
               muted
               playsInline
               onEnded={() => setActiveIdx((prev) => (prev + 1) % spaces.length)}

@@ -202,7 +202,7 @@ const spaces = [
   {
     label: "Reception",
     focus: "31% 55%",
-    href: "/gallery?category=reception",
+    href: "/gallery/reception",
     line: "A namaste at the door, under crystal chandeliers",
     img: {
       src: "/final-view/reception.webp",
@@ -250,7 +250,7 @@ const spaces = [
   {
     label: "Pool",
     focus: "50% 50%",
-    href: "/gallery?category=swimming-pool",
+    href: "/gallery/swimming-pool",
     line: "The Blue Diamond pool, by day and after dark",
     img: {
       src: "/final-view/pool.jpeg",
@@ -319,9 +319,9 @@ export function Amenities() {
               <>
                 <AmenityIcon name={a.icon} className="h-10 w-10 shrink-0 text-brass-light transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12 md:h-14 md:w-14" />
                 <div className="mt-4 flex flex-col items-center justify-center">
-                  <h3 className="t-display max-w-[22ch] text-[0.875rem] leading-[1.4]! transition-colors duration-300 group-hover:text-stone-50 sm:text-[1rem] md:text-[1.125rem]">
+                  <p className="t-display max-w-[22ch] max-md:text-center text-[0.875rem] leading-[1.4]! transition-colors duration-300 group-hover:text-stone-50 sm:text-[1rem] md:text-[1.125rem]">
                     {a.name}
-                  </h3>
+                  </p>
                   {a.icon === "dining" && (
                     <p className="mt-2 text-[0.6rem] font-semibold uppercase leading-relaxed tracking-[0.16em] text-brass-light">
                       Pure vegetarian
@@ -441,7 +441,7 @@ export function EvolvesWithLight() {
               hills. At dusk the pool lights come on, and by night the whole
               facade glows warm against the dark Malwa sky.
             </p>
-            <LineLink href="/gallery?category=exteriors" className="mt-8">
+            <LineLink href="/gallery/exterior" className="mt-8">
               See the resort after dark
             </LineLink>
           </div>

@@ -38,7 +38,7 @@ export const blogsData: BlogPost[] = [
     description:
       "Explore Narsinghgarh, celebrated as the Mini Kashmir of Malwa, featuring emerald wildlife sanctuaries, royal heritage, and luxury stays at Manratan Resort.",
     meta: {
-      title: "Discovering Narsinghgarh: The Hidden Gem of Malwa | Manratan Resort",
+      title: "Narsinghgarh, the Hidden Gem of Malwa | Manratan Resort",
       description:
         "Explore Narsinghgarh, the Mini Kashmir of Malwa, featuring emerald wildlife sanctuaries, royal heritage, and luxury stays at Manratan Resort.",
       keyWords: [
