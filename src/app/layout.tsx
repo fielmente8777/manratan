@@ -229,12 +229,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         hid: "47312176",
       };
     `}
-        </Script>
-        <Script
-          id="eazbot-widget"
-          src="https://cb-script.dyq28lyxrazm2.amplifyapp.com/widget/lead-chatbot.js"
-          strategy="afterInteractive"
-        /> */}
+        </Script> */}
+        {/* <Script */}
+        {/* id="eazbot-widget" */}
+        {/* src="https://cb-script.dyq28lyxrazm2.amplifyapp.com/widget/lead-chatbot.js" */}
+        {/* strategy="afterInteractive" */}
+        {/* /> */}
       </body>
     </html>
   );
