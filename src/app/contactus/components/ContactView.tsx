@@ -115,19 +115,19 @@ export default function ContactView() {
 
     setIsSubmitting(true);
     try {
-      const { data } = await axios.post("https://nexon.eazotel.com/eazotel/addcontacts", {
-        Domain: contact.formDomain,
-        Name: formData.name,
+      const { data } = await axios.post("https://gn.eazotel.com/api/v1/public/leads", {
+        domain: contact.formDomain,
+        name: formData.name,
         email: formData.email,
-        Contact: formData.countryCode + formData.phone,
-        check_in: checkInStr,
-        check_out: checkOutStr,
-        Description: description,
-        created_from: "webform",
-        source_url: window.location.href,
-        hId: contact.formHid,
+        phone: formData.countryCode + formData.phone,
+        checkIn: checkInStr,
+        checkOut: checkOutStr,
+        message: description,
+        source: "webform",
+        sourceUrl: window.location.href,
+        hid: contact.formHid,
       });
-      if (data.Status) {
+      if (data.success) {
         window.location.assign("/thank-you/");
       } else {
         alert(data.message || "Something went wrong. Please try again.");

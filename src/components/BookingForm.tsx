@@ -153,19 +153,19 @@ export default function BookingForm({ variant = "hero", gridView = false, classN
   const sendLead = async (data: BookingPrefill) => {
     setIsSubmitting(true);
     try {
-      const { data: res } = await axios.post("https://nexon.eazotel.com/eazotel/addcontacts", {
-        Domain: contact.formDomain,
-        Name: name.trim(),
+      const { data: res } = await axios.post("https://gn.eazotel.com/api/v1/public/leads", {
+        domain: contact.formDomain,
+        name: name.trim(),
         email: "",
-        Contact: "",
-        check_in: data.checkIn,
-        check_out: data.checkOut,
-        Description: [`Check-in: ${data.checkIn}`, `Check-out: ${data.checkOut}`, `Guests: ${guestLabel}`].join("\n"),
-        created_from: "webform",
-        source_url: window.location.href,
-        hId: contact.formHid,
+        phone: "",
+        checkIn: data.checkIn,
+        checkOut: data.checkOut,
+        message: [`Check-in: ${data.checkIn}`, `Check-out: ${data.checkOut}`, `Guests: ${guestLabel}`].join("\n"),
+        source: "webform",
+        sourceUrl: window.location.href,
+        hid: contact.formHid,
       });
-      if (res.Status) {
+      if (res.success) {
         window.location.assign("/thank-you/");
       } else {
         alert(res.message || "Something went wrong. Please try again.");
