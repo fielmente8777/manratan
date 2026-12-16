@@ -5,9 +5,9 @@ import { Container, Section, SectionWithContainer } from "@/components/sectionCo
 import GalleryGrid from "./GalleryGrid";
 
 export const metadata: Metadata = {
-  title: "Photo Gallery",
+  title: { absolute: "Resort Photo Gallery – Manratan Resort" },
   description:
-    "Photos of Manratan Resort, Narsinghgarh: rooms and suites, the Blue Diamond pool, Swadika restaurant, banquet halls and places nearby.",
+    "View photos of Manratan Resort, including guest rooms, pool, dining spaces, lawns and celebrations in scenic Narsinghgarh. Explore the gallery today.",
   alternates: { canonical: "/gallery" },
   openGraph: pageOpenGraph("/gallery"),
 };

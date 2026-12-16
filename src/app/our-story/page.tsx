@@ -11,9 +11,9 @@ import { photo } from "@/data/site";
 import { EscapeCTA } from "../(home)/sections";
 
 export const metadata: Metadata = {
-  title: "Our Story: A Family Resort in Narsinghgarh",
+  title: { absolute: "Our Story – Manratan Resort" },
   description:
-    "Manratan is a family's tribute to two cherished women, and a resort in the hills of Narsinghgarh built around warmth, celebration and togetherness.",
+    "Discover the family story, warm hospitality and thoughtful experiences behind Manratan Resort in Narsinghgarh. Explore our story today.",
   alternates: { canonical: "/our-story" },
   openGraph: pageOpenGraph("/our-story"),
 };
@@ -151,9 +151,9 @@ export default function OurStoryPage() {
 
       <SectionWithContainer defaultPadding={false} sectionClassName="py-24 md:py-32">
         <div className="flex flex-col items-center text-center">
-          <p className="text-[0.72rem] sm:text-[0.76rem] font-medium tracking-[0.28em] text-brass uppercase">
+          <h3 className="text-[0.72rem] sm:text-[0.76rem] font-medium tracking-[0.28em] text-brass uppercase">
             AT MANRATAN
-          </p>
+          </h3>
           <div className="mt-4 flex flex-col items-center">
             <div className="relative inline-block text-ink text-left">
               <h2 className="sr-only">THE RESORT made for slow days</h2>
@@ -237,6 +237,7 @@ export default function OurStoryPage() {
         smoothZoom
         image={{ src: "/final-view/narsinghgarh1.webp", alt: "Narsinghgarh Fort on green hills" }}
         kicker="ESCAPE TO THE KASHMIR OF MALWA"
+        kickerAs="h3"
         main="ROYAL CHARM"
         script="of Narsinghgarh"
         scriptClassName="pl-[14%] sm:pl-[12%] text-brass-light"

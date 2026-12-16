@@ -48,6 +48,17 @@ export async function generateMetadata({
   const slug = (slugAliases[category] || category) as GallerySlug;
   const cat = bySlug.get(slug);
   if (!cat || slug === "all") return { title: "Gallery", robots: { index: false } };
+  if (slug === "swadika") {
+    const swadikaTitle = "Swadika Restaurant – Manratan Resort";
+    const swadikaDescription =
+      "Explore Swadika at Manratan Resort through photos of its restaurant, dining spaces and vegetarian cuisine. Discover the ambience and visit today.";
+    return {
+      title: { absolute: swadikaTitle },
+      description: swadikaDescription,
+      alternates: { canonical: `/gallery/${slug}` },
+      openGraph: pageOpenGraph(`/gallery/${slug}`, { title: swadikaTitle, description: swadikaDescription }),
+    };
+  }
   const title = `${cat.label} Photos`;
   const description = `Photos of ${blurbs[slug] ?? cat.label} at Manratan Resort, Narsinghgarh, Madhya Pradesh.`;
   return {

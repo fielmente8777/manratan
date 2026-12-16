@@ -4,9 +4,9 @@ import { faqData } from "./components/pageData";
 import ContactView from "./components/ContactView";
 
 export const metadata: Metadata = {
-  title: "Contact Us & Directions, Narsinghgarh",
+  title: { absolute: "Contact Us – Manratan Resort" },
   description:
-    "Call, email or WhatsApp Manratan Resort, NH-46 Biaora Road, Narsinghgarh, Madhya Pradesh. Send an enquiry, plan celebrations, or get directions.",
+    "Contact Manratan Resort in Narsinghgarh for room reservations, event enquiries and special requests. Call our team to plan your visit today.",
   alternates: { canonical: "/contact-us" },
   openGraph: pageOpenGraph("/contact-us"),
 };

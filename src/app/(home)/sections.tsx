@@ -673,6 +673,8 @@ export function PlacesNearby() {
 export interface EscapeCTAProps {
   image?: { src: string; alt: string };
   kicker?: string;
+  /** Tag for the kicker line; defaults to a paragraph. */
+  kickerAs?: "p" | "h3";
   main?: string;
   script?: string;
   desc?: React.ReactNode;
@@ -688,6 +690,7 @@ export interface EscapeCTAProps {
 export function EscapeCTA({
   image,
   kicker = "Relax · Reconnect · Rejuvenate",
+  kickerAs: KickerTag = "p",
   main = "A perfect escape",
   script = "for memorable stays & celebrations",
   desc = "Where timeless luxury meets impeccable hospitality.",
@@ -729,9 +732,9 @@ export function EscapeCTA({
 
           <div className={`w-full min-w-0 max-w-full ${isLeft ? "max-w-[780px] px-8 py-12 sm:px-14 sm:py-16 lg:px-20 lg:py-20 text-left" : "max-w-[900px] px-4 py-12 text-center sm:px-12 sm:py-16 lg:py-20"}`}>
             {kicker && (
-              <p className={`text-[0.62rem] sm:text-[0.72rem] font-medium tracking-[0.16em] sm:tracking-[0.25em] uppercase text-brass-light break-words`}>
+              <KickerTag className={`text-[0.62rem] sm:text-[0.72rem] font-medium tracking-[0.16em] sm:tracking-[0.25em] uppercase text-brass-light break-words`}>
                 {kicker}
-              </p>
+              </KickerTag>
             )}
             <div id="escape-title" className="mt-4 sm:mt-5 max-w-full">
               {isLeft && main === "ROYAL CHARM" ? (

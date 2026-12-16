@@ -7,9 +7,9 @@ import Testimonials from "./(home)/Testimonials";
 import { About, Amenities, Celebrations, EscapeCTA, EvolvesWithLight, ManratanByNight, PlacesNearby, RoyalCharm, Spaces, Swadika, Walkthrough } from "./(home)/sections";
 
 export const metadata: Metadata = {
-  title: { absolute: "Manratan Resort, Narsinghgarh | Stays, Dining & Weddings" },
+  title: { absolute: "Manratan Resort in Narsinghgarh" },
   description:
-    "Manratan Resort in Narsinghgarh, the Mini Kashmir of Malwa: 65 rooms and suites, Swadika pure veg dining, the Blue Diamond pool and wedding lawns.",
+    "Enjoy a relaxing stay at Manratan Resort in Narsinghgarh, with elegant rooms, vegetarian dining, a pool and scenic hill views. Book your stay today.",
   alternates: { canonical: "/", languages: { "en-IN": "/", "x-default": "/" } },
   openGraph: pageOpenGraph("/"),
 };

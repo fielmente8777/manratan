@@ -184,9 +184,9 @@ export default function EventsView() {
               </svg>
               <span className="block w-16 h-px bg-current opacity-60" />
             </div>
-            <p className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#7A5F3A]">
+            <h3 className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#7A5F3A]">
               Events &amp; celebrations
-            </p>
+            </h3>
             <h2 className="m-0 font-display font-normal text-[clamp(40px,4.5vw,64px)] leading-[1.02] uppercase text-[#221811] text-center text-balance" id="intro-title">
               Crafted
               <span className="block font-script font-normal normal-case tracking-normal text-[0.8em] leading-none -mt-[0.06em] pl-[1.8em] text-[#221811]">
@@ -234,9 +234,9 @@ export default function EventsView() {
         <div className="max-w-[1440px] mx-auto px-[clamp(20px,5.6vw,80px)]">
           <div className="flex items-end justify-between gap-6 md:gap-12 flex-wrap">
             <div className="flex flex-col gap-[22px]">
-              <p className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#7A5F3A]">
+              <h3 className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#7A5F3A]">
                 The venues
-              </p>
+              </h3>
               <h2 className="m-0 font-display font-normal text-[clamp(40px,4.5vw,64px)] leading-[1.02] uppercase text-[#221811] text-balance" id="ven-title">
                 A collection
                 <span className="block font-script font-normal normal-case tracking-normal text-[0.8em] leading-none -mt-[0.06em] pl-[2.2em] text-[#221811]">
@@ -364,9 +364,9 @@ export default function EventsView() {
         <div className="max-w-[1440px] mx-auto px-[clamp(20px,5.6vw,80px)]">
           <div className="flex items-end justify-between gap-6 md:gap-12 flex-wrap">
             <div className="flex flex-col gap-[22px]">
-              <p className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#D8BE8E]">
+              <h3 className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#D8BE8E]">
                 Moments in motion
-              </p>
+              </h3>
               <h2 className="m-0 font-display font-normal text-[clamp(40px,4.5vw,64px)] leading-[1.02] uppercase text-[#F6EFE4] text-balance" id="reel-title">
                 The reels
                 <span className="block font-script font-normal normal-case tracking-normal text-[0.8em] leading-none -mt-[0.06em] pl-[2.2em] text-[#E3C78F]">
@@ -426,9 +426,9 @@ export default function EventsView() {
         <div className="max-w-[1440px] mx-auto px-[clamp(20px,5.6vw,80px)]">
           <div className="flex items-end justify-between gap-6 md:gap-12 flex-wrap">
             <div className="flex flex-col gap-[22px]">
-              <p className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#7A5F3A]">
+              <h3 className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#7A5F3A]">
                 Host your event
-              </p>
+              </h3>
               <h2 className="m-0 font-display font-normal text-[clamp(40px,4.5vw,64px)] leading-[1.02] uppercase text-[#221811] text-balance" id="occ-title">
                 Every occasion
                 <span className="block font-script font-normal normal-case tracking-normal text-[0.8em] leading-none -mt-[0.06em] pl-[2.2em] text-[#221811]">
@@ -505,9 +505,9 @@ export default function EventsView() {
               aria-hidden="true"
             />
             <div className="relative z-[1] w-full max-w-[100%] lg:max-w-[620px] mx-auto lg:mx-0 lg:mr-[clamp(24px,6vw,96px)] p-[38px_16px] sm:p-[44px_20px] md:p-[48px_24px] lg:py-16 lg:px-0 flex flex-col items-center lg:items-start text-center lg:text-left gap-4 sm:gap-5 md:gap-[26px]">
-              <p className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#D8BE8E]">
+              <h3 className="m-0 font-sans font-semibold text-[11px] leading-[1.5] tracking-[0.24em] uppercase text-[#D8BE8E]">
                 Plan with us
-              </p>
+              </h3>
               <h2 className="m-0 font-display font-normal text-[clamp(25px,7.2vw,32px)] sm:text-[clamp(28px,7.5vw,36px)] lg:text-[clamp(40px,4.5vw,64px)] leading-[1.1] lg:leading-[1.02] uppercase text-[#F6EFE4]" id="close-title">
                 A celebration
                 <span className="block font-script font-normal normal-case tracking-normal text-[clamp(28px,8.2vw,38px)] sm:text-[clamp(32px,8.5vw,44px)] lg:text-[0.8em] leading-none lg:-mt-[0.06em] lg:pl-[2.2em] text-[#D8BE8E]">

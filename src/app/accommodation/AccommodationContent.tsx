@@ -78,7 +78,7 @@ export default function AccommodationContent() {
               </svg>
               <span></span>
             </div>
-            <p className="eyebrow">{"Accommodation"}</p>
+            <h4 className="eyebrow">{"Accommodation"}</h4>
             <h2 className="title center" id="intro-title">
               {"Sixty-five rooms"}
               <span className="script">{"made to feel like home"}</span>
@@ -107,7 +107,7 @@ export default function AccommodationContent() {
             <div
               style={{ display: "flex", flexDirection: "column", gap: "22px" }}
             >
-              <p className="eyebrow">{"Choose your room"}</p>
+              <h4 className="eyebrow">{"Choose your room"}</h4>
               <h2 className="title" id="rooms-title">
                 {"Five ways"}
                 <span className="script">{"to stay"}</span>
@@ -179,10 +179,10 @@ export default function AccommodationContent() {
               <span className="rm-badge">{"2 suites"}</span>
             </a>
             <div className="rm-txt rv">
-              <p className="eyebrow">{"01 · Suite"}</p>
-              <h3 className="rm-name" id="rm0">
+              <h4 className="eyebrow">{"01 · Suite"}</h4>
+              <h2 className="rm-name" id="rm0">
                 {"Executive Suite"}
-              </h3>
+              </h2>
               <p className="rm-desc">
                 {
                   "A separate living room, a white-marble bath and the widest view in the house."
@@ -281,10 +281,10 @@ export default function AccommodationContent() {
               <span className="rm-badge">{"16 rooms"}</span>
             </a>
             <div className="rm-txt rv">
-              <p className="eyebrow">{"02 · Room"}</p>
-              <h3 className="rm-name" id="rm1">
+              <h4 className="eyebrow">{"02 · Room"}</h4>
+              <h2 className="rm-name" id="rm1">
                 {"Premium Room"}
-              </h3>
+              </h2>
               <p className="rm-desc">
                 {
                   "A king bed, a sofa-cum-bed by the window and the hills beyond."
@@ -383,10 +383,10 @@ export default function AccommodationContent() {
               <span className="rm-badge">{"8 rooms"}</span>
             </a>
             <div className="rm-txt rv">
-              <p className="eyebrow">{"03 · Family"}</p>
-              <h3 className="rm-name" id="rm2">
+              <h4 className="eyebrow">{"03 · Family"}</h4>
+              <h2 className="rm-name" id="rm2">
                 {"Executive Family Room"}
-              </h3>
+              </h2>
               <p className="rm-desc">
                 {"Room for the whole family, with a view of the pool."}
               </p>
@@ -483,10 +483,10 @@ export default function AccommodationContent() {
               <span className="rm-badge">{"12 rooms"}</span>
             </a>
             <div className="rm-txt rv">
-              <p className="eyebrow">{"04 · Family"}</p>
-              <h3 className="rm-name" id="rm3">
+              <h4 className="eyebrow">{"04 · Family"}</h4>
+              <h2 className="rm-name" id="rm3">
                 {"Deluxe Interconnected Room"}
-              </h3>
+              </h2>
               <p className="rm-desc">
                 {"Two rooms behind one door, for families travelling together."}
               </p>
@@ -583,10 +583,10 @@ export default function AccommodationContent() {
               <span className="rm-badge">{"25 rooms"}</span>
             </a>
             <div className="rm-txt rv">
-              <p className="eyebrow">{"05 · Room"}</p>
-              <h3 className="rm-name" id="rm4">
+              <h4 className="eyebrow">{"05 · Room"}</h4>
+              <h2 className="rm-name" id="rm4">
                 {"Deluxe Room"}
-              </h3>
+              </h2>
               <p className="rm-desc">
                 {"Calm, warm-lit rooms looking out over the gardens."}
               </p>
@@ -678,7 +678,7 @@ export default function AccommodationContent() {
         <div className="wrap">
           <div className="gems-head rv" style={{ alignItems: "center" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "22px" }}>
-              <p className="eyebrow">{"Also at Manratan"}</p>
+              <h4 className="eyebrow">{"Also at Manratan"}</h4>
               <h2 className="title" id="dedicated-spaces-title">
                 {"Dedicated spaces"}
                 <span className="script">{"for rituals & getting ready"}</span>
@@ -696,7 +696,7 @@ export default function AccommodationContent() {
             <article className="rounded-[22px] border border-[#221811]/12 bg-[#FBF7EF] p-6 sm:p-8 flex flex-col justify-between gap-7">
               <div className="flex flex-col gap-3.5">
                 <div className="flex items-center justify-between gap-4">
-                  <p className="eyebrow m-0">{"01 · Dressing & Vanity"}</p>
+                  <h5 className="eyebrow m-0">{"01 · Dressing & Vanity"}</h5>
                   <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#221811]/15 bg-[#F2EADD] text-[#7A5F3A]">
                     <AmenityIcon name="parlour" className="h-5 w-5" />
                   </span>
@@ -754,7 +754,7 @@ export default function AccommodationContent() {
             <article className="rounded-[22px] border border-[#221811]/12 bg-[#FBF7EF] p-6 sm:p-8 flex flex-col justify-between gap-7">
               <div className="flex flex-col gap-3.5">
                 <div className="flex items-center justify-between gap-4">
-                  <p className="eyebrow m-0">{"02 · Prayer & Quiet"}</p>
+                  <h5 className="eyebrow m-0">{"02 · Prayer & Quiet"}</h5>
                   <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#221811]/15 bg-[#F2EADD] text-[#7A5F3A]">
                     <AmenityIcon name="pooja" className="h-5 w-5" />
                   </span>

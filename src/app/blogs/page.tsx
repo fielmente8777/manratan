@@ -8,9 +8,9 @@ import { photo } from "@/data/site";
 import { blogsData } from "./components/blogsData";
 
 export const metadata: Metadata = {
-  title: "Journal: Narsinghgarh & Malwa Stories",
+  title: { absolute: "Travel Journal – Manratan Resort" },
   description:
-    "Stories from Manratan Resort: discovering Narsinghgarh, destination weddings, slow weekends from Bhopal and Indore, and the flavours of Malwa.",
+    "Read stories about Narsinghgarh, Malwa, destination weddings, regional cuisine and resort experiences from Manratan Resort. Explore the journal today.",
   alternates: { canonical: "/journal" },
   openGraph: pageOpenGraph("/journal"),
 };

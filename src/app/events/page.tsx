@@ -3,9 +3,9 @@ import { pageOpenGraph } from "@/data/seo";
 import EventsView from "./components/EventsView";
 
 export const metadata: Metadata = {
-  title: "Weddings & Events Venue in Narsinghgarh",
+  title: { absolute: "Weddings & Events – Manratan Resort" },
   description:
-    "Weddings, receptions and corporate events at Manratan Resort, Narsinghgarh: two banquet halls, the Sky Lawn and the Red Coral Lawn for 4,000 guests.",
+    "Host memorable weddings, family celebrations and corporate events at Manratan Resort in Narsinghgarh. Explore elegant venues and enquire today.",
   alternates: { canonical: "/weddings-&-events" },
   openGraph: pageOpenGraph("/weddings-&-events"),
 };

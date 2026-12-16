@@ -154,6 +154,12 @@ const websiteSchema = {
   url: site.url,
   inLanguage: "en-IN",
   publisher: { "@id": `${site.url}/#hotel` },
+  // SearchAction as given in the SEO sheet ("Schema Code" tab).
+  potentialAction: {
+    "@type": "SearchAction",
+    target: "https://manratanresort.com/our-story{search_term_string}https://manratanresort.com/rooms-&-suites",
+    "query-input": "required name=search_term_string",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
